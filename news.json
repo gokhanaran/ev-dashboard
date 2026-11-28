@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:00:23.651237Z",
+  "generated_at": "2026-11-28T19:05:26.378175Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,22 @@
   ],
   "items": [
     {
+      "title": "California açıklarında 5 büyüklüğünde deprem",
+      "link": "https://www.ensonhaber.com/california-aciklarinda-5-buyuklugunde-deprem-h1586499",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-28T19:04:31Z"
+    },
+    {
       "title": "Ankara'da salı gününden itibaren kar yağışı bekleniyor",
       "link": "https://www.ensonhaber.com/ankarada-sali-gununden-itibaren-kar-yagisi-bekleniyor-h1586498",
       "source": "Ensonhaber",
       "published_at": "2026-11-28T18:57:42Z"
+    },
+    {
+      "title": "Fizyoterapistlere iş yeri açma imkanı",
+      "link": "https://www.haberturk.com/saglik/bakan-memisoglu-fizyoterapistlere-yonelik-3-bin-200-un-uzerinde-ruhsat-verildigini-acikladi-3930906",
+      "source": "Habertürk",
+      "published_at": "2026-11-28T18:56:05Z"
     },
     {
       "title": "Milli Piyango yılbaşı bilet fiyatları belli oldu!",
@@ -742,18 +754,6 @@
       "link": "https://www.ensonhaber.com/musta-solunum-yetmezligi-ceken-bebek-icin-ambulans-helikopter-havalandi-h1586458",
       "source": "Ensonhaber",
       "published_at": "2026-11-28T14:09:47Z"
-    },
-    {
-      "title": "Arnavutluk'ta üniversiteliler sokakta",
-      "link": "https://www.haberturk.com/dunya/arnavutluk-ta-universite-ogrencilerinin-gosterileri-suruyor-3930857",
-      "source": "Habertürk",
-      "published_at": "2026-11-28T14:09:26Z"
-    },
-    {
-      "title": "Karaman'da \"Ne alırsan 125 lira\" izdihamı",
-      "link": "https://www.ensonhaber.com/karamanda-ne-alirsan-125-lira-izdihami-h1586457",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-28T14:08:23Z"
     }
   ]
 }
