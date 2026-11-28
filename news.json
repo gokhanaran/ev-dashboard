@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:20:02.753721Z",
+  "generated_at": "2026-11-28T18:25:05.777606Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "İran'da sahte içkiden 32 ölüm",
+      "link": "https://www.haberturk.com/dunya/iran-da-son-bir-ayda-sahte-ickiden-32-kisi-oldu-3930900",
+      "source": "Habertürk",
+      "published_at": "2026-11-28T18:16:01Z"
+    },
     {
       "title": "Potada derbiyi Galatasaray kazandı: Muhteşem seriyi uzattı",
       "link": "https://www.sozcu.com.tr/potada-derbiyi-galatasaray-kazandi-yenilmezlik-serisini-uzatti-p385172",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/kultur-sanat/4-milli-sinema-gunleri-5-6-aralik-ta-istanbul-da-duzenlenecek-3930852",
       "source": "Habertürk",
       "published_at": "2026-11-28T13:49:20Z"
-    },
-    {
-      "title": "\"10. Kar Spor İda Ultra\" koşusu Kazdağları'nda başladı",
-      "link": "https://www.haberturk.com/spor/10-kar-spor-ida-ultra-kosusu-kazdaglari-nda-basladi-3930853",
-      "source": "Habertürk",
-      "published_at": "2026-11-28T13:48:12Z"
     }
   ]
 }
