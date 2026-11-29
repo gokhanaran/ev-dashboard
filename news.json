@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:09:11.976075Z",
+  "generated_at": "2026-11-29T18:14:14.616769Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Ankara Keçiörengücü ile Kayserispor yenişemedi",
+      "link": "https://www.ensonhaber.com/ankara-keciorengucu-ile-kayserispor-yenisemedi-h1586785",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-29T18:11:25Z"
+    },
     {
       "title": "Kadıköy'de Fener alayı!",
       "link": "https://www.haberturk.com/spor/fenerbahce-erzurumspor-fk-maci-canli-anlatim-fb-erzurumspor-super-lig-maci-kac-kac-mac-skoru-ve-3930947",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/boluda-adam-arac-icerisinde-bir-kisinin-cansiz-bedeni-bulundu-h1586744",
       "source": "Ensonhaber",
       "published_at": "2026-11-29T14:14:29Z"
-    },
-    {
-      "title": "Şüpheli cisim patladı, o anlar kamerada",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haberler-rize-de-gece-saatlerinde-siddetli-patlama-sesi-iha-oldugu-degerlendirilen-cisim-cay-bahcesine-dustu-3930950",
-      "source": "Habertürk",
-      "published_at": "2026-11-29T14:14:07Z"
     }
   ]
 }
