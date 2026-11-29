@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:55:04.007819Z",
+  "generated_at": "2026-11-29T01:05:09.742703Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Galatasaray'ın efsaneleri arasındaydı! Gözyaşlarıyla futbolu bıraktı",
+      "link": "https://www.sozcu.com.tr/galatasaray-in-efsaneleri-arasindaydi-gozyaslariyla-futbolu-birakti-p385203",
+      "source": "Sözcü",
+      "published_at": "2026-11-29T01:00:05Z"
+    },
     {
       "title": "İran ordusu: Hürmüz Boğazı'nda petrol tankeri mayına çarparak alev aldı",
       "link": "https://www.ensonhaber.com/iran-ordusu-hurmuz-bogazinda-petrol-tankeri-mayina-carparak-alev-aldi-h1586527",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/chpden-asgari-ucret-icin-52-bin-tl-onerisi-temmuz-ayinda-da-zam-yapilmali-h1586490",
       "source": "Ensonhaber",
       "published_at": "2026-11-28T16:50:55Z"
-    },
-    {
-      "title": "Bakan Çiftçi: Bu sene içerisinde 841 kişinin 45 ülkeden, yurt dışından iadelerini sağladık",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-bu-sene-icerisinde-841-kisinin-45-ulkeden-yurt-disindan-iadelerini-sagladik-964757.html",
-      "source": "TRT Haber",
-      "published_at": "2026-11-28T16:49:00Z"
     }
   ]
 }
