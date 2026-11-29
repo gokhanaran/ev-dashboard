@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:50:00.573121Z",
+  "generated_at": "2026-11-29T00:55:04.007819Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "İran ordusu: Hürmüz Boğazı'nda petrol tankeri mayına çarparak alev aldı",
+      "link": "https://www.ensonhaber.com/iran-ordusu-hurmuz-bogazinda-petrol-tankeri-mayina-carparak-alev-aldi-h1586527",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-29T00:51:47Z"
+    },
     {
       "title": "Meteorolojiden 39 ile sarı kodlu soğuk ve yağış uyarısı",
       "link": "https://www.ensonhaber.com/meteorolojiden-39-ile-sari-kodlu-soguk-ve-yagis-uyarisi-h1586526",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-bu-sene-icerisinde-841-kisinin-45-ulkeden-yurt-disindan-iadelerini-sagladik-964757.html",
       "source": "TRT Haber",
       "published_at": "2026-11-28T16:49:00Z"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan Yunanistan Cumhurbaşkanı Tasulas ile görüştü: Ege’yi barış denizi yapalım",
-      "link": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-in-yunanistan-cumhurbaskani-tasulas-ile-gorusmesi-basladi-p385144",
-      "source": "Sözcü",
-      "published_at": "2026-11-28T16:45:28Z"
     }
   ]
 }
