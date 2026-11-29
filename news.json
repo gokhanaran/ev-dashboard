@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:44:57.803986Z",
+  "generated_at": "2026-11-29T00:50:00.573121Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Meteorolojiden 39 ile sarı kodlu soğuk ve yağış uyarısı",
+      "link": "https://www.ensonhaber.com/meteorolojiden-39-ile-sari-kodlu-soguk-ve-yagis-uyarisi-h1586526",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-29T00:46:43Z"
+    },
     {
       "title": "Meteoroloji'den 39 ile sarı kodlu soğuk ve yağış uyarısı",
       "link": "https://www.ensonhaber.com/meteorolojiden-39-ile-sari-kodlu-soguk-ve-yagis-uyarisi-h1586526",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-in-yunanistan-cumhurbaskani-tasulas-ile-gorusmesi-basladi-p385144",
       "source": "Sözcü",
       "published_at": "2026-11-28T16:45:28Z"
-    },
-    {
-      "title": "Uşak'ta duvara çarpan otomobildeki 3 kişi hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/turkiye/usakta-duvara-carpan-otomobildeki-3-kisi-hayatini-kaybetti-964756.html",
-      "source": "TRT Haber",
-      "published_at": "2026-11-28T16:45:00Z"
     }
   ]
 }
