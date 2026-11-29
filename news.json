@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:19:43.073121Z",
+  "generated_at": "2026-11-29T00:24:46.450768Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bir saatte 6 yer kundakladı",
+      "link": "https://www.haberturk.com/gundem/bir-saatte-6-yer-kundakladi-3930928",
+      "source": "Habertürk",
+      "published_at": "2026-11-29T00:13:23Z"
+    },
     {
       "title": "Nevşehir'de bir saatte 6 yer kundakladı",
       "link": "https://www.ensonhaber.com/nevsehirde-bir-saatte-6-yer-kundakladi-h1586525",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/9-gollu-macta-loris-karius-sac-bas-yoldurdu-p385161",
       "source": "Sözcü",
       "published_at": "2026-11-28T16:32:52Z"
-    },
-    {
-      "title": "\"Çok önemli bir galibiyet elde ettik\"",
-      "link": "https://www.haberturk.com/spor/nenad-bjelica-ligde-direkt-rakiplerimizden-bir-tanesine-karsi-cok-onemli-bir-galibiyet-elde-ettik-3930881",
-      "source": "Habertürk",
-      "published_at": "2026-11-28T16:29:51Z"
     }
   ]
 }
