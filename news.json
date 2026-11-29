@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:24:46.450768Z",
+  "generated_at": "2026-11-29T00:34:51.984683Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 4
+      "items": 5
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Mahallede aynı anda çıkan 6 yangın polisleri harekete geçirdi",
+      "link": "https://www.sozcu.com.tr/mahallede-ayni-anda-cikan-6-yangin-polisleri-harekete-gecirdi-p385202",
+      "source": "Sözcü",
+      "published_at": "2026-11-29T00:33:47Z"
+    },
     {
       "title": "Bir saatte 6 yer kundakladı",
       "link": "https://www.haberturk.com/gundem/bir-saatte-6-yer-kundakladi-3930928",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/abdde-indirim-gununde-magazalar-onunde-uzun-kuyruklar-olustu-h1586489",
       "source": "Ensonhaber",
       "published_at": "2026-11-28T16:36:44Z"
-    },
-    {
-      "title": "9 gollü maçta Loris Karius saç baş yoldurdu",
-      "link": "https://www.sozcu.com.tr/9-gollu-macta-loris-karius-sac-bas-yoldurdu-p385161",
-      "source": "Sözcü",
-      "published_at": "2026-11-28T16:32:52Z"
     }
   ]
 }
