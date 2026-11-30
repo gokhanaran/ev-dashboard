@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:20:02.668229Z",
+  "generated_at": "2026-11-30T08:25:05.745762Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,6 +36,36 @@
   ],
   "items": [
     {
+      "title": "Bilge yönetmene büyük vefa",
+      "link": "https://www.ensonhaber.com/bilge-yonetmene-buyuk-vefa-h1586919",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T08:24:15Z"
+    },
+    {
+      "title": "İstanbul'da kumsalda ceset bulundu",
+      "link": "https://www.ensonhaber.com/istanbulda-kumsalda-ceset-bulundu-h1586918",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T08:22:01Z"
+    },
+    {
+      "title": "Türk futbolunda tarihi gün! Rekor gelebilir",
+      "link": "https://www.sozcu.com.tr/turk-futbolunda-tarihi-gun-iste-masadaki-rakamlar-p385522",
+      "source": "Sözcü",
+      "published_at": "2026-11-30T08:21:56Z"
+    },
+    {
+      "title": "Kemal Kılıçdaroğlu'ndan Özel açıklaması: Dokunulmazlığın kaldırılmasını doğru bulmam",
+      "link": "https://www.ensonhaber.com/kemal-kilicdaroglundan-ozel-aciklamasi-dokunulmazligin-kaldirilmasini-dogru-bulmam-h1586917",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T08:21:31Z"
+    },
+    {
+      "title": "Mardin'de kripto para üretilen barakaya kaçak elektrik baskını: 240 hanenin tüketimine eş değer",
+      "link": "https://www.ensonhaber.com/mardinde-kripto-para-uretilen-barakaya-kacak-elektrik-baskini-240-hanenin-tuketimine-es-de-h1586909",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T08:20:39Z"
+    },
+    {
       "title": "SEDDK, Quick Sigorta'ya 680 milyon TL ceza testi",
       "link": "https://www.ensonhaber.com/seddk-quick-sigortaya-680-milyon-tl-ceza-testi-h1586916",
       "source": "Ensonhaber",
@@ -48,16 +78,16 @@
       "published_at": "2026-11-30T08:17:35Z"
     },
     {
+      "title": "Sessiz aşıklar",
+      "link": "https://www.haberturk.com/magazin/rabia-soyturk-ve-serhan-kerim-adali-dan-sorulara-yanit-yok-3931168",
+      "source": "Habertürk",
+      "published_at": "2026-11-30T08:16:31Z"
+    },
+    {
       "title": "Pencereden bakanlar karşılarında nükleer füze gördüler: Sosyal medya bu videoyu konuşuyor",
       "link": "https://www.sozcu.com.tr/pencereden-bakanlar-karsilarinda-nukleer-fuze-gorduler-sosyal-medya-bu-videoyu-konusuyor-p385535",
       "source": "Sözcü",
       "published_at": "2026-11-30T08:16:06Z"
-    },
-    {
-      "title": "Mardin'de kripto para üretilen barakaya kaçak elektrik baskını: 240 hanenin tüketimine eş değer",
-      "link": "https://www.ensonhaber.com/mardinde-kripto-para-uretilen-barakaya-kacak-elektrik-baskini-240-hanenin-tuketimine-es-de-h1586909",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T08:15:54Z"
     },
     {
       "title": "YouTube ana sayfası yenilendi: Videoyu açmadan etkileşim devri başlıyor",
@@ -70,6 +100,18 @@
       "link": "https://www.sozcu.com.tr/harry-styles-konserinde-dehset-anlari-bir-seyirci-stadyum-korkuluklarindan-metrelerce-asagi-dustu-p385529",
       "source": "Sözcü",
       "published_at": "2026-11-30T08:14:20Z"
+    },
+    {
+      "title": "Kazakistan'da Saka medeniyetine ait yeni bulgular gün yüzüne çıkarıldı",
+      "link": "https://www.trthaber.com/haber/dunya/kazakistanda-saka-medeniyetine-ait-yeni-bulgular-gun-yuzune-cikarildi-964870.html",
+      "source": "TRT Haber",
+      "published_at": "2026-11-30T08:14:00Z"
+    },
+    {
+      "title": "Bursalı Dacia'nın fikir babası tanıdık çıktı",
+      "link": "https://www.haberturk.com/ekonomi/bursa-nin-yeni-otomobili-dacia-striker-in-fikir-babasi-renault-dan-turkiye-ye-yatirim-mesaji-3931044",
+      "source": "Habertürk",
+      "published_at": "2026-11-30T08:13:18Z"
     },
     {
       "title": "119 tarihinde ilk kez şampiyon!",
@@ -102,6 +144,12 @@
       "published_at": "2026-11-30T08:12:03Z"
     },
     {
+      "title": "Amasra'da kuvvetli rüzgar: Dalgalar 4 metreye ulaştı",
+      "link": "https://www.trthaber.com/haber/turkiye/amasrada-kuvvetli-ruzgar-dalgalar-4-metreye-ulasti-964868.html",
+      "source": "TRT Haber",
+      "published_at": "2026-11-30T08:12:00Z"
+    },
+    {
       "title": "Rusya, akaryakıt arzını artırmak için ithalata ve üretime yönelecek",
       "link": "https://www.ensonhaber.com/rusya-akaryakit-arzini-artirmak-icin-ithalata-ve-uretime-yonelecek-h1586911",
       "source": "Ensonhaber",
@@ -118,6 +166,12 @@
       "link": "https://www.ensonhaber.com/goztepe-trabzonspor-muhtemel-11ler-90000-h1586910",
       "source": "Ensonhaber",
       "published_at": "2026-11-30T08:10:23Z"
+    },
+    {
+      "title": "İklim değişikliği böceklerin yaşam alanlarını kuzeye kaydırıyor",
+      "link": "https://www.trthaber.com/haber/yasam/iklim-degisikligi-boceklerin-yasam-alanlarini-kuzeye-kaydiriyor-964869.html",
+      "source": "TRT Haber",
+      "published_at": "2026-11-30T08:10:00Z"
     },
     {
       "title": "Masaj salonlarına fuhuş operasyonu: 21 gözaltı",
@@ -154,12 +208,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-haberler-istanbul-sariyer-de-sahile-cansiz-beden-vurdu-3931164",
       "source": "Habertürk",
       "published_at": "2026-11-30T08:04:24Z"
-    },
-    {
-      "title": "Türk futbolunda tarihi gün! Rekor gelebilir",
-      "link": "https://www.sozcu.com.tr/turk-futbolunda-tarihi-gun-iste-masadaki-rakamlar-p385522",
-      "source": "Sözcü",
-      "published_at": "2026-11-30T08:02:29Z"
     },
     {
       "title": "Fenerbahçe taraftarı voleybolcuları tribüne çekmek istedi: Ortaya ilginç görüntüler çıktı",
@@ -706,54 +754,6 @@
       "link": "https://www.sozcu.com.tr/japon-devi-66-puanla-en-dayanikli-otomobil-markasi-secildi-p385497",
       "source": "Sözcü",
       "published_at": "2026-11-30T06:58:06Z"
-    },
-    {
-      "title": "Elon Musk'tan yapay zekanın RSA şifrelemesini kırdığı iddiasına yanıt: Bunu birkaç kişiden duydum",
-      "link": "https://www.trthaber.com/haber/dunya/elon-musktan-yapay-zekanin-rsa-sifrelemesini-kirdigi-iddiasina-yanit-bunu-birkac-kisiden-duydum-964855.html",
-      "source": "TRT Haber",
-      "published_at": "2026-11-30T06:58:00Z"
-    },
-    {
-      "title": "Kırklareli'de fabrikada patlama! Yaralılar var",
-      "link": "https://www.sozcu.com.tr/kirklareli-de-fabrikada-patlama-p385481",
-      "source": "Sözcü",
-      "published_at": "2026-11-30T06:57:44Z"
-    },
-    {
-      "title": "Hatay’da 48 alkollü işletme denetlendi",
-      "link": "https://www.ensonhaber.com/hatayda-48-alkollu-isletme-denetlendi-h1586873",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T06:56:29Z"
-    },
-    {
-      "title": "Tamirci süsüyle kripto para ürettiler!",
-      "link": "https://www.haberturk.com/gundem/tamirci-susuyle-kripto-para-urettiler-olagan-disi-elektrik-tuketimiyle-tespit-edildi-3931128",
-      "source": "Habertürk",
-      "published_at": "2026-11-30T06:54:39Z"
-    },
-    {
-      "title": "Pedro Sanchez, İspanya'daki genel seçimlerde yenilgiye uğradı",
-      "link": "https://www.ensonhaber.com/ispanyada-genel-secimlerde-ilk-sonuclara-gore-pedro-sanchez-geride-h1586806",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T06:54:38Z"
-    },
-    {
-      "title": "İspanya'da 8 yıllık Pedro Sanchez dönemi sona erdi",
-      "link": "https://www.ensonhaber.com/ispanyada-8-yillik-pedro-sanchez-donemi-sona-erdi-h1586841",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T06:54:32Z"
-    },
-    {
-      "title": "Kuzey Kore lideri Çin'e gidecek",
-      "link": "https://www.haberturk.com/dunya/kuzey-kore-lideri-kim-cin-i-ziyaret-edecek-3931130",
-      "source": "Habertürk",
-      "published_at": "2026-11-30T06:54:14Z"
-    },
-    {
-      "title": "Son 10 derbide Galatasaray'ın üstünlüğü var!",
-      "link": "https://www.ensonhaber.com/son-10-derbide-galatasarayin-ustunlugu-var-h1586872",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T06:53:49Z"
     }
   ]
 }
