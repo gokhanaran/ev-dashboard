@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:06:57.648502Z",
+  "generated_at": "2026-11-30T21:12:01.007649Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Dev derbi HT Spor'da değerlendirildi!",
+      "link": "https://www.haberturk.com/spor/besiktas-galatasaray-derbisi-ht-spor-da-degerlendirildi-3931347",
+      "source": "Habertürk",
+      "published_at": "2026-11-30T21:04:58Z"
+    },
     {
       "title": "Salih Özcan: Üzgün ayrılıyoruz",
       "link": "https://www.ensonhaber.com/salih-ozcan-uzgun-ayriliyoruz-h1587132",
@@ -130,6 +136,12 @@
       "link": "https://www.haberturk.com/spor/euroleague-e-nba-modeli-konferans-sistemine-geciliyor-3931344",
       "source": "Habertürk",
       "published_at": "2026-11-30T20:43:07Z"
+    },
+    {
+      "title": "Vincenzo Italiano: Ligde değişen bir şey yok",
+      "link": "https://www.ensonhaber.com/vincenzo-italiano-hatadan-sonra-olebilirdik-h1587126",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T20:36:47Z"
     },
     {
       "title": "Vincenzo Italiano: Hatadan sonra ölebilirdik",
@@ -742,18 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/istanbulda-siddetli-ruzgar-nedeniyle-kokunden-sokulen-agac-devrildi-964929.html",
       "source": "TRT Haber",
       "published_at": "2026-11-30T17:09:00Z"
-    },
-    {
-      "title": "Türkiye dahil 9 ülke imza attı! 100 milyar euroluk dev banka kuruluyor",
-      "link": "https://www.sozcu.com.tr/turkiye-dahil-9-ulke-imza-atti-100-milyar-euroluk-dev-banka-kuruluyor-p385672",
-      "source": "Sözcü",
-      "published_at": "2026-11-30T17:03:16Z"
-    },
-    {
-      "title": "Uzak Şehir'in Ateş'i gerçekte bakın kiminle evli! Setten nikah masasına...",
-      "link": "https://www.ensonhaber.com/uzak-sehirin-atesi-gercekte-bakin-kiminle-evli-setten-nikah-masasina-h1587090",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T17:00:56Z"
     }
   ]
 }
