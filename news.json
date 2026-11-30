@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:57:40.772976Z",
+  "generated_at": "2026-11-30T00:02:44.069592Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,22 @@
   ],
   "items": [
     {
+      "title": "İsrail basını: Barış Kurulu, Gazze'den çekilebilir",
+      "link": "https://www.ensonhaber.com/israil-basini-baris-kurulu-gazzeden-cekilebilir-h1586813",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-29T23:58:34Z"
+    },
+    {
       "title": "İspanya'da sağ blok çoğunluğu yakaladı: PP ve Vox 185 sandalyede",
       "link": "https://www.sozcu.com.tr/ispanyada-sag-blok-cogunlugu-yakaladi-pp-ve-vox-185-sandalyede-p385414",
       "source": "Sözcü",
       "published_at": "2026-11-29T23:55:42Z"
+    },
+    {
+      "title": "Harkov'a yoğun bombardıman",
+      "link": "https://www.haberturk.com/dunya/rus-ordusu-karadeniz-deki-bir-yuk-gemisine-saldirdi-3931095",
+      "source": "Habertürk",
+      "published_at": "2026-11-29T23:54:22Z"
     },
     {
       "title": "Üsküdar'da 'korna kavgası' kamerada",
@@ -742,18 +754,6 @@
       "link": "https://www.sozcu.com.tr/formula-1-katar-grand-prixsinde-kazanan-belli-oldu-p385378",
       "source": "Sözcü",
       "published_at": "2026-11-29T17:41:39Z"
-    },
-    {
-      "title": "Kırklareli'nde kar yağışı: Bulgaristan'a geçişlerde trafik yoğunluğu",
-      "link": "https://www.ensonhaber.com/kirklarelinde-kar-yagisi-bulgaristana-gecislerde-trafik-yogunlugu-h1586782",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-29T17:38:04Z"
-    },
-    {
-      "title": "Kırklareli'nde kar yağışı ulaşımı vurdu!",
-      "link": "https://www.haberturk.com/gundem/kirklareli-nde-kar-yagisi-ulasimi-vurdu-3931045",
-      "source": "Habertürk",
-      "published_at": "2026-11-29T17:36:29Z"
     }
   ]
 }
