@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:27:10.726586Z",
+  "generated_at": "2026-11-30T21:32:13.729506Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Manisa'da fabrika yangını kontrol altında",
+      "link": "https://www.haberturk.com/gundem/manisa-da-lastik-palet-fabrikasinda-yangin-3931325",
+      "source": "Habertürk",
+      "published_at": "2026-11-30T21:20:43Z"
+    },
     {
       "title": "\"Çok hak ettik, üzgün ayrılıyoruz!\"",
       "link": "https://www.haberturk.com/spor/salih-ozcan-cok-hak-ettik-uzgun-ayriliyoruz-3931352",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/x-corpa-yonelik-siber-saldiri-sorusturmasinda-3-tutuklama-h1587093",
       "source": "Ensonhaber",
       "published_at": "2026-11-30T17:25:21Z"
-    },
-    {
-      "title": "Bingöl'de konteyneri yakmak isterken yaralandı",
-      "link": "https://www.ensonhaber.com/bingolde-konteyneri-yakmak-isterken-yaralandi-h1587092",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T17:23:27Z"
     }
   ]
 }
