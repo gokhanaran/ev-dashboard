@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T00:17:52.887707Z",
+  "generated_at": "2026-11-30T00:27:57.871911Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "İspanya’da sandıktan merkez sağ çıktı! 8 yıllık Sanchez dönemi sona erdi",
+      "link": "https://www.sozcu.com.tr/ispanyada-sag-blok-cogunlugu-yakaladi-pp-ve-vox-185-sandalyede-p385414",
+      "source": "Sözcü",
+      "published_at": "2026-11-30T00:24:21Z"
+    },
     {
       "title": "Samsun'da motosiklet kazasında 2 çocuk öldü",
       "link": "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-2-cocuk-oldu-h1586815",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/a-milli-erkek-basketbol-takimi-izlanda-maglup-etti-964816.html",
       "source": "TRT Haber",
       "published_at": "2026-11-29T17:46:00Z"
-    },
-    {
-      "title": "Barcelona zirvede farkı açıyor!",
-      "link": "https://www.haberturk.com/spor/deportivo-la-coruno-barcelona-mac-sonucu-iste-deportivo-la-coruno-barcelona-maci-ozeti-ve-golleri-ispanya-laliga-3931046",
-      "source": "Habertürk",
-      "published_at": "2026-11-29T17:44:44Z"
     }
   ]
 }
