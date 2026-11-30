@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:47:22.568806Z",
+  "generated_at": "2026-11-30T21:52:25.359287Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,16 +36,40 @@
   ],
   "items": [
     {
+      "title": "Beşiktaş-Galatasaray maçı öncesi kalp krizi geçiren taraftardan acı haber",
+      "link": "https://www.sozcu.com.tr/besiktasgalatasaray-maci-oncesi-kalp-krizi-geciren-taraftardan-aci-haber-p385710",
+      "source": "Sözcü",
+      "published_at": "2026-11-30T21:50:41Z"
+    },
+    {
+      "title": "Galatasaray'dan Victor Osimhen açıklaması: Eski gücünde gelecek",
+      "link": "https://www.ensonhaber.com/galatasaraydan-victor-osimhen-aciklamasi-eski-gucunde-gelecek-h1587128",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T21:50:22Z"
+    },
+    {
+      "title": "Uğurcan Çakır: Biraz kötüyüm",
+      "link": "https://www.ensonhaber.com/ugurcan-cakir-biraz-kotuyum-h1587130",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T21:50:15Z"
+    },
+    {
+      "title": "Derbiyi izlemeye gelen Beşiktaşlı taraftar hayatını kaybetti",
+      "link": "https://www.ensonhaber.com/derbiyi-izlemeye-gelen-besiktasli-taraftar-hayatini-kaybetti-h1587136",
+      "source": "Ensonhaber",
+      "published_at": "2026-11-30T21:49:59Z"
+    },
+    {
+      "title": "Beşiktaş-Galatasaray derbisinde skandal hareket! Polis hemen harekete geçti",
+      "link": "https://www.sozcu.com.tr/besiktas-galatasaray-derbisinde-skandal-hareket-polis-hemen-harekete-gecti-p385711",
+      "source": "Sözcü",
+      "published_at": "2026-11-30T21:49:01Z"
+    },
+    {
       "title": "Emniyet harekete geçti! Derbide Ismail Jakobs'a tüküren taraftar tespit edildi",
       "link": "https://www.ensonhaber.com/emniyet-harekete-gecti-derbide-ismail-jakobsa-tukuren-taraftar-tespit-edildi-h1587135",
       "source": "Ensonhaber",
       "published_at": "2026-11-30T21:46:48Z"
-    },
-    {
-      "title": "Beşiktaş-Galatasaray maçı öncesi kalp krizi geçiren taraftardan acı haber",
-      "link": "https://www.sozcu.com.tr/besiktasgalatasaray-maci-oncesi-kalp-krizi-geciren-taraftardan-aci-haber-p385710",
-      "source": "Sözcü",
-      "published_at": "2026-11-30T21:38:56Z"
     },
     {
       "title": "CRR 2026'yı 16 konserle uğurluyor",
@@ -70,6 +94,12 @@
       "link": "https://www.ensonhaber.com/kredi-karti-faizlerinde-yeni-donem-yarin-basliyor-h1586956",
       "source": "Ensonhaber",
       "published_at": "2026-11-30T21:30:00Z"
+    },
+    {
+      "title": "Bakan Güler: TürkAmerikan savunma ilişkilerinde yeni bir sayfa açmak için tarihi bir fırsata sahibiz",
+      "link": "https://www.trthaber.com/haber/gundem/bakan-guler-turk-amerikan-savunma-iliskilerinde-yeni-bir-sayfa-acmak-icin-tarihi-bir-firsata-sahibiz-964944.html",
+      "source": "TRT Haber",
+      "published_at": "2026-11-30T21:29:00Z"
     },
     {
       "title": "\"Yorgunluk olmasa kazanabilirdik\"",
@@ -162,12 +192,6 @@
       "published_at": "2026-11-30T20:58:53Z"
     },
     {
-      "title": "Uğurcan Çakır: Biraz kötüyüm",
-      "link": "https://www.ensonhaber.com/ugurcan-cakir-biraz-kotuyum-h1587130",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T20:58:09Z"
-    },
-    {
       "title": "Ece Üner'in savcılık ifadesi ortaya çıktı",
       "link": "https://www.sozcu.com.tr/ece-uner-in-savcilik-ifadesi-ortaya-cikti-p385705",
       "source": "Sözcü",
@@ -196,12 +220,6 @@
       "link": "https://www.haberturk.com/gundem/edirne-de-cinayet-zanlisi-olu-bulundu-3931313",
       "source": "Habertürk",
       "published_at": "2026-11-30T20:48:45Z"
-    },
-    {
-      "title": "Galatasaray'dan Victor Osimhen açıklaması: Eski gücünde gelecek",
-      "link": "https://www.ensonhaber.com/galatasaraydan-victor-osimhen-aciklamasi-eski-gucunde-gelecek-h1587128",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T20:47:45Z"
     },
     {
       "title": "\"İstemiştik ama olmadı!\"",
@@ -736,24 +754,6 @@
       "link": "https://www.ensonhaber.com/istanbul-ve-kocaelinde-silahli-saldiri-ile-kundaklama-olayina-iliskin-2-gozalti-h1587097",
       "source": "Ensonhaber",
       "published_at": "2026-11-30T17:43:35Z"
-    },
-    {
-      "title": "Galatasaray’dan derbi öncesi flaş gönderme",
-      "link": "https://www.sozcu.com.tr/galatasaray-dan-derbi-oncesi-flas-gonderme-p385678",
-      "source": "Sözcü",
-      "published_at": "2026-11-30T17:37:57Z"
-    },
-    {
-      "title": "Meksika 6,8 ile sarsıldı",
-      "link": "https://www.haberturk.com/dunya/meksika-nin-guatemala-sinirindaki-chiapas-eyaletinde-6-8-buyuklugunde-deprem-meydana-geldi-3931309",
-      "source": "Habertürk",
-      "published_at": "2026-11-30T17:37:30Z"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan, Akdeniz Üniversitesi Rektörü Özlenen Özkan'ı kabul etti",
-      "link": "https://www.ensonhaber.com/cumhurbaskani-erdogan-akdeniz-universitesi-rektoru-ozlenen-ozkani-kabul-etti-h1587096",
-      "source": "Ensonhaber",
-      "published_at": "2026-11-30T17:35:36Z"
     }
   ]
 }
