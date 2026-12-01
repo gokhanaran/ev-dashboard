@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:43:45.352185Z",
+  "generated_at": "2026-12-01T10:48:48.186166Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,16 +36,22 @@
   ],
   "items": [
     {
+      "title": "İnfaz sisteminde değişiklik yapılacak",
+      "link": "https://www.ensonhaber.com/infaz-sisteminde-degisiklik-yapilacak-h1587293",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-01T10:47:48Z"
+    },
+    {
+      "title": "Sibirya soğukları İstanbul'u vurdu: Mevsimin ilk karı düştü...",
+      "link": "https://www.sozcu.com.tr/istanbul-a-mevsimin-ilk-kari-dustu-p385865",
+      "source": "Sözcü",
+      "published_at": "2026-12-01T10:44:36Z"
+    },
+    {
       "title": "Ukrayna, İsrail teknolojisiyle Starlink kısıtlamalarını aşarak Rusya'ya saldırılarını artırdı",
       "link": "https://www.ensonhaber.com/ukrayna-israil-teknolojisiyle-starlink-kisitlamalarini-asarak-rusyaya-saldirilarini-artird-h1587292",
       "source": "Ensonhaber",
       "published_at": "2026-12-01T10:41:24Z"
-    },
-    {
-      "title": "İstanbul'a mevsimin ilk karı düştü",
-      "link": "https://www.sozcu.com.tr/istanbul-a-mevsimin-ilk-kari-dustu-p385865",
-      "source": "Sözcü",
-      "published_at": "2026-12-01T10:40:57Z"
     },
     {
       "title": "Türk hekimler ABD'de düzenlenen bilgi yarışmasında dünya birincisi oldu",
@@ -184,6 +190,12 @@
       "link": "https://www.ensonhaber.com/istanbul-merkezli-6-ilde-uyusturucu-operasyonu-26-gozalti-h1587278",
       "source": "Ensonhaber",
       "published_at": "2026-12-01T10:20:11Z"
+    },
+    {
+      "title": "İstanbul'a mevsimin ilk karı düştü",
+      "link": "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-dustu-74858-h1587281",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-01T10:19:51Z"
     },
     {
       "title": "Sabah saatlerinde ceviz yiyin çağrısı",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-maden-sektorundeki-baglantilarini-kullanip-sahte-belge-ve-imzayla-80-milyon-lira-dolandirdilar-8-gozalti-3931439",
       "source": "Habertürk",
       "published_at": "2026-12-01T08:53:41Z"
-    },
-    {
-      "title": "Elektrik santrallerine ekimde 1,13 milyar liralık destek",
-      "link": "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-ekimde-113-milyar-liralik-destek-965011.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-01T08:52:00Z"
-    },
-    {
-      "title": "Birikmiş kart puanları silinecek mi? 31 Aralık'a kadar...",
-      "link": "https://www.ensonhaber.com/birikmis-kart-puanlari-silinecek-mi-31-aralika-kadar-h1587249",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-01T08:50:06Z"
     }
   ]
 }
