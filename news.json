@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:02:18.977156Z",
+  "generated_at": "2026-12-03T10:07:23.190592Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 14
+      "items": 15
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,30 @@
     }
   ],
   "items": [
+    {
+      "title": "Mehmet Şimşek: Kira enflasyonu son 30 aydır kesintisiz geriliyor",
+      "link": "https://www.ensonhaber.com/mehmet-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-h1587881",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-03T10:06:20Z"
+    },
+    {
+      "title": "Emre Belözoğlu, sabah namazı sonrası görüntülendi",
+      "link": "https://www.ensonhaber.com/emre-belozoglu-sabah-namazi-sonrasi-goruntulendi-h1587915",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-03T10:05:05Z"
+    },
+    {
+      "title": "Son dakika... Diploma tartışmasında yeni perde: Adalet Bakanlığı devrede",
+      "link": "https://www.sozcu.com.tr/son-dakika-diploma-tartismasinda-yeni-perde-adalet-bakanligi-devrede-p386430",
+      "source": "Sözcü",
+      "published_at": "2026-12-03T10:04:55Z"
+    },
+    {
+      "title": "Ormanın içine galeri gibi garaj yaptırdı: Çatısına çıkan da alt katına inen de şaşırıyor",
+      "link": "https://www.ensonhaber.com/ormanin-icine-galeri-gibi-garaj-yaptirdi-catisina-cikan-da-alt-katina-inen-de-sasiriyor-h1587914",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-03T10:03:41Z"
+    },
     {
       "title": "Küresel havacılıkta kriz maliyetinin 104 milyar doları bulacak",
       "link": "https://www.ensonhaber.com/kuresel-havacilikta-kriz-maliyetinin-104-milyar-dolari-bulacak-h1587912",
@@ -60,6 +84,12 @@
       "published_at": "2026-12-03T09:58:31Z"
     },
     {
+      "title": "Beşiktaş sağda kanatlanamıyor!",
+      "link": "https://www.haberturk.com/spor/ne-vaclav-cerny-ne-de-ernest-poku-besiktas-sagda-kanatlanamiyor-3932075",
+      "source": "Habertürk",
+      "published_at": "2026-12-03T09:58:20Z"
+    },
+    {
       "title": "Edirne'de 500'e yakın mühendisin yetişmesine katkı sağladı",
       "link": "https://www.ensonhaber.com/edirnede-500e-yakin-muhendisin-yetismesine-katki-sagladi-h1587910",
       "source": "Ensonhaber",
@@ -70,6 +100,12 @@
       "link": "https://www.ensonhaber.com/sanliurfa-merkezli-dolandiricilik-operasyonuna-11-tutuklama-h1587908",
       "source": "Ensonhaber",
       "published_at": "2026-12-03T09:57:32Z"
+    },
+    {
+      "title": "3 şirkete Leonardo da Vinci Ödülü",
+      "link": "https://www.haberturk.com/ekonomi/turkiyeitalya-ticari-iliskilerine-katki-saglayan-uc-sirkete-leonardo-da-vinci-odulu-3932073",
+      "source": "Habertürk",
+      "published_at": "2026-12-03T09:56:07Z"
     },
     {
       "title": "Uyku apnesi tehlikesi",
@@ -576,12 +612,6 @@
       "published_at": "2026-12-03T08:57:00Z"
     },
     {
-      "title": "Mehmet Şimşek: Kira enflasyonu son 30 aydır kesintisiz geriliyor",
-      "link": "https://www.ensonhaber.com/mehmet-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-h1587881",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-03T08:55:29Z"
-    },
-    {
       "title": "Geride olmalarına rağmen hücuma çıkmadılar: Dev kulüp küme düştü",
       "link": "https://www.sozcu.com.tr/iki-takim-bilerek-top-cevirdi-iki-yil-oncenin-sampiyonu-kume-dustu-p386396",
       "source": "Sözcü",
@@ -724,36 +754,6 @@
       "link": "https://www.sozcu.com.tr/almila-ada-dan-esi-ve-kiziyla-kanada-tatili-kasim-da-ask-baskaymis-p386395",
       "source": "Sözcü",
       "published_at": "2026-12-03T08:30:51Z"
-    },
-    {
-      "title": "Brezilya Serie A'da tarihe geçen olay!",
-      "link": "https://www.haberturk.com/spor/brezilya-serie-a-da-tarihe-gecen-olay-gremio-macin-68-dakikasindan-sonra-topa-dokunmadi-botafogo-lig-dustu-3932042",
-      "source": "Habertürk",
-      "published_at": "2026-12-03T08:29:05Z"
-    },
-    {
-      "title": "\"I AmChamPion 2026\" ödüllerini sahiplerini buldu",
-      "link": "https://www.haberturk.com/ekonomi/turkiye-abd-ekonomik-is-birliginin-en-basarili-ornekleri-i-amchampion-2026da-odullendirildi-3932040",
-      "source": "Habertürk",
-      "published_at": "2026-12-03T08:26:47Z"
-    },
-    {
-      "title": "Arızalanan minibüsü yolcular itti",
-      "link": "https://www.haberturk.com/gundem/istanbul-da-kaydedildi-arizalanan-minibusu-yolcular-itti-3932038",
-      "source": "Habertürk",
-      "published_at": "2026-12-03T08:26:46Z"
-    },
-    {
-      "title": "En çok dinlenen sanatçı belli oldu",
-      "link": "https://www.haberturk.com/magazin/foto/2026-da-turkiye-nin-en-cok-dinlenen-sanatcisi-ve-sarkisi-belli-oldu-spotify-verilerine-gore-en-cok-dinlenen-sarkici-motive-sarki-ise-hileli-3932030",
-      "source": "Habertürk",
-      "published_at": "2026-12-03T08:25:44Z"
-    },
-    {
-      "title": "Bakan Şimşek: Kira enflasyonu son 30 aydır kesintisiz geriliyor",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-965311.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-03T08:25:00Z"
     }
   ]
 }
