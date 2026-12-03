@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:47:55.190257Z",
+  "generated_at": "2026-12-03T10:52:59.101705Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -42,6 +42,12 @@
       "published_at": "2026-12-03T10:46:57Z"
     },
     {
+      "title": "Uluslararası seviyede aranan şahıs Antalya'da yakalandı",
+      "link": "https://www.trthaber.com/haber/gundem/uluslararasi-seviyede-aranan-sahis-antalyada-yakalandi-965330.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-03T10:45:00Z"
+    },
+    {
       "title": "Edirne'de silahlı ve levyeli tartışma kamerada",
       "link": "https://www.ensonhaber.com/edirnede-silahli-ve-levyeli-tartisma-kamerada-h1587929",
       "source": "Ensonhaber",
@@ -76,12 +82,6 @@
       "link": "https://www.ensonhaber.com/hatayda-hastanede-doktora-tehdit-sen-diyarbakirliysan-ne-olmus-ben-de-sanliurfaliyim-h1587925",
       "source": "Ensonhaber",
       "published_at": "2026-12-03T10:41:16Z"
-    },
-    {
-      "title": "Annesi uykusunda boğdu! Emir'in son görüntüsü çıktı",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haber-annesi-bogmadan-son-goruntusu-cikti-denizli-haberleri-3932004",
-      "source": "Habertürk",
-      "published_at": "2026-12-03T10:40:29Z"
     },
     {
       "title": "Son dakika... Ekrem İmamoğlu'nun Belçika diploması: Bakanlık devrede, 19 kritik soru",
@@ -564,6 +564,12 @@
       "published_at": "2026-12-03T09:25:15Z"
     },
     {
+      "title": "Annesi uykusunda boğdu! Emir'in son görüntüsü çıktı",
+      "link": "https://www.haberturk.com/gundem/son-dakika-haber-annesi-bogmadan-son-goruntusu-cikti-denizli-haberleri-3932004",
+      "source": "Habertürk",
+      "published_at": "2026-12-03T09:23:29Z"
+    },
+    {
       "title": "Hyundai Neira ortaya çıktı: Tucson'dan küçük, 7 koltuklu elektrikli SUV",
       "link": "https://www.ensonhaber.com/hyundai-neira-ortaya-cikti-tucsondan-kucuk-7-koltuklu-elektrikli-suv-h1587897",
       "source": "Ensonhaber",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/sultanahmet-camisi-muezzininden-camilerde-yonlendirme-cizgisi-onerisi-3932055",
       "source": "Habertürk",
       "published_at": "2026-12-03T09:03:56Z"
-    },
-    {
-      "title": "ABD'de camiye saldırı: Kur'an-ı Kerim yakıp girişine domuz leşleri bıraktılar",
-      "link": "https://www.ensonhaber.com/abdde-camiye-saldiri-kuran-i-kerim-yakip-girisine-domuz-lesleri-biraktilar-h1587884",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-03T09:03:06Z"
     }
   ]
 }
