@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:42:36.498673Z",
+  "generated_at": "2026-12-04T23:47:39.962164Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Maç sonrası kavga: 4 yaralı",
+      "link": "https://www.haberturk.com/gundem/mac-sonrasi-kavga-4-yarali-3932499",
+      "source": "Habertürk",
+      "published_at": "2026-12-04T23:39:09Z"
+    },
     {
       "title": "ABD'ye ait F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü",
       "link": "https://www.ensonhaber.com/abdye-ait-f-16-savas-ucagi-hurmuz-bogazi-yakinlarinda-dustu-h1588314",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/kirmizi-kart-sonrasi-giraldezden-altay-bayindir-aciklamasi-p386833",
       "source": "Sözcü",
       "published_at": "2026-12-04T17:43:53Z"
-    },
-    {
-      "title": "Beşiktaş, Nilüfer Belediyespor'a şans tanımadı",
-      "link": "https://www.ensonhaber.com/besiktas-nilufer-belediyespora-sans-tanimadi-h1588277",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-04T17:43:09Z"
     }
   ]
 }
