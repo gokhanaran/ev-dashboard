@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T17:16:34.921917Z",
+  "generated_at": "2026-12-04T17:21:38.123584Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,16 +36,40 @@
   ],
   "items": [
     {
+      "title": "Galatasaray tarihine geçti! Lucas Torreira, Gheorghe Hagi'yi geride bıraktı",
+      "link": "https://www.ensonhaber.com/galatasaray-tarihine-gecti-lucas-torreira-gheorghe-hagiyi-geride-birakti-h1588274",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-04T17:19:06Z"
+    },
+    {
+      "title": "Canlı | Galatasaray-Çaykur Rizespor maçı canlı anlatım",
+      "link": "https://www.sozcu.com.tr/canli-veya-galatasaray-caykur-rizespor-maci-canli-anlatim-p386776",
+      "source": "Sözcü",
+      "published_at": "2026-12-04T17:17:40Z"
+    },
+    {
+      "title": "İngiltere'de Netflix ve Disney abonelerine BBC vergisi yolda",
+      "link": "https://www.ensonhaber.com/ingilterede-netflix-ve-disney-abonelerine-bbc-vergisi-yolda-h1588273",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-04T17:17:05Z"
+    },
+    {
+      "title": "\"Benim güzel sevdiceğim\"",
+      "link": "https://www.haberturk.com/magazin/foto/arda-turan-dan-aslihan-dogan-turan-a-dogum-gunu-mesaji-3932446",
+      "source": "Habertürk",
+      "published_at": "2026-12-04T17:16:57Z"
+    },
+    {
       "title": "‘Cansevgililer’ suç örgütüne büyük darbe: 9 ilde 80 kişi gözaltına alındı",
       "link": "https://www.sozcu.com.tr/cansevgililer-suc-orgutune-buyuk-darbe-9-ilde-80-kisi-gozaltina-alindi-p386829",
       "source": "Sözcü",
       "published_at": "2026-12-04T17:14:26Z"
     },
     {
-      "title": "Canlı | Galatasaray-Çaykur Rizespor maçı canlı anlatım",
-      "link": "https://www.sozcu.com.tr/canli-veya-galatasaray-caykur-rizespor-maci-canli-anlatim-p386776",
-      "source": "Sözcü",
-      "published_at": "2026-12-04T17:13:07Z"
+      "title": "Maçta heyecan sürüyor",
+      "link": "https://www.haberturk.com/spor/galatasaray-caykur-rizespor-maci-canli-anlatim-gs-rize-super-lig-maci-kac-kac-mac-skoru-ve-onemli-3932264",
+      "source": "Habertürk",
+      "published_at": "2026-12-04T17:13:42Z"
     },
     {
       "title": "90'lı yıllara damga vurmuştu! Ferda Anıl Yarkın'ın son hali şaşırttı",
@@ -60,12 +84,6 @@
       "published_at": "2026-12-04T17:10:40Z"
     },
     {
-      "title": "Maçta heyecan sürüyor",
-      "link": "https://www.haberturk.com/spor/galatasaray-caykur-rizespor-maci-canli-anlatim-gs-rize-super-lig-maci-kac-kac-mac-skoru-ve-onemli-3932264",
-      "source": "Habertürk",
-      "published_at": "2026-12-04T17:08:44Z"
-    },
-    {
       "title": "Maçta ilk düdük çaldı!",
       "link": "https://www.haberturk.com/spor/galatasaray-caykur-rizespor-maci-canli-anlatim-gs-rize-super-lig-maci-kac-kac-mac-skoru-ve-onemli-3932264",
       "source": "Habertürk",
@@ -76,6 +94,12 @@
       "link": "https://www.haberturk.com/gundem/bakan-goktas-bolu-daki-yedigoller-bolgesinde-kaybolan-10-kizla-bulustu-3932444",
       "source": "Habertürk",
       "published_at": "2026-12-04T16:58:53Z"
+    },
+    {
+      "title": "Galatasaray - Rizespor - CANLI SKOR",
+      "link": "https://www.ensonhaber.com/galatasaray-rizespor-macinin-ilk-11leri-56270-h1588265",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-04T16:57:54Z"
     },
     {
       "title": "İlk 11'ler belli oldu!",
@@ -256,12 +280,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-eyupsultan-da-secim-karari-durduruldu-3932429",
       "source": "Habertürk",
       "published_at": "2026-12-04T15:52:07Z"
-    },
-    {
-      "title": "Galatasaray - Rizespor - CANLI SKOR",
-      "link": "https://www.ensonhaber.com/galatasaray-rizespor-macinin-ilk-11leri-56270-h1588265",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-04T15:49:15Z"
     },
     {
       "title": "10 köy yolu ulaşıma kapandı",
@@ -736,24 +754,6 @@
       "link": "https://www.haberturk.com/ekonomi/mevsim-etkisinden-arindirilmis-tufe-kasim-da-yuzde-171-artti-3932405",
       "source": "Habertürk",
       "published_at": "2026-12-04T13:52:16Z"
-    },
-    {
-      "title": "Denizli’de soğuk hava etkisini artırıyor",
-      "link": "https://www.ensonhaber.com/denizlide-soguk-hava-etkisini-artiriyor-h1588228",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-04T13:52:12Z"
-    },
-    {
-      "title": "\"Kupayı alma hedefimiz var\"",
-      "link": "https://www.haberturk.com/spor/sinem-ustuner-turkiye-kupasi-ni-en-cok-kazanan-takim-olarak-yine-kupayi-almayi-hedefliyoruz-3932403",
-      "source": "Habertürk",
-      "published_at": "2026-12-04T13:52:11Z"
-    },
-    {
-      "title": "Real Madrid, Federico Valverde'nin sözleşmesini uzattı",
-      "link": "https://www.ensonhaber.com/real-madrid-federico-valverdenin-sozlesmesini-uzatti-12638-h1588227",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-04T13:51:31Z"
     }
   ]
 }
