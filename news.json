@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:39:38.945235Z",
+  "generated_at": "2026-12-05T23:54:50.372327Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 2
+      "items": 3
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,24 @@
     }
   ],
   "items": [
+    {
+      "title": "Dışişleri Bakanı Fidan: İsrail işleri karmaşık hale getiriyor",
+      "link": "https://www.ensonhaber.com/disisleri-bakani-fidan-israil-isleri-karmasik-hale-getiriyor-h1588571",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T23:53:39Z"
+    },
+    {
+      "title": "İstanbul'da kar başladı: Sokaklar beyaza büründü",
+      "link": "https://www.sozcu.com.tr/istanbulda-kar-basladi-sokaklar-beyaza-burundu-p387065",
+      "source": "Sözcü",
+      "published_at": "2026-12-05T23:51:44Z"
+    },
+    {
+      "title": "İstanbul'da kar kapıda",
+      "link": "https://www.haberturk.com/meteoroloji-pazar-gununden-itibaren-sicakliklarin-dusecegini-ve-firtina-beklendigini-duyurdu-3932644",
+      "source": "Habertürk",
+      "published_at": "2026-12-05T23:39:16Z"
+    },
     {
       "title": "Yunan generalden F-35 analizi: Yunanistan için uzun vadeli sorun",
       "link": "https://www.ensonhaber.com/yunan-generalden-f-35-analizi-yunanistan-icin-uzun-vadeli-sorun-h1588570",
@@ -558,12 +576,6 @@
       "published_at": "2026-12-05T18:49:36Z"
     },
     {
-      "title": "İstanbul'da kar kapıda",
-      "link": "https://www.haberturk.com/meteoroloji-pazar-gununden-itibaren-sicakliklarin-dusecegini-ve-firtina-beklendigini-duyurdu-3932644",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T18:48:00Z"
-    },
-    {
       "title": "Nathan Ake: Bizler için zor bir durum",
       "link": "https://www.ensonhaber.com/nathan-ake-bizler-icin-zor-bir-durum-h1588539",
       "source": "Ensonhaber",
@@ -742,18 +754,6 @@
       "link": "https://www.ensonhaber.com/denizli-basket-bursaspor-basketbolu-maglup-etti-h1588529",
       "source": "Ensonhaber",
       "published_at": "2026-12-05T17:19:08Z"
-    },
-    {
-      "title": "İstanbul'a kar geliyor",
-      "link": "https://www.trthaber.com/haber/turkiye/istanbula-kar-geliyor-965563.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-05T17:17:00Z"
-    },
-    {
-      "title": "K2 Kamikaze İHA ilk canlı atışını AZAK E6 ile yaptı",
-      "link": "https://www.ensonhaber.com/k2-kamikaze-iha-ilk-canli-atisini-azak-e6-ile-yapti-h1588528",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T17:10:30Z"
     }
   ]
 }
