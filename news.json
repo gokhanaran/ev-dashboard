@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:02:47.734865Z",
+  "generated_at": "2026-12-05T00:07:50.939935Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Hürmüz yakınlarında ABD F-16'sı düştü! Trump'tan açıklama geldi",
+      "link": "https://www.sozcu.com.tr/hurmuz-yakinlarinda-abd-f16si-dustu-trumptan-aciklama-geldi-p386862",
+      "source": "Sözcü",
+      "published_at": "2026-12-05T00:06:26Z"
+    },
     {
       "title": "Beşiktaş-Panathinaikos maçı sonrası ortalık karıştı: 1'i polis 4 yaralı",
       "link": "https://www.sozcu.com.tr/besiktaspanathinaikos-maci-sonrasi-ortalik-karisti-1i-polis-4-yarali-p386861",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/cansevgililer-suc-orgutune-buyuk-darbe-9-ilde-80-kisi-gozaltina-alindi-p386829",
       "source": "Sözcü",
       "published_at": "2026-12-04T17:46:26Z"
-    },
-    {
-      "title": "Yapay zeka cinayeti aydınlattı",
-      "link": "https://www.haberturk.com/gundem/diyarbakir-da-15-yildir-aranan-cinayet-suphelisi-bursa-da-yakalanarak-tutuklandi-3932454",
-      "source": "Habertürk",
-      "published_at": "2026-12-04T17:45:41Z"
     }
   ]
 }
