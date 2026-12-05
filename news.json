@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:52:42.844560Z",
+  "generated_at": "2026-12-05T00:02:47.734865Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 5
+      "items": 6
     },
     {
       "source": "Sözcü",
@@ -36,16 +36,22 @@
   ],
   "items": [
     {
-      "title": "Son dakika... Tunç Soyer'e tahliye kararı",
-      "link": "https://www.sozcu.com.tr/son-dakika-tunc-soyer-e-tahliye-karari-p386835",
+      "title": "Beşiktaş-Panathinaikos maçı sonrası ortalık karıştı: 1'i polis 4 yaralı",
+      "link": "https://www.sozcu.com.tr/besiktaspanathinaikos-maci-sonrasi-ortalik-karisti-1i-polis-4-yarali-p386861",
       "source": "Sözcü",
-      "published_at": "2026-12-04T23:51:32Z"
+      "published_at": "2026-12-04T23:58:55Z"
     },
     {
       "title": "ABD'ye ait bir F 16 uçağı düştü",
       "link": "https://www.haberturk.com/dunya/son-dakika-abd-ye-ait-bir-f-16-ucagi-dustu-3932497",
       "source": "Habertürk",
-      "published_at": "2026-12-04T23:49:24Z"
+      "published_at": "2026-12-04T23:51:38Z"
+    },
+    {
+      "title": "Son dakika... Tunç Soyer'e tahliye kararı",
+      "link": "https://www.sozcu.com.tr/son-dakika-tunc-soyer-e-tahliye-karari-p386835",
+      "source": "Sözcü",
+      "published_at": "2026-12-04T23:51:32Z"
     },
     {
       "title": "Maç sonrası kavga: 4 yaralı",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/diyarbakir-da-15-yildir-aranan-cinayet-suphelisi-bursa-da-yakalanarak-tutuklandi-3932454",
       "source": "Habertürk",
       "published_at": "2026-12-04T17:45:41Z"
-    },
-    {
-      "title": "Gördüğü kırmızı kart İspanya'da gündem olmuştu! Altay Bayındır'ın geleceği belli oldu",
-      "link": "https://www.sozcu.com.tr/kirmizi-kart-sonrasi-giraldezden-altay-bayindir-aciklamasi-p386833",
-      "source": "Sözcü",
-      "published_at": "2026-12-04T17:43:53Z"
     }
   ]
 }
