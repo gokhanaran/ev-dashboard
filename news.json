@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:32:19.566041Z",
+  "generated_at": "2026-12-05T07:37:24.077371Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,6 +36,30 @@
   ],
   "items": [
     {
+      "title": "Davut Gül: Başıboş sokak hayvanları konusu gündemimizden çıktı",
+      "link": "https://www.ensonhaber.com/davut-gul-basibos-sokak-hayvanlari-konusu-gundemimizden-cikti-h1588368",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T07:37:09Z"
+    },
+    {
+      "title": "400.000 kilometreye kadar sanayi yolu görmeyen otomobiller belli oldu",
+      "link": "https://www.sozcu.com.tr/400-000-kilometreye-kadar-sanayi-yolu-gormeyen-otomobiller-belli-oldu-p386919",
+      "source": "Sözcü",
+      "published_at": "2026-12-05T07:36:24Z"
+    },
+    {
+      "title": "NBA Kupası'nda yarı final bileti Spurs'ün",
+      "link": "https://www.sozcu.com.tr/nba-kupasi-nda-yari-final-bileti-spurs-un-p386918",
+      "source": "Sözcü",
+      "published_at": "2026-12-05T07:34:41Z"
+    },
+    {
+      "title": "İsveç'te Messi-Ronaldo tartışması kavgaya dönüştü: Bir kişi hayatını kaybetti",
+      "link": "https://www.ensonhaber.com/isvecte-messi-ronaldo-tartismasi-kavgaya-donustu-bir-kisi-hayatini-kaybetti-h1588367",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T07:31:57Z"
+    },
+    {
       "title": "Arda Turan'dan olay pankarta tepki: 'Hayal kırıklığına uğradım'",
       "link": "https://www.sozcu.com.tr/arda-turandan-olay-pankarta-tepki-hayal-kirikligina-ugradim-p386915",
       "source": "Sözcü",
@@ -60,6 +84,12 @@
       "published_at": "2026-12-05T07:30:30Z"
     },
     {
+      "title": "Anthropic yatırımcısı Tallinn: Yapay zeka kontrol altına alınmazsa birkaç yıl içinde insanlığın sonu gelebilir",
+      "link": "https://www.trthaber.com/haber/dunya/anthropic-yatirimcisi-tallinn-yapay-zeka-kontrol-altina-alinmazsa-birkac-yil-icinde-insanligin-sonu-gelebilir-965514.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-05T07:28:00Z"
+    },
+    {
       "title": "Çölün ortasına 20 binden fazlasını yığdılar şimdi milyonlarca dolar kazanıyorlar",
       "link": "https://www.sozcu.com.tr/colun-ortasina-20-binden-fazlasini-yigdilar-simdi-milyonlarca-dolar-kazaniyorlar-p386916",
       "source": "Sözcü",
@@ -78,7 +108,7 @@
       "published_at": "2026-12-05T07:19:54Z"
     },
     {
-      "title": "Beşiktaş'ın transfer etmek istediği Dodi Lukebakio için, Benfica'dan yanıt",
+      "title": "Beşiktaş'ın transfer etmek istediği Dodi Lukebakio için Benfica'dan yanıt",
       "link": "https://www.ensonhaber.com/besiktasin-transfer-etmek-istedigi-dodi-lukebakio-icin-benficadan-yanit-h1588363",
       "source": "Ensonhaber",
       "published_at": "2026-12-05T07:19:31Z"
@@ -724,36 +754,6 @@
       "link": "https://www.sozcu.com.tr/sevgilisinin-eski-asklari-hakkindaki-sozleri-olay-oldu-benden-daha-yakisiklilar-p386876",
       "source": "Sözcü",
       "published_at": "2026-12-05T05:12:16Z"
-    },
-    {
-      "title": "Diyarbakır merkezli dolandırıcılık operasyonunda 12 tutuklama",
-      "link": "https://www.trthaber.com/haber/turkiye/diyarbakir-merkezli-dolandiricilik-operasyonunda-12-tutuklama-965509.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-05T05:02:00Z"
-    },
-    {
-      "title": "İBB Meclisi'nde sandalye dağılımı değişti: İki üye daha AK Parti'ye katıldı",
-      "link": "https://www.sozcu.com.tr/ibb-meclisi-nde-sandalye-dagilimi-degisti-iki-uye-daha-ak-parti-ye-katildi-p386873",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T05:00:21Z"
-    },
-    {
-      "title": "Kayseri'de kış lastiği denetimi: 194 araç kontrol edildi",
-      "link": "https://www.ensonhaber.com/kayseride-kis-lastigi-denetimi-194-arac-kontrol-edildi-h1588323",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T04:58:56Z"
-    },
-    {
-      "title": "Bu hafta sadece tek bir yatırım aracı kazandırdı",
-      "link": "https://www.sozcu.com.tr/bu-hafta-sadece-tek-bir-yatirim-araci-kazandirdi-p386872",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T04:48:50Z"
-    },
-    {
-      "title": "Milyonlarca çalışanın gözü asgari ücrette! Ankara kulislerinde konuşulan 3 formül ortaya çıktı",
-      "link": "https://www.sozcu.com.tr/milyonlarca-calisanin-gozu-asgari-ucrette-ankara-kulislerinde-konusulan-3-formul-ortaya-cikti-p386871",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T04:41:05Z"
     }
   ]
 }
