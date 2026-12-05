@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:47:33.250493Z",
+  "generated_at": "2026-12-05T07:52:37.433963Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,16 +36,40 @@
   ],
   "items": [
     {
+      "title": "Demet Özdemir'den Mardin'de halay şovu",
+      "link": "https://www.sozcu.com.tr/demet-ozdemirden-mardinde-halay-sovu-p386926",
+      "source": "Sözcü",
+      "published_at": "2026-12-05T07:50:34Z"
+    },
+    {
+      "title": "İstanbul'da sentetik ecza imalathanesine düzenlenen operasyoda 6 şüpheli gözaltına alındı",
+      "link": "https://www.ensonhaber.com/istanbulda-sentetik-ecza-imalathanesine-duzenlenen-operasyoda-6-supheli-gozaltina-alindi-h1588371",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T07:49:03Z"
+    },
+    {
       "title": "Aleksey Batrakov, sakatlığıyla ilgili soruya yanıt verdi",
       "link": "https://www.ensonhaber.com/aleksey-batrakov-sakatligiyla-ilgili-soruya-yanit-verdi-h1588345",
       "source": "Ensonhaber",
       "published_at": "2026-12-05T07:47:08Z"
     },
     {
+      "title": "Eğlence mekanının sahibi kazada öldü",
+      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-eglence-mekani-club-areenanin-sahibi-56-yasindaki-kamil-issi-kazada-oldu-3932532",
+      "source": "Habertürk",
+      "published_at": "2026-12-05T07:46:38Z"
+    },
+    {
       "title": "9 dizi birden ekranlara veda ediyor",
       "link": "https://www.sozcu.com.tr/9-dizi-birden-ekranlara-veda-ediyor-p386913",
       "source": "Sözcü",
       "published_at": "2026-12-05T07:46:29Z"
+    },
+    {
+      "title": "İran: ABDye ait F16 savaş uçağı başka bir F16'dan atılan füzeyle vuruldu",
+      "link": "https://www.trthaber.com/haber/dunya/iran-abdye-ait-f-16-savas-ucagi-baska-bir-f-16dan-atilan-fuzeyle-vuruldu-965516.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-05T07:44:00Z"
     },
     {
       "title": "Okan Buruk, Victor Osimhen'in son durumunu açıkladı",
@@ -66,10 +90,22 @@
       "published_at": "2026-12-05T07:41:43Z"
     },
     {
+      "title": "İBB'de 14 kişi AK Parti'ye katıldı",
+      "link": "https://www.haberturk.com/gundem/son-dakika-ibb-meclisinden-2-uye-ve-eski-iyi-parti-yoneticilerinin-de-aralarinda-bulundugu-14-kisi-ak-partiye-katildi-3932520",
+      "source": "Habertürk",
+      "published_at": "2026-12-05T07:41:41Z"
+    },
+    {
       "title": "Kredi kartından taksitli nakit avans çekenler yandı",
       "link": "https://www.sozcu.com.tr/kredi-kartindan-taksitli-nakit-avans-cekenler-yandi-p386923",
       "source": "Sözcü",
       "published_at": "2026-12-05T07:41:19Z"
+    },
+    {
+      "title": "F 1'de sezon Abu Dabi GP ile sona eriyor",
+      "link": "https://www.haberturk.com/spor/formula-1-de-sezon-abu-dabi-gp-ile-tamamlanacak-3932530",
+      "source": "Habertürk",
+      "published_at": "2026-12-05T07:40:51Z"
     },
     {
       "title": "Hatay'da kuyuya düşerek can veren Nefes’in su birikintisinde oynadığı anlar",
@@ -88,12 +124,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-haberi-istanbul-da-alevler-bir-cocugu-aldi-3932506",
       "source": "Habertürk",
       "published_at": "2026-12-05T07:39:35Z"
-    },
-    {
-      "title": "İBB'de 14 kişi AK Parti'ye katıldı",
-      "link": "https://www.haberturk.com/gundem/son-dakika-ibb-meclisinden-2-uye-ve-eski-iyi-parti-yoneticilerinin-de-aralarinda-bulundugu-14-kisi-ak-partiye-katildi-3932520",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T07:38:34Z"
     },
     {
       "title": "Rekor rekolte çiftçiyi ağlattı: Tonlarca mahsul yol kenarında kaldı",
@@ -724,36 +754,6 @@
       "link": "https://www.haberturk.com/magazin/foto/murat-dalkilic-eski-sevgilileri-benden-yakisikli-3932439",
       "source": "Habertürk",
       "published_at": "2026-12-05T05:43:26Z"
-    },
-    {
-      "title": "15 yıllık 'Sevda Ayhan' düğümü çözülmeye başladı! Bir çocuk annesi öldürüldü mü?",
-      "link": "https://www.sozcu.com.tr/15-yillik-sevda-ayhan-dugumu-cozulmeye-basladi-bir-cocuk-annesi-olduruldu-mu-p386883",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T05:42:46Z"
-    },
-    {
-      "title": "Biri 270 bin diğeri bin 500 dedi! Aynı işleme 180 kat fazla fatura",
-      "link": "https://www.sozcu.com.tr/biri-270-bin-digeri-bin-500-dedi-ayni-isleme-180-kat-fazla-fatura-p386885",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T05:42:22Z"
-    },
-    {
-      "title": "Muğla’nın su ürünleri ihracatı Ege’nin ihracatına güç kattı",
-      "link": "https://www.ensonhaber.com/muglanin-su-urunleri-ihracati-egenin-ihracatina-guc-katti-h1588327",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T05:38:19Z"
-    },
-    {
-      "title": "Başakşehir - Fenerbahçe: Muhtemel 11'ler",
-      "link": "https://www.ensonhaber.com/basaksehir-fenerbahce-muhtemel-11ler-60765-h1588326",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T05:37:55Z"
-    },
-    {
-      "title": "\"2026'yı sevmedim\"",
-      "link": "https://www.haberturk.com/magazin/berkay-2026-yi-sevmedim-3932468",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T05:36:26Z"
     }
   ]
 }
