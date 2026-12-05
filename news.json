@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:43:37.791552Z",
+  "generated_at": "2026-12-05T16:48:43.218164Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,6 +36,18 @@
   ],
   "items": [
     {
+      "title": "VAR'da incelendi! Başakşehir'in Fenerbahçe maçında golü iptal oldu",
+      "link": "https://www.ensonhaber.com/varda-incelendi-basaksehirin-fenerbahce-macinda-golu-iptal-oldu-h1588525",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T16:46:35Z"
+    },
+    {
+      "title": "Besnik Hasi'den penaltı isyanı! 'Hakem iyi değildi'",
+      "link": "https://www.sozcu.com.tr/besnik-hasi-den-penalti-isyani-hakem-iyi-degildi-p387027",
+      "source": "Sözcü",
+      "published_at": "2026-12-05T16:44:40Z"
+    },
+    {
       "title": "Canlı | Başakşehir-Fenerbahçe maçı canlı anlatım",
       "link": "https://www.sozcu.com.tr/canli-veya-basaksehir-fenerbahce-maci-canli-anlatim-p387006",
       "source": "Sözcü",
@@ -46,12 +58,6 @@
       "link": "https://www.ensonhaber.com/bolu-daginda-kar-yagisi-basladi-yesil-alanlar-beyaza-burundu-h1588524",
       "source": "Ensonhaber",
       "published_at": "2026-12-05T16:32:44Z"
-    },
-    {
-      "title": "Heyecan sürüyor!",
-      "link": "https://www.haberturk.com/spor/basaksehir-fenerbahce-maci-canli-anlatim-basaksehir-fb-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-iste-muhtemel-11-ler-ve-mac-kadrosu-3932515",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T16:32:34Z"
     },
     {
       "title": "Ev sahibinin şüphesi doğru çıktı: Gizli kamera her şeyi ortaya çıkardı",
@@ -468,12 +474,6 @@
       "published_at": "2026-12-05T14:33:28Z"
     },
     {
-      "title": "Kışın evinizi sıcak tutan saat 16.00 kuralı",
-      "link": "https://www.haberturk.com/bilgi/kisin-evinizi-sicak-tutan-saat-16-00-kurali-ustelik-hicbir-masrafi-yok-3931556",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T14:33:26Z"
-    },
-    {
       "title": "Ahmed Şara: 3 milyondan fazla mülteci Suriye'ye gönüllü dönüş yaptı",
       "link": "https://www.ensonhaber.com/ahmed-sara-3-milyondan-fazla-multeci-suriyeye-gonullu-donus-yapti-h1588500",
       "source": "Ensonhaber",
@@ -582,12 +582,6 @@
       "published_at": "2026-12-05T14:01:44Z"
     },
     {
-      "title": "Bıçakla öldürüldü! Aracı gasp edildi",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haber-onur-hizir-bicakla-olduruldu-araci-gasp-edildi-rize-haberleri-3932564",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T14:01:37Z"
-    },
-    {
       "title": "Pistte feci ölüm!",
       "link": "https://www.haberturk.com/son-dakika-adanada-ucak-pervanesine-carpti-hayatini-kaybetti-3932599",
       "source": "Habertürk",
@@ -678,15 +672,15 @@
       "published_at": "2026-12-05T13:40:30Z"
     },
     {
-      "title": "Tip 2 diyabet, Alzheimer hastalığı riskini yüzde 53 artırıyor",
-      "link": "https://www.haberturk.com/tip-2-diyabet-alzheimer-hastaligi-riskini-yuzde-53-artiriyor-3932595",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T13:39:46Z"
-    },
-    {
       "title": "Galatasaray, BOTAŞ'ı 30 sayı farkla geçti",
       "link": "https://www.sozcu.com.tr/galatasaray-botasi-30-sayi-farkla-gecti-p387001",
       "source": "Sözcü",
+      "published_at": "2026-12-05T13:39:46Z"
+    },
+    {
+      "title": "Tip 2 diyabet, Alzheimer hastalığı riskini yüzde 53 artırıyor",
+      "link": "https://www.haberturk.com/tip-2-diyabet-alzheimer-hastaligi-riskini-yuzde-53-artiriyor-3932595",
+      "source": "Habertürk",
       "published_at": "2026-12-05T13:39:46Z"
     },
     {
@@ -754,6 +748,12 @@
       "link": "https://www.ensonhaber.com/galatasaraydan-botasa-30-sayilik-fark-h1588476",
       "source": "Ensonhaber",
       "published_at": "2026-12-05T13:30:01Z"
+    },
+    {
+      "title": "K2 Kamikaze İHA kamikaze kullanımına yeni bir boyut kattı",
+      "link": "https://www.trthaber.com/haber/gundem/k2-kamikaze-iha-kamikaze-kullanimina-yeni-bir-boyut-katti-965555.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-05T13:28:00Z"
     }
   ]
 }
