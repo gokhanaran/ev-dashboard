@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T00:12:53.890548Z",
+  "generated_at": "2026-12-05T00:17:57.096119Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,22 @@
   ],
   "items": [
     {
+      "title": "Edirne’de vize merkezine silahlı saldırı: 2 şüpheli yakalandı",
+      "link": "https://www.ensonhaber.com/edirnede-vize-merkezine-silahli-saldiri-2-supheli-yakalandi-h1588315",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T00:17:05Z"
+    },
+    {
       "title": "Hürmüz yakınlarında ABD F-16'sı düştü! Trump'tan açıklama geldi",
       "link": "https://www.sozcu.com.tr/hurmuz-yakinlarinda-abd-f16si-dustu-trumptan-aciklama-geldi-p386862",
       "source": "Sözcü",
       "published_at": "2026-12-05T00:08:20Z"
+    },
+    {
+      "title": "ABD'ye ait bir F 16 uçağı düştü",
+      "link": "https://www.haberturk.com/dunya/son-dakika-abd-ye-ait-bir-f-16-ucagi-dustu-3932497",
+      "source": "Habertürk",
+      "published_at": "2026-12-05T00:05:48Z"
     },
     {
       "title": "Beşiktaş-Panathinaikos maçı sonrası ortalık karıştı: 1'i polis 4 yaralı",
@@ -48,10 +60,10 @@
       "published_at": "2026-12-04T23:58:55Z"
     },
     {
-      "title": "ABD'ye ait bir F 16 uçağı düştü",
-      "link": "https://www.haberturk.com/dunya/son-dakika-abd-ye-ait-bir-f-16-ucagi-dustu-3932497",
-      "source": "Habertürk",
-      "published_at": "2026-12-04T23:51:38Z"
+      "title": "ABD'ye ait F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü",
+      "link": "https://www.ensonhaber.com/abdye-ait-f-16-savas-ucagi-hurmuz-bogazi-yakinlarinda-dustu-h1588314",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-04T23:55:53Z"
     },
     {
       "title": "Son dakika... Tunç Soyer'e tahliye kararı",
@@ -64,12 +76,6 @@
       "link": "https://www.haberturk.com/gundem/mac-sonrasi-kavga-4-yarali-3932499",
       "source": "Habertürk",
       "published_at": "2026-12-04T23:47:29Z"
-    },
-    {
-      "title": "ABD'ye ait F-16 savaş uçağı Hürmüz Boğazı yakınlarında düştü",
-      "link": "https://www.ensonhaber.com/abdye-ait-f-16-savas-ucagi-hurmuz-bogazi-yakinlarinda-dustu-h1588314",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-04T23:35:15Z"
     },
     {
       "title": "Zelenskiy: Bağlantımız yok",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/dunya/pakistan-basbakani-serif-ten-abd-ve-iran-a-davet-3932456",
       "source": "Habertürk",
       "published_at": "2026-12-04T17:47:17Z"
-    },
-    {
-      "title": "‘Cansevgililer’ suç örgütüne büyük darbe: 9 ilde 80 kişi gözaltına alındı",
-      "link": "https://www.sozcu.com.tr/cansevgililer-suc-orgutune-buyuk-darbe-9-ilde-80-kisi-gozaltina-alindi-p386829",
-      "source": "Sözcü",
-      "published_at": "2026-12-04T17:46:26Z"
     }
   ]
 }
