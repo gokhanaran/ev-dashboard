@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:24:25.488288Z",
+  "generated_at": "2026-12-05T23:29:30.428006Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bitcoin'de satış dalgası derinleşiyor: 41 bin dolar seviyesine geriledi",
+      "link": "https://www.ensonhaber.com/bitcoinde-satis-dalgasi-derinlesiyor-41-bin-dolar-seviyesine-geriledi-h1588569",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T23:26:54Z"
+    },
     {
       "title": "Manisa’da minibüs şarampole devrildi: 7 yaralı",
       "link": "https://www.haberturk.com/manisada-minibus-sarampole-devrildi-7-yarali-3932674",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/canli-veya-basaksehir-fenerbahce-maci-canli-anlatim-p387006",
       "source": "Sözcü",
       "published_at": "2026-12-05T17:10:25Z"
-    },
-    {
-      "title": "Hull City deplasmanda 2 golle kazandı!",
-      "link": "https://www.haberturk.com/hull-city-bournemouth-deplasmanindan-galibiyetle-ayrildi-3932636-spor",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T17:06:55Z"
     }
   ]
 }
