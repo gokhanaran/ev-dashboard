@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:03:56.900340Z",
+  "generated_at": "2026-12-05T17:14:04.406887Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,6 +36,18 @@
   ],
   "items": [
     {
+      "title": "K2 Kamikaze İHA ilk canlı atışını AZAK E6 ile yaptı",
+      "link": "https://www.ensonhaber.com/k2-kamikaze-iha-ilk-canli-atisini-azak-e6-ile-yapti-h1588528",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T17:10:30Z"
+    },
+    {
+      "title": "Canlı | Başakşehir-Fenerbahçe maçı canlı anlatım",
+      "link": "https://www.sozcu.com.tr/canli-veya-basaksehir-fenerbahce-maci-canli-anlatim-p387006",
+      "source": "Sözcü",
+      "published_at": "2026-12-05T17:10:25Z"
+    },
+    {
       "title": "Hull City, Bournemouth deplasmanından galibiyetle ayrıldı",
       "link": "https://www.ensonhaber.com/hull-city-bournemouth-deplasmanindan-galibiyetle-ayrildi-h1588527",
       "source": "Ensonhaber",
@@ -60,28 +72,10 @@
       "published_at": "2026-12-05T16:56:42Z"
     },
     {
-      "title": "Canlı | Başakşehir-Fenerbahçe maçı canlı anlatım",
-      "link": "https://www.sozcu.com.tr/canli-veya-basaksehir-fenerbahce-maci-canli-anlatim-p387006",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T16:53:58Z"
-    },
-    {
       "title": "Sağlıkçıları darbeden belediye başkanı ve 2 yakını tutuklandı",
       "link": "https://www.sozcu.com.tr/saglikcilari-darbeden-belediye-baskani-ve-2-yakini-tutuklandi-p387030",
       "source": "Sözcü",
       "published_at": "2026-12-05T16:52:56Z"
-    },
-    {
-      "title": "Başakşehirli taraftarlardan, Filistin'e destek!",
-      "link": "https://www.haberturk.com/spor/basaksehirli-taraftarlardan-filistin-e-destek-3932634",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T16:52:34Z"
-    },
-    {
-      "title": "Fenerbahçe deplasmanda 3 puan arıyor",
-      "link": "https://www.haberturk.com/spor/basaksehir-fenerbahce-maci-canli-anlatim-basaksehir-fb-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-iste-muhtemel-11-ler-ve-mac-kadrosu-3932515",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T16:51:03Z"
     },
     {
       "title": "Besnik Hasi'den Alanyaspor maçı açıklaması: Bizim için zor oldu",
@@ -178,6 +172,12 @@
       "link": "https://www.haberturk.com/zonguldak-ta-halk-otobusunden-inerken-dusen-78-yasindaki-kadin-oldu-3932631",
       "source": "Habertürk",
       "published_at": "2026-12-05T16:22:55Z"
+    },
+    {
+      "title": "Başakşehirli taraftarlardan, Filistin'e destek",
+      "link": "https://www.ensonhaber.com/basaksehirli-taraftarlardan-filistine-destek-h1588521",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T16:22:01Z"
     },
     {
       "title": "Besnik Hasi'den hakem tepkisi!",
@@ -534,12 +534,6 @@
       "published_at": "2026-12-05T14:33:28Z"
     },
     {
-      "title": "Kışın evinizi sıcak tutan saat 16.00 kuralı",
-      "link": "https://www.haberturk.com/bilgi/kisin-evinizi-sicak-tutan-saat-16-00-kurali-ustelik-hicbir-masrafi-yok-3931556",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T14:33:26Z"
-    },
-    {
       "title": "Ahmed Şara: 3 milyondan fazla mülteci Suriye'ye gönüllü dönüş yaptı",
       "link": "https://www.ensonhaber.com/ahmed-sara-3-milyondan-fazla-multeci-suriyeye-gonullu-donus-yapti-h1588500",
       "source": "Ensonhaber",
@@ -642,12 +636,6 @@
       "published_at": "2026-12-05T14:01:44Z"
     },
     {
-      "title": "Bıçakla öldürüldü! Aracı gasp edildi",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haber-onur-hizir-bicakla-olduruldu-araci-gasp-edildi-rize-haberleri-3932564",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T14:01:37Z"
-    },
-    {
       "title": "Pistte feci ölüm!",
       "link": "https://www.haberturk.com/son-dakika-adanada-ucak-pervanesine-carpti-hayatini-kaybetti-3932599",
       "source": "Habertürk",
@@ -738,15 +726,15 @@
       "published_at": "2026-12-05T13:40:30Z"
     },
     {
-      "title": "Tip 2 diyabet, Alzheimer hastalığı riskini yüzde 53 artırıyor",
-      "link": "https://www.haberturk.com/tip-2-diyabet-alzheimer-hastaligi-riskini-yuzde-53-artiriyor-3932595",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T13:39:46Z"
-    },
-    {
       "title": "Galatasaray, BOTAŞ'ı 30 sayı farkla geçti",
       "link": "https://www.sozcu.com.tr/galatasaray-botasi-30-sayi-farkla-gecti-p387001",
       "source": "Sözcü",
+      "published_at": "2026-12-05T13:39:46Z"
+    },
+    {
+      "title": "Tip 2 diyabet, Alzheimer hastalığı riskini yüzde 53 artırıyor",
+      "link": "https://www.haberturk.com/tip-2-diyabet-alzheimer-hastaligi-riskini-yuzde-53-artiriyor-3932595",
+      "source": "Habertürk",
       "published_at": "2026-12-05T13:39:46Z"
     },
     {
@@ -754,6 +742,18 @@
       "link": "https://www.ensonhaber.com/asgari-ucrette-pazarliklar-basliyor-iste-partilerin-talepleri-95225-h1588484",
       "source": "Ensonhaber",
       "published_at": "2026-12-05T13:39:18Z"
+    },
+    {
+      "title": "Beşiktaş, Samsunspor maçı hazırlıklarını tamamladı",
+      "link": "https://www.ensonhaber.com/besiktas-samsunspor-maci-hazirliklarini-tamamladi-h1588483",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T13:37:43Z"
+    },
+    {
+      "title": "Polonezköy: Osmanlı hoşgörüsünün çarpıcı örneği",
+      "link": "https://www.ensonhaber.com/yazarlar/mustafa-armagan/polonezkoy-osmanli-hosgorusunun-carpici-ornegi",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T13:37:07Z"
     }
   ]
 }
