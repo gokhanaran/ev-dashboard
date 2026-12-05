@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:59:08.832745Z",
+  "generated_at": "2026-12-05T23:04:13.192928Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "İzmir'de 48 kaçak göçmen yakalandı",
+      "link": "https://www.ensonhaber.com/izmirde-48-kacak-gocmen-yakalandi-27904-h1588568",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T23:02:22Z"
+    },
     {
       "title": "Rusya: Ukrayna'nın NATO'ya üye olmasına asla izin vermeyeceğiz",
       "link": "https://www.ensonhaber.com/rusya-ukraynanin-natoya-uye-olmasina-asla-izin-vermeyecegiz-h1588567",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/spor/erzicanspor-dan-turkiye-kupasi-ndaki-fenerbahce-maci-icin-cagri-3932625",
       "source": "Habertürk",
       "published_at": "2026-12-05T15:34:45Z"
-    },
-    {
-      "title": "Ava giden güvenlik korucusu ölü bulundu",
-      "link": "https://www.haberturk.com/gundem/ava-giden-guvenlik-korucusu-olu-bulundu-3932622",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T15:33:15Z"
     }
   ]
 }
