@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:09:16.950608Z",
+  "generated_at": "2026-12-05T23:24:25.488288Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Manisa’da minibüs şarampole devrildi: 7 yaralı",
+      "link": "https://www.haberturk.com/manisada-minibus-sarampole-devrildi-7-yarali-3932674",
+      "source": "Habertürk",
+      "published_at": "2026-12-05T23:17:00Z"
+    },
     {
       "title": "İzmir'de 48 kaçak göçmen yakalandı",
       "link": "https://www.ensonhaber.com/izmirde-48-kacak-gocmen-yakalandi-27904-h1588568",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/hull-city-bournemouth-deplasmanindan-galibiyetle-ayrildi-3932636-spor",
       "source": "Habertürk",
       "published_at": "2026-12-05T17:06:55Z"
-    },
-    {
-      "title": "Hull City, Bournemouth deplasmanından galibiyetle ayrıldı",
-      "link": "https://www.ensonhaber.com/hull-city-bournemouth-deplasmanindan-galibiyetle-ayrildi-h1588527",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T17:02:22Z"
     }
   ]
 }
