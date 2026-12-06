@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T23:54:50.372327Z",
+  "generated_at": "2026-12-06T03:49:25.659545Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "source": "Sözcü",
@@ -36,16 +36,124 @@
   ],
   "items": [
     {
-      "title": "Dışişleri Bakanı Fidan: İsrail işleri karmaşık hale getiriyor",
-      "link": "https://www.ensonhaber.com/disisleri-bakani-fidan-israil-isleri-karmasik-hale-getiriyor-h1588571",
+      "title": "Manchester City deplasmanda Brentford'a takıldı",
+      "link": "https://www.ensonhaber.com/manchester-city-deplasmanda-brentforda-takildi-h1588584",
       "source": "Ensonhaber",
-      "published_at": "2026-12-05T23:53:39Z"
+      "published_at": "2026-12-06T03:40:10Z"
     },
     {
       "title": "İstanbul'da kar başladı: Sokaklar beyaza büründü",
       "link": "https://www.sozcu.com.tr/istanbulda-kar-basladi-sokaklar-beyaza-burundu-p387065",
       "source": "Sözcü",
-      "published_at": "2026-12-05T23:51:44Z"
+      "published_at": "2026-12-06T03:30:37Z"
+    },
+    {
+      "title": "Bursa'da darp ettikleri kadını taksiye bindirip kaçtılar",
+      "link": "https://www.ensonhaber.com/bursada-darp-ettikleri-kadini-taksiye-bindirip-kactilar-h1588583",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T03:29:11Z"
+    },
+    {
+      "title": "Sandıklar kuruldu... KKTC tarihinde bir ilk yaşanıyor",
+      "link": "https://www.sozcu.com.tr/sandiklar-kuruldu-kktc-tarihinde-bir-ilk-yasaniyor-p387072",
+      "source": "Sözcü",
+      "published_at": "2026-12-06T03:25:46Z"
+    },
+    {
+      "title": "Rize'de yamaçtan kopan kaya parçaları eve çarptı",
+      "link": "https://www.ensonhaber.com/rizede-yamactan-kopan-kaya-parcalari-eve-carpti-h1588582",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T03:06:37Z"
+    },
+    {
+      "title": "KKTC sandık başında",
+      "link": "https://www.trthaber.com/haber/dunya/kktc-sandik-basinda-965581.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-06T03:05:00Z"
+    },
+    {
+      "title": "Yemen ordusu Husilere hava saldırıları düzenledi",
+      "link": "https://www.trthaber.com/haber/dunya/yemen-ordusu-husilere-hava-saldirilari-duzenledi-965580.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-06T03:01:00Z"
+    },
+    {
+      "title": "Türkiye'nin Afrika hamlesi İsrail basınında: 16 ülkede Türk İHA'ları gökyüzünde",
+      "link": "https://www.ensonhaber.com/turkiyenin-afrika-hamlesi-israil-basininda-16-ulkede-turk-ihalari-gokyuzunde-h1588581",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T02:45:51Z"
+    },
+    {
+      "title": "Kayseri'de çıkan yangında kuaför küle döndü",
+      "link": "https://www.trthaber.com/haber/turkiye/kayseride-cikan-yanginda-kuafor-kule-dondu-965579.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-06T02:40:00Z"
+    },
+    {
+      "title": "Lecce deplasmanda Napoli'yi yendi",
+      "link": "https://www.ensonhaber.com/lecce-deplasmanda-napoliyi-yendi-h1588580",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T02:17:58Z"
+    },
+    {
+      "title": "Bursa’da samanlık alev alev yandı",
+      "link": "https://www.ensonhaber.com/bursada-samanlik-alev-alev-yandi-h1588579",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T02:10:40Z"
+    },
+    {
+      "title": "Balıkesir'de kamyonun çarptığı kadın yaşamını yitirdi",
+      "link": "https://www.ensonhaber.com/balikesirde-kamyonun-carptigi-kadin-yasamini-yitirdi-h1588578",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T01:50:34Z"
+    },
+    {
+      "title": "İran: ABD'ye ait F-16 başka bir ABD savaş uçağından atılan füzeyle vuruldu",
+      "link": "https://www.ensonhaber.com/iran-abdye-ait-f-16-baska-bir-abd-savas-ucagindan-atilan-fuzeyle-vuruldu-h1588577",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T01:36:10Z"
+    },
+    {
+      "title": "İstanbul Sarıyer'de kar yağışı etkili oldu",
+      "link": "https://www.ensonhaber.com/istanbul-sariyerde-kar-yagisi-etkili-oldu-h1588576",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T01:29:46Z"
+    },
+    {
+      "title": "Konya'da devrilen tırın sürücüsü öldü",
+      "link": "https://www.ensonhaber.com/konyada-devrilen-tirin-surucusu-oldu-h1588575",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T01:02:51Z"
+    },
+    {
+      "title": "İstanbul'da karla karışık yağmur etkili oldu",
+      "link": "https://www.trthaber.com/haber/turkiye/istanbulda-karla-karisik-yagmur-etkili-oldu-965578.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-06T01:02:00Z"
+    },
+    {
+      "title": "Kırıkkale'de 2 firari hükümlü yakalandı",
+      "link": "https://www.ensonhaber.com/kirikkalede-2-firari-hukumlu-yakalandi-h1588574",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T00:48:40Z"
+    },
+    {
+      "title": "İsrail'de 6 milletvekili, Eisenkot'un partisine katıldı",
+      "link": "https://www.ensonhaber.com/israilde-6-milletvekili-eisenkotun-partisine-katildi-h1588573",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T00:12:13Z"
+    },
+    {
+      "title": "Hakkari'de sis nedeniyle görüş mesafesi 10 metreye düştü",
+      "link": "https://www.ensonhaber.com/hakkaride-sis-nedeniyle-gorus-mesafesi-10-metreye-dustu-h1588572",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T00:06:30Z"
+    },
+    {
+      "title": "Dışişleri Bakanı Fidan: İsrail işleri karmaşık hale getiriyor",
+      "link": "https://www.ensonhaber.com/disisleri-bakani-fidan-israil-isleri-karmasik-hale-getiriyor-h1588571",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-05T23:53:39Z"
     },
     {
       "title": "İstanbul'da kar kapıda",
@@ -646,114 +754,6 @@
       "link": "https://www.sozcu.com.tr/fenerbahce-maci-sonrasi-emre-belozoglu-cilgina-dondu-nuri-sahin-sakinlestirdi-p387042",
       "source": "Sözcü",
       "published_at": "2026-12-05T18:17:36Z"
-    },
-    {
-      "title": "Elon Musk’ın babası Errol Musk yoğun bakımda",
-      "link": "https://www.sozcu.com.tr/elon-musk-in-babasi-errol-musk-yogun-bakimda-p387041",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T18:13:06Z"
-    },
-    {
-      "title": "Trabzonspor maçında yok! Emre Belözoğlu cezalı duruma düştü",
-      "link": "https://www.ensonhaber.com/trabzonspor-macinda-yok-emre-belozoglu-cezali-duruma-dustu-h1588535",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T18:10:32Z"
-    },
-    {
-      "title": "İstanbulspor, Ümraniyespor'u tek golle geçti",
-      "link": "https://www.ensonhaber.com/istanbulspor-umraniyesporu-tek-golle-gecti-h1588534",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T18:08:44Z"
-    },
-    {
-      "title": "Üç kent beyaza büründü",
-      "link": "https://www.haberturk.com/gundem/agri-kars-ve-ardahan-da-kar-yagisi-yasami-olumsuz-etkiledi-3932642",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T18:06:08Z"
-    },
-    {
-      "title": "Bakan Fidan, Doha'da mevkidaşlarıyla görüştü",
-      "link": "https://www.haberturk.com/dunya/bakan-fidan-doha-da-katar-iran-ve-r4-uye-ulkelerinin-disisleri-bakanlari-ile-gorustu-3932641",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T18:05:33Z"
-    },
-    {
-      "title": "Fenerbahçe aradığını bulamadı! Puan farkı 11’e yükseldi",
-      "link": "https://www.sozcu.com.tr/canli-veya-basaksehir-fenerbahce-maci-canli-anlatim-p387006",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T18:04:13Z"
-    },
-    {
-      "title": "İstanbulspor tek attı üç aldı!",
-      "link": "https://www.haberturk.com/istanbulspor-umraniyespor-mac-sonucu-iste-istanbulspor-umraniyespor-maci-ozeti-ve-golleri-1lig-3932640-spor",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T18:00:15Z"
-    },
-    {
-      "title": "Galata'daki martı figürü kaldırılacak",
-      "link": "https://www.trthaber.com/haber/turkiye/galatadaki-marti-figuru-kaldirilacak-965564.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-05T18:00:00Z"
-    },
-    {
-      "title": "İstanbul için kar ve fırtına uyarısı: Sıcaklık 0 dereceye düşecek",
-      "link": "https://www.ensonhaber.com/istanbul-icin-kar-ve-firtina-uyarisi-sicaklik-0-dereceye-dusecek-h1588533",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T17:57:52Z"
-    },
-    {
-      "title": "Fenerbahçe, Başakşehir ile berabere kaldı",
-      "link": "https://www.ensonhaber.com/basaksehir-fenerbahce-macinin-ilk-11leri-25685-h1588508",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T17:57:01Z"
-    },
-    {
-      "title": "ABD, Libya'daki vatandaşlarını güvenlik konusunda uyardı",
-      "link": "https://www.ensonhaber.com/abd-libyadaki-vatandaslarini-guvenlik-konusunda-uyardi-h1588532",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T17:53:35Z"
-    },
-    {
-      "title": "Adana’da pistte feci kaza: 41 yaşındaki adam hayatını kaybetti",
-      "link": "https://www.sozcu.com.tr/adana-da-pistte-feci-kaza-41-yasindaki-adam-hayatini-kaybetti-p387036",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T17:34:38Z"
-    },
-    {
-      "title": "\"Çocukken pazarda çalıştım\"",
-      "link": "https://www.haberturk.com/magazin/foto/rahimcan-kapkap-cocukken-pazarda-calistim-3932638",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T17:33:43Z"
-    },
-    {
-      "title": "Beyoğlu'nda okul duvarı yanında toprak kayması!",
-      "link": "https://www.haberturk.com/gundem/beyoglu-nda-okul-duvari-yaninda-toprak-kaymasi-3932639",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T17:30:07Z"
-    },
-    {
-      "title": "Fenerbahçe'ye büyük şok! Belözoğlu Trabzonspor maçında yok",
-      "link": "https://www.sozcu.com.tr/fenerbahceye-buyuk-sok-belozoglu-trabzonspor-macinda-yok-p387034",
-      "source": "Sözcü",
-      "published_at": "2026-12-05T17:27:18Z"
-    },
-    {
-      "title": "Ziraat Bankkart, Halkbank'ı rahat geçti",
-      "link": "https://www.ensonhaber.com/ziraat-bankkart-halkbanki-rahat-gecti-h1588530",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T17:23:39Z"
-    },
-    {
-      "title": "Aralık 2026 emekli promosyon kampanyası",
-      "link": "https://www.haberturk.com/bilgi/foto/emekli-promosyon-aralik-ayi-kampanyasi-2026-en-yuksek-emekli-promosyon-veren-banka-hangisi-ve-ne-kadar-3932637",
-      "source": "Habertürk",
-      "published_at": "2026-12-05T17:22:18Z"
-    },
-    {
-      "title": "Denizli Basket, Bursaspor Basketbol'u mağlup etti",
-      "link": "https://www.ensonhaber.com/denizli-basket-bursaspor-basketbolu-maglup-etti-h1588529",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-05T17:19:08Z"
     }
   ]
 }
