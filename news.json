@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:22:42.215440Z",
+  "generated_at": "2026-12-06T22:27:46.382329Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Kayseri'de 1 yaşındaki bebek ölü bulundu",
+      "link": "https://www.ensonhaber.com/kayseride-1-yasindaki-bebek-olu-bulundu-h1588831",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T22:22:37Z"
+    },
+    {
+      "title": "Bir yaşındaki bebek yatağında ölü bulundu",
+      "link": "https://www.haberturk.com/gundem/kayseri-de-1-yasindaki-bebek-yataginda-olu-bulundu-3932829",
+      "source": "Habertürk",
+      "published_at": "2026-12-06T22:19:41Z"
+    },
     {
       "title": "11 gollü maçta 3 puan 90+9'da geldi",
       "link": "https://www.haberturk.com/spor/11-gollu-dev-mucadelede-real-betis-deplasmanda-atletico-madrid-i-909-da-devirdi-3932828",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/spor/trabzonspor-corum-fk-maci-canli-anlatim-ts-corum-trendyol-super-lig-maci-kac-kac-mac-skoru-ve-onemli-3932699",
       "source": "Habertürk",
       "published_at": "2026-12-06T18:02:36Z"
-    },
-    {
-      "title": "İstanbul'da yarın eğitim faaliyetleri devam edecek",
-      "link": "https://www.trthaber.com/haber/turkiye/istanbulda-yarin-egitim-faaliyetleri-devam-edecek-965636.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-06T18:02:00Z"
-    },
-    {
-      "title": "KKTC'ye destek mesajı",
-      "link": "https://www.haberturk.com/gundem/cumhurbaskani-yardimcisi-cevdet-yilmaz-dan-kktc-ye-destek-mesaji-3932789",
-      "source": "Habertürk",
-      "published_at": "2026-12-06T17:56:51Z"
     }
   ]
 }
