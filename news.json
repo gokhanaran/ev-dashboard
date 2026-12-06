@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:21:30.541556Z",
+  "generated_at": "2026-12-06T13:26:34.550971Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "İstanbul'da konut yatırımının geri dönüş süresi 12 yıla indi",
+      "link": "https://www.ensonhaber.com/istanbulda-konut-yatiriminin-geri-donus-suresi-12-yila-indi-h1588721",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T13:25:30Z"
+    },
+    {
+      "title": "Kocaeli'de motosikletle önüne geldikleri kafeyi kurşunlayıp kaçtılar",
+      "link": "https://www.ensonhaber.com/kocaelide-motosikletle-onune-geldikleri-kafeyi-kursunlayip-kactilar-h1588720",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-06T13:23:57Z"
+    },
     {
       "title": "Canlı | Beşiktaş - Samsunspor maçı canlı anlatımı (Süper Lig 14. Hafta)",
       "link": "https://www.sozcu.com.tr/canli-veya-besiktas-samsunspor-maci-canli-anlatimi-super-lig-14-hafta-p387174",
@@ -742,18 +754,6 @@
       "link": "https://www.sozcu.com.tr/kazada-kopan-tekerlek-kaldirimda-yuruyen-kadina-carpti-p387176",
       "source": "Sözcü",
       "published_at": "2026-12-06T10:13:29Z"
-    },
-    {
-      "title": "Türkiye kaçırılan tarihin peşinde",
-      "link": "https://www.haberturk.com/kacirilan-tarihin-pesinde-turkiye-nin-uluslararasi-hukuk-mucadelesi-3932714",
-      "source": "Habertürk",
-      "published_at": "2026-12-06T10:09:58Z"
-    },
-    {
-      "title": "Korkunç motosiklet kazası! 3 can kaybı!",
-      "link": "https://www.haberturk.com/gundem/son-dakika-korkunc-motosiklet-kazasi-3-can-kaybi-3932718",
-      "source": "Habertürk",
-      "published_at": "2026-12-06T10:08:25Z"
     }
   ]
 }
