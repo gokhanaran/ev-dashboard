@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:11:19.212929Z",
+  "generated_at": "2026-12-07T03:31:27.611424Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Altında iki haftalık yükselişe fren: Gözler Fed kararında",
+      "link": "https://www.sozcu.com.tr/altinda-iki-haftalik-yukselise-fren-gozler-fed-kararinda-p387331",
+      "source": "Sözcü",
+      "published_at": "2026-12-07T03:25:41Z"
+    },
     {
       "title": "İran: Hürmüz Boğazı'nın batısında ABD'ye ait İHA düşürüldü",
       "link": "https://www.ensonhaber.com/iran-hurmuz-bogazinin-batisinda-abdye-ait-iha-dusuruldu-h1588843",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/trabzonspor-maci-sonrasi-gergin-anlar-burak-yilmaz-basinla-tartisti-h1588814",
       "source": "Ensonhaber",
       "published_at": "2026-12-06T19:16:47Z"
-    },
-    {
-      "title": "İran: Petrol tankerinde yangın",
-      "link": "https://www.haberturk.com/dunya/iran-yasak-bolgede-seyreden-petrol-tankerinde-yangin-3932806",
-      "source": "Habertürk",
-      "published_at": "2026-12-06T19:13:57Z"
     }
   ]
 }
