@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:26:28.689951Z",
+  "generated_at": "2026-12-07T15:31:31.928809Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Ordu’da 18 ilçede okullar bir gün tatil edildi",
+      "link": "https://www.ensonhaber.com/orduda-18-ilcede-okullar-bir-gun-tatil-edildi-h1589093",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-07T15:26:52Z"
+    },
+    {
+      "title": "İran ordusu: Hürmüz Boğazının doğusunda mayına çarpan petrol tankeri alev aldı",
+      "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinin-dogusunda-mayina-carpan-petrol-tankeri-alev-aldi-965736.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-07T15:23:00Z"
+    },
     {
       "title": "İran'da 4.3 büyüklüğündeki deprem",
       "link": "https://www.haberturk.com/dunya/iranda-43-buyuklugundeki-deprem-3933055",
@@ -148,6 +160,12 @@
       "link": "https://www.ensonhaber.com/corumda-surucu-direksiyon-hakimiyetini-kaybetti-arac-takla-atti-h1589083",
       "source": "Ensonhaber",
       "published_at": "2026-12-07T14:51:58Z"
+    },
+    {
+      "title": "Gazze'deki Sivil Savunma: Çadırlardaki yüz binlerce kişinin hayatı tehlike altında",
+      "link": "https://www.trthaber.com/haber/dunya/gazzedeki-sivil-savunma-cadirlardaki-yuz-binlerce-kisinin-hayati-tehlike-altinda-965735.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-07T14:51:00Z"
     },
     {
       "title": "Futbola sis engeli! 1. Lig maçı ertelendi",
@@ -736,24 +754,6 @@
       "link": "https://www.trthaber.com/haber/spor/a-milli-futbol-takiminin-euro-2028-elemeleri-fiksturu-belli-oldu-965727.html",
       "source": "TRT Haber",
       "published_at": "2026-12-07T13:02:00Z"
-    },
-    {
-      "title": "Zonguldak'ta terminal yanında heyelan!",
-      "link": "https://www.haberturk.com/gundem/zonguldak-ta-terminal-yaninda-heyelan-3933026",
-      "source": "Habertürk",
-      "published_at": "2026-12-07T13:00:45Z"
-    },
-    {
-      "title": "Vlahovic ve Murillo'dan Beşiktaş'ı yıkan haber! 6 gollü galibiyetin sevinci yarım kaldı",
-      "link": "https://www.sozcu.com.tr/vlahovic-ve-murillodan-besiktasi-yikan-haber-6-gollu-galibiyetin-sevinci-yarim-kaldi-p387547",
-      "source": "Sözcü",
-      "published_at": "2026-12-07T12:59:05Z"
-    },
-    {
-      "title": "Fenerbahçe'nin hedefini Oğuz Çetin açıkladı",
-      "link": "https://www.sozcu.com.tr/fenerbahcenin-hedefini-oguz-cetin-acikladi-p387548",
-      "source": "Sözcü",
-      "published_at": "2026-12-07T12:58:50Z"
     }
   ]
 }
