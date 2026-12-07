@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T03:36:31.152471Z",
+  "generated_at": "2026-12-07T03:41:34.060560Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bugün okullar tatil mi?",
+      "link": "https://www.haberturk.com/bilgi/foto/7-aralik-2026-kar-tatili-olan-il-ve-ilceler-yarin-okullar-tatil-mi-3932707",
+      "source": "Habertürk",
+      "published_at": "2026-12-07T03:31:15Z"
+    },
     {
       "title": "Soğuk ve yağışlı havanın etkisi bu hafta da devam edecek",
       "link": "https://www.ensonhaber.com/soguk-ve-yagisli-havanin-etkisi-bu-hafta-da-devam-edecek-h1588844",
@@ -286,12 +292,6 @@
       "link": "https://www.ensonhaber.com/kayseride-1-yasindaki-bebek-olu-bulundu-h1588831",
       "source": "Ensonhaber",
       "published_at": "2026-12-06T22:22:37Z"
-    },
-    {
-      "title": "Bugün okullar tatil mi?",
-      "link": "https://www.haberturk.com/bilgi/foto/7-aralik-2026-kar-tatili-olan-il-ve-ilceler-yarin-okullar-tatil-mi-3932707",
-      "source": "Habertürk",
-      "published_at": "2026-12-06T22:22:11Z"
     },
     {
       "title": "İçişleri Bakanı Çiftçi duyurdu: Adana'da kaybolan 36 dağcıya ulaşıldı",
