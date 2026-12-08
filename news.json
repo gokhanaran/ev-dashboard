@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:32:28.455375Z",
+  "generated_at": "2026-12-08T16:37:33.056151Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 18
+      "items": 19
     },
     {
       "source": "Sözcü",
@@ -36,6 +36,12 @@
   ],
   "items": [
     {
+      "title": "Bakan Fidan, ABD'li mevkidaşı Rubio ile görüştü",
+      "link": "https://www.sozcu.com.tr/hakan-fidan-marco-rubio-gorusmesi-8-aralik-2026-p387910",
+      "source": "Sözcü",
+      "published_at": "2026-12-08T16:36:32Z"
+    },
+    {
       "title": "Eğitime kar engeli! Tatil haberleri art arda geldi",
       "link": "https://www.sozcu.com.tr/turkiye-de-9-aralik-2026-hangi-illerde-okullar-tatil-edildi-p387905",
       "source": "Sözcü",
@@ -46,6 +52,12 @@
       "link": "https://www.ensonhaber.com/hakan-fidan-abdli-mevkidasi-marco-rubio-ile-gorustu-h1589404",
       "source": "Ensonhaber",
       "published_at": "2026-12-08T16:28:05Z"
+    },
+    {
+      "title": "Bakan Fidan, ABD'li mevkidaşı ile görüştü",
+      "link": "https://www.haberturk.com/dunya/son-dakika-bakan-fidan-abd-li-mevkidasi-ile-gorustu-3933350",
+      "source": "Habertürk",
+      "published_at": "2026-12-08T16:25:08Z"
     },
     {
       "title": "Servet harcadıkları yol projesinden inşaat başlamadan vazgeçtiler",
@@ -76,6 +88,12 @@
       "link": "https://www.ensonhaber.com/mersinde-parke-tasi-doseyen-ustalarin-hizi-sosyal-medyada-gundem-oldu-h1589357",
       "source": "Ensonhaber",
       "published_at": "2026-12-08T16:22:32Z"
+    },
+    {
+      "title": "TFF'nin Riva'daki tesislerine zorla giren 58 kişi yakalandı",
+      "link": "https://www.trthaber.com/haber/turkiye/tffnin-rivadaki-tesislerine-zorla-giren-58-kisi-yakalandi-965871.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-08T16:21:00Z"
     },
     {
       "title": "Antalya'da 16 yaşındaki Hamide Su Battal’dan 29 gündür haber alınamıyor",
@@ -382,6 +400,12 @@
       "link": "https://www.haberturk.com/magazin/foto/selin-turkmen-in-iddiali-dekoltesi-3933298",
       "source": "Habertürk",
       "published_at": "2026-12-08T15:15:42Z"
+    },
+    {
+      "title": "UEFA görev verdi! Omar Artan tarihe geçecek",
+      "link": "https://www.ensonhaber.com/uefa-gore-verdi-omar-artan-tarihe-gececek-h1589382",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-08T15:15:19Z"
     },
     {
       "title": "UEFA göre verdi! Omar Artan tarihe geçecek",
@@ -730,30 +754,6 @@
       "link": "https://www.sozcu.com.tr/cin-astrolojisine-gore-bugunden-itibaren-4-burcun-maddi-sansi-donuyor-p387784",
       "source": "Sözcü",
       "published_at": "2026-12-08T13:36:53Z"
-    },
-    {
-      "title": "Asgari ücret toplantısı yarın: Kulislerden ilk rakam sızdı",
-      "link": "https://www.sozcu.com.tr/asgari-ucret-toplantisi-yarin-kulislerden-ilk-rakam-sizdi-p387858",
-      "source": "Sözcü",
-      "published_at": "2026-12-08T13:36:42Z"
-    },
-    {
-      "title": "Rüzgar türbinlerini yapay zeka dinleyecek",
-      "link": "https://www.haberturk.com/ekonomi/enda-enerji-urla-res-te-turbin-kanatlarinin-bakimini-yapay-zek-ile-destekliyor-3933304",
-      "source": "Habertürk",
-      "published_at": "2026-12-08T13:34:46Z"
-    },
-    {
-      "title": "Altın fiyatlarında son durum",
-      "link": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-965862.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-08T13:33:00Z"
-    },
-    {
-      "title": "Yağış, Boğaz'ın rengini değiştirdi",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haberler-istanbulda-kar-yagisinin-ardindan-bogazda-renk-degisimi-goruldu-3933305",
-      "source": "Habertürk",
-      "published_at": "2026-12-08T13:32:59Z"
     }
   ]
 }
