@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:18:10.419555Z",
+  "generated_at": "2026-12-08T17:23:14.689125Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 19
+      "items": 20
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Bakan Güler: F-35 olumlu yanıt aldık",
+      "link": "https://www.sozcu.com.tr/yasar-guler-f-35-aciklamasi-p387915",
+      "source": "Sözcü",
+      "published_at": "2026-12-08T17:21:52Z"
+    },
+    {
+      "title": "Kütahya’da takla atan otomobilde 4 kişi yaralandı",
+      "link": "https://www.ensonhaber.com/kutahyada-takla-atan-otomobilde-4-kisi-yaralandi-h1589411",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-08T17:20:25Z"
+    },
     {
       "title": "LASK, Fenerbahçe maçı hazırlıklarını tamamladı",
       "link": "https://www.ensonhaber.com/lask-fenerbahce-maci-hazirliklarini-tamamladi-h1589405",
@@ -742,18 +754,6 @@
       "link": "https://www.ensonhaber.com/ankarada-tofas-8-milyonluk-araca-carpti-zincirleme-kazaya-neden-oldu-h1589355",
       "source": "Ensonhaber",
       "published_at": "2026-12-08T14:27:01Z"
-    },
-    {
-      "title": "RTÜK'ten 'Susuz Yaz' dizisine inceleme",
-      "link": "https://www.sozcu.com.tr/rtuk-susuz-yaz-dizisi-inceleme-p387881",
-      "source": "Sözcü",
-      "published_at": "2026-12-08T14:23:54Z"
-    },
-    {
-      "title": "Ankara'da kimsesiz vatandaşlar barınma merkezlerine yerleştiriliyor",
-      "link": "https://www.trthaber.com/haber/turkiye/ankarada-kimsesiz-vatandaslar-barinma-merkezlerine-yerlestiriliyor-965866.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-08T14:23:00Z"
     }
   ]
 }
