@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:14:11.652966Z",
+  "generated_at": "2026-12-08T04:19:16.245966Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "NASA uzayın en geniş görüntülerini paylaştı",
+      "link": "https://www.ensonhaber.com/nasa-uzayin-en-genis-goruntulerini-paylasti-h1589151",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-08T04:18:23Z"
+    },
     {
       "title": "Ne Ankara ne de İstanbul: Türkiye'de yaşanacak en iyi şehirler açıklandı",
       "link": "https://www.sozcu.com.tr/ne-ankara-ne-de-istanbul-turkiye-de-yasanacak-en-iyi-sehirler-aciklandi-p387660",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/spor/galatasaray-da-abdulkerim-bardakci-dan-aek-maci-yorumu-yeni-bir-rekor-elde-etmek-istiyoruz-3933101",
       "source": "Habertürk",
       "published_at": "2026-12-07T19:33:39Z"
-    },
-    {
-      "title": "Kasımpaşa ile Göztepe puanları paylaştı",
-      "link": "https://www.sozcu.com.tr/kasimpasa-ile-goztepe-puanlari-paylasti-11-p387627",
-      "source": "Sözcü",
-      "published_at": "2026-12-07T19:32:55Z"
     }
   ]
 }
