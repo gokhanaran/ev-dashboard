@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:05:26.982919Z",
+  "generated_at": "2026-12-09T17:10:32.983579Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Muğla'da şüpheli ölüm: Yaşlı kadının komşusu tutuklandı",
+      "link": "https://www.ensonhaber.com/muglada-supheli-olum-yasli-kadinin-komsusu-tutuklandi-h1589724",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-09T17:09:03Z"
+    },
     {
       "title": "Ernest Muçi’den Avrupa’da final mesajı: Birbirimize inanıyoruz",
       "link": "https://www.ensonhaber.com/ernest-muciden-avrupada-final-mesaji-birbirimize-inaniyoruz-h1589719",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/turistik-erzurum-kars-bolgesel-treni-kis-sezonunu-aciyor-965992.html",
       "source": "TRT Haber",
       "published_at": "2026-12-09T14:00:00Z"
-    },
-    {
-      "title": "Rize'deki firari katilin çantası ve montu bulundu!",
-      "link": "https://www.sozcu.com.tr/rize-deki-firari-katilin-cantasi-ve-montu-bulundu-p388197",
-      "source": "Sözcü",
-      "published_at": "2026-12-09T13:57:49Z"
     }
   ]
 }
