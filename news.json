@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T16:19:45.115838Z",
+  "generated_at": "2026-12-09T16:24:49.506137Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan iki önemli telefon görüşmesi",
+      "link": "https://www.ensonhaber.com/cumhurbaskani-erdoganda-iki-onemli-telefon-gorusmesi-h1589721",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-09T16:24:30Z"
+    },
     {
       "title": "Küveti su yerine petrolle dolduruyorlar: 10 dakika durup duş alıyorlar",
       "link": "https://www.ensonhaber.com/kuveti-su-yerine-petrolle-dolduruyorlar-10-dakika-durup-dus-aliyorlar-h1589720",
@@ -76,6 +82,12 @@
       "link": "https://www.sozcu.com.tr/ermenistan-referanduma-gidiyor-tarih-belli-oldu-p388228",
       "source": "Sözcü",
       "published_at": "2026-12-09T16:14:15Z"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan Erol Sayan'ın ailesine başsağlığı telefonu",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu-966001.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-09T16:11:00Z"
     },
     {
       "title": "Su baskınlarına karşı yer altına dev bir sistem kuruyorlar",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/bilgi/foto/gelinim-mutfakta-puan-durumu-9-aralik-gelinim-mutfakta-bugun-kim-birinci-oldu-ceyrek-altini-kim-aldi-3933546",
       "source": "Habertürk",
       "published_at": "2026-12-09T13:36:54Z"
-    },
-    {
-      "title": "AK Parti Sözcüsü Çelik açıkladı: Cumhurbaşkanı Erdoğan'ın Suriye ziyareti için takvim çalışılıyor",
-      "link": "https://www.sozcu.com.tr/ak-parti-sozcusu-celik-acikladi-cumhurbaskani-erdogan-in-suriye-ziyareti-icin-takvim-calisiliyor-p388181",
-      "source": "Sözcü",
-      "published_at": "2026-12-09T13:34:42Z"
-    },
-    {
-      "title": "K2 GÖZÜKARA, 250 metrede teker kesip hedefleri tam isabetle vurdu",
-      "link": "https://www.trthaber.com/haber/savunma/k2-gozukara-250-metrede-teker-kesip-hedefleri-tam-isabetle-vurdu-965989.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-09T13:32:00Z"
     }
   ]
 }
