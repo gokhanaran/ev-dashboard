@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:39:15.599566Z",
+  "generated_at": "2026-12-09T02:54:23.030560Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Husiler Riyad’daki kuleleri hedef aldı: 13 kişi yaralandı",
+      "link": "https://www.ensonhaber.com/husiler-riyaddaki-kuleleri-hedef-aldi-13-kisi-yaralandi-h1589464",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-09T02:51:24Z"
+    },
     {
       "title": "ABD'deki Yahudi ve Rum lobilerinden Türkiye'ye F-35 satışını engelleme girişimi",
       "link": "https://www.ensonhaber.com/abddeki-yahudi-ve-rum-lobilerinden-turkiyeye-f-35-satisini-engelleme-girisimi-h1589463",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/fenerbahce-ve-galatasaray-kupa-derbisine-hazir-h1589424",
       "source": "Ensonhaber",
       "published_at": "2026-12-08T19:15:16Z"
-    },
-    {
-      "title": "Bahçeşehir Koleji, EuroCup'ta 40 sayı farkla kazandı",
-      "link": "https://www.sozcu.com.tr/bahcesehir-koleji-eurocupta-40-sayi-farkla-kazandi-p387929",
-      "source": "Sözcü",
-      "published_at": "2026-12-08T19:14:18Z"
     }
   ]
 }
