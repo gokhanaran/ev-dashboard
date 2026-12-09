@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T02:24:08.993684Z",
+  "generated_at": "2026-12-09T02:39:15.599566Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "ABD'deki Yahudi ve Rum lobilerinden Türkiye'ye F-35 satışını engelleme girişimi",
+      "link": "https://www.ensonhaber.com/abddeki-yahudi-ve-rum-lobilerinden-turkiyeye-f-35-satisini-engelleme-girisimi-h1589463",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-09T02:38:33Z"
+    },
     {
       "title": "Asgari ücret mesaisinde ilk toplantı bugün",
       "link": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-mesaisinde-ilk-toplanti-bugun-965890.html",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/bahcesehir-koleji-eurocupta-40-sayi-farkla-kazandi-p387929",
       "source": "Sözcü",
       "published_at": "2026-12-08T19:14:18Z"
-    },
-    {
-      "title": "Anthropic, Claude'un kriptografik sistemleri kırmaya yönelik kullanımını yasakladı",
-      "link": "https://www.trthaber.com/haber/dunya/anthropic-claudeun-kriptografik-sistemleri-kirmaya-yonelik-kullanimini-yasakladi-965883.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-08T19:13:00Z"
     }
   ]
 }
