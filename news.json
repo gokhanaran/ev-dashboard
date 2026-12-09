@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T03:04:28.380144Z",
+  "generated_at": "2026-12-09T03:19:35.630388Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Yangını söndürürken üzerine direk devrilen itfaiye eri yaralandı",
+      "link": "https://www.trthaber.com/haber/turkiye/yangini-sondururken-uzerine-direk-devrilen-itfaiye-eri-yaralandi-965892.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-09T03:10:00Z"
+    },
+    {
+      "title": "Çarpışmanın etkisiyle savrulan otomobil refüjü aşıp devrildi",
+      "link": "https://www.trthaber.com/haber/turkiye/carpismanin-etkisiyle-savrulan-otomobil-refuju-asip-devrildi-965891.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-09T03:03:00Z"
+    },
     {
       "title": "Adıyaman'da şiddetli rüzgar ağaçları devirip tabelaları yerinden söktü",
       "link": "https://www.ensonhaber.com/adiyamanda-siddetli-ruzgar-agaclari-devirip-tabelalari-yerinden-soktu-h1589465",
@@ -742,18 +754,6 @@
       "link": "https://www.ensonhaber.com/galatasaray-panathinaikos-karsisinda-zorlanmadi-h1589425",
       "source": "Ensonhaber",
       "published_at": "2026-12-08T19:18:09Z"
-    },
-    {
-      "title": "\"F-35 için ABD'den olumlu yanıt aldık\"",
-      "link": "https://www.haberturk.com/gundem/son-dakika-f-35-icin-abd-den-olumlu-yanit-aldik-3933359",
-      "source": "Habertürk",
-      "published_at": "2026-12-08T19:15:55Z"
-    },
-    {
-      "title": "Bitlis'te yolcu otobüsü devrildi: 1 ölü, 22 yaralı",
-      "link": "https://www.haberturk.com/gundem/bitlis-te-yolcu-otobusu-devrildi-1-olu-22-yarali-3933336",
-      "source": "Habertürk",
-      "published_at": "2026-12-08T19:15:23Z"
     }
   ]
 }
