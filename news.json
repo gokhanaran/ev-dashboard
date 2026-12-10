@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:41:41.291729Z",
+  "generated_at": "2026-12-10T06:46:45.097368Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -31,10 +31,46 @@
       "source": "Ensonhaber",
       "url": "https://www.ensonhaber.com/rss/ensonhaber.xml",
       "ok": false,
-      "error": "not well-formed (invalid token): line 467, column 16"
+      "error": "not well-formed (invalid token): line 533, column 16"
     }
   ],
   "items": [
+    {
+      "title": "Abisinin tavrı Bakan Şimşek'i kızdırdı",
+      "link": "https://www.sozcu.com.tr/abisinin-tavri-bakan-simsek-i-kizdirdi-p388360",
+      "source": "Sözcü",
+      "published_at": "2026-12-10T06:44:43Z"
+    },
+    {
+      "title": "Kazanan kim olacak?",
+      "link": "https://www.haberturk.com/meryem-uzerli-ile-florence-pugh-duellosu-3933653",
+      "source": "Habertürk",
+      "published_at": "2026-12-10T06:41:42Z"
+    },
+    {
+      "title": "İHA ile saldırdılar: Kolombiya Başkanı'na suikast girişimi",
+      "link": "https://www.sozcu.com.tr/arabasina-iha-ile-saldirdilar-kolombiya-baskani-na-suikast-girisimi-p388336",
+      "source": "Sözcü",
+      "published_at": "2026-12-10T06:40:51Z"
+    },
+    {
+      "title": "İmamoğlu İnşaata soruşturma",
+      "link": "https://www.haberturk.com/gundem/son-dakika-mevlut-imamoglu-na-gozalti-karari-3933789",
+      "source": "Habertürk",
+      "published_at": "2026-12-10T06:39:51Z"
+    },
+    {
+      "title": "Rubio'ya Gazze mektubu",
+      "link": "https://www.haberturk.com/dunya/abd-li-senatorlerden-disisleri-bakani-rubio-ya-gazze-mektubu-3933795",
+      "source": "Habertürk",
+      "published_at": "2026-12-10T06:39:36Z"
+    },
+    {
+      "title": "Rize'deki cinayet şüphelisinin yeni kaçış görüntüleri ortaya çıktı!",
+      "link": "https://www.haberturk.com/rize-deki-cinayet-suphelisinin-yeni-kacis-goruntuleri-ortaya-cikti-3933791",
+      "source": "Habertürk",
+      "published_at": "2026-12-10T06:39:01Z"
+    },
     {
       "title": "Regaip Kandili’nde hangi tesbihler, zikirler çekilir?",
       "link": "https://www.haberturk.com/bilgi/foto/regaip-kandili-zikirleri-ve-tesbihleri-regaip-kandili-nde-hangi-tesbihler-zikirler-cekilir-3933794",
@@ -46,12 +82,6 @@
       "link": "https://www.sozcu.com.tr/premier-ligde-dengeler-degisebilir-dev-kulup-satiliyor-mu-p388355",
       "source": "Sözcü",
       "published_at": "2026-12-10T06:37:05Z"
-    },
-    {
-      "title": "Kazanan kim olacak?",
-      "link": "https://www.haberturk.com/meryem-uzerli-ile-florence-pugh-duellosu-3933653",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T06:36:41Z"
     },
     {
       "title": "\"Bana ilki yaşattın\"",
@@ -724,36 +754,6 @@
       "link": "https://www.sozcu.com.tr/kante-lask-macinda-fenerbahce-tarihine-gecti-p388283",
       "source": "Sözcü",
       "published_at": "2026-12-09T22:56:03Z"
-    },
-    {
-      "title": "Trump'tan yapay zeka zirvesi",
-      "link": "https://www.haberturk.com/dunya/trump-tan-yapay-zeka-zirvesi-3933750",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T22:55:54Z"
-    },
-    {
-      "title": "Regaip Kandili tarihi",
-      "link": "https://www.haberturk.com/regaip-kandili-ne-zaman-bugun-kandil-mi-regaip-kandili-anlam-ve-onemi-3933715",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T22:53:26Z"
-    },
-    {
-      "title": "AYM Başkanlığına İnce'nin seçilmesi Resmi Gazete'de",
-      "link": "https://www.haberturk.com/gundem/aym-baskanligina-ince-nin-secilmesi-resmi-gazete-de-3933743",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T22:53:20Z"
-    },
-    {
-      "title": "Necati Akpınar'a veda",
-      "link": "https://www.haberturk.com/magazin/foto/sanat-dunyasinin-agabeyi-necati-akpinar-a-veda-yurek-yakan-detay-3933447",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T22:51:34Z"
-    },
-    {
-      "title": "Belözoğlu: \"Bir üst tura kalacağımız inancındayım\"",
-      "link": "https://www.sozcu.com.tr/belozoglu-bir-ust-tura-kalacagimiz-inancindayim-p388281",
-      "source": "Sözcü",
-      "published_at": "2026-12-09T22:51:24Z"
     }
   ]
 }
