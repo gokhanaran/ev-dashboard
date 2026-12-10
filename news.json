@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:46:45.097368Z",
+  "generated_at": "2026-12-10T06:51:48.921617Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -30,16 +30,106 @@
     {
       "source": "Ensonhaber",
       "url": "https://www.ensonhaber.com/rss/ensonhaber.xml",
-      "ok": false,
-      "error": "not well-formed (invalid token): line 533, column 16"
+      "ok": true,
+      "items": 50
     }
   ],
   "items": [
+    {
+      "title": "Ayça Ayşin Turan siyahlar içinde! Dekoltesi dikkat çekti",
+      "link": "https://www.ensonhaber.com/ayca-aysin-turan-siyahlar-icinde-dekoltesi-dikkat-cekti-h1589862",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:50:44Z"
+    },
+    {
+      "title": "Piyasalar ABD'de açıklanacak enflasyon verisine odaklandı",
+      "link": "https://www.sozcu.com.tr/piyasalar-abd-de-aciklanacak-enflasyon-verisine-odaklandi-p388361",
+      "source": "Sözcü",
+      "published_at": "2026-12-10T06:49:52Z"
+    },
+    {
+      "title": "İsrail'de bugün Netanyahu'nun son günü: Yeni hükümet ne vaat ediyor?",
+      "link": "https://www.sozcu.com.tr/israil-de-bugun-netanyahu-nun-son-gunu-yeni-hukumet-ne-vaat-ediyor-p388359",
+      "source": "Sözcü",
+      "published_at": "2026-12-10T06:48:45Z"
+    },
+    {
+      "title": "Antalya'da motokuryenin saldırısına uğrayan kadın: Artık kapımın önüne çıkamıyorum",
+      "link": "https://www.ensonhaber.com/antalyada-motokuryenin-saldirisina-ugrayan-kadin-artik-kapimin-onune-cikamiyorum-h1589861",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:47:24Z"
+    },
+    {
+      "title": "Bilecik’te kaçak tütün operasyonu: 17 bin 800 dolu makaron ele geçirildi",
+      "link": "https://www.ensonhaber.com/bilecikte-kacak-tutun-operasyonu-17-bin-800-dolu-makaron-ele-gecirildi-h1589860",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:47:24Z"
+    },
+    {
+      "title": "İstinaf, hukuka uygun buldu: Atlas Çağlayan'ın ailesi dosyayı Yargıtay'a taşıyacak",
+      "link": "https://www.ensonhaber.com/istinaf-hukuka-uygun-buldu-atlas-caglayanin-ailesi-dosyayi-yargitaya-tasiyacak-h1589859",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:47:22Z"
+    },
+    {
+      "title": "Eski halılardan üretilen beton ilk kez 50 metrelik yaya yolunda kullanıldı",
+      "link": "https://www.sozcu.com.tr/eski-halilardan-uretilen-beton-ilk-kez-50-metrelik-yaya-yolunda-kullanildi-p388350",
+      "source": "Sözcü",
+      "published_at": "2026-12-10T06:46:30Z"
+    },
+    {
+      "title": "İsrail'de Netanyahu'ya şok: Derhal makam odasını boşaltması istendi",
+      "link": "https://www.ensonhaber.com/israilde-netanyahuya-sok-derhal-makam-odasini-bosaltmasi-istendi-h1589858",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:46:01Z"
+    },
+    {
+      "title": "Arda Güler İngilizleri kendine hayran bıraktı: Övgüler peş peşe geldi",
+      "link": "https://www.ensonhaber.com/arda-guler-ingilizleri-kendine-hayran-birakti-ovguler-pes-pese-geldi-h1589857",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:45:03Z"
+    },
+    {
+      "title": "Eczacıbaşı yarı finalde!",
+      "link": "https://www.haberturk.com/eczacibasi-peron-fivb-kulupler-dunya-sampiyonasi-nda-yari-finalde-3933796-spor",
+      "source": "Habertürk",
+      "published_at": "2026-12-10T06:44:54Z"
+    },
     {
       "title": "Abisinin tavrı Bakan Şimşek'i kızdırdı",
       "link": "https://www.sozcu.com.tr/abisinin-tavri-bakan-simsek-i-kizdirdi-p388360",
       "source": "Sözcü",
       "published_at": "2026-12-10T06:44:43Z"
+    },
+    {
+      "title": "Rize'deki cinayet zanlısının kaçış güzergahına ait yeni görüntüler bulundu",
+      "link": "https://www.ensonhaber.com/rizedeki-cinayet-zanlisinin-kacis-guzergahina-ait-yeni-goruntuler-bulundu-h1589856",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:44:35Z"
+    },
+    {
+      "title": "Bursa'da yanan otomobilin başında ellerini ısıttı: Görenleri şaşırttı",
+      "link": "https://www.ensonhaber.com/bursada-yanan-otomobilin-basinda-ellerini-isitti-gorenleri-sasirtti-h1589855",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:44:30Z"
+    },
+    {
+      "title": "Bahçeli'den Regaip Kandili mesajı",
+      "link": "https://www.trthaber.com/haber/gundem/bahceliden-regaip-kandili-mesaji-966061.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-10T06:44:00Z"
+    },
+    {
+      "title": "Gümrükte usulsüzlük cezası ve fazla çalışma ücretleri arttı",
+      "link": "https://www.ensonhaber.com/gumrukte-usulsuzluk-cezasi-ve-fazla-calisma-ucretleri-artti-h1589854",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:42:32Z"
+    },
+    {
+      "title": "Hatay'da suç makinası motosiklet hırsızı önce kameralara, sonra polise yakalandı",
+      "link": "https://www.ensonhaber.com/hatayda-suc-makinasi-motosiklet-hirsizi-once-kameralara-sonra-polise-yakalandi-h1589853",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:41:51Z"
     },
     {
       "title": "Kazanan kim olacak?",
@@ -72,6 +162,18 @@
       "published_at": "2026-12-10T06:39:01Z"
     },
     {
+      "title": "ABD'de sahte pilot kimliğiyle 245 kez ücretsiz uçtu, 6 ay hapis cezasına çarptırıldı",
+      "link": "https://www.ensonhaber.com/abdde-sahte-pilot-kimligiyle-245-kez-ucretsiz-uctu-6-ay-hapis-cezasina-carptirildi-h1589852",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:38:17Z"
+    },
+    {
+      "title": "Bursa'da hem araç kullandı hem camını sildi: Tehlikeli yolculuk kamerada",
+      "link": "https://www.ensonhaber.com/bursada-hem-arac-kullandi-hem-camini-sildi-tehlikeli-yolculuk-kamerada-h1589851",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:38:15Z"
+    },
+    {
       "title": "Regaip Kandili’nde hangi tesbihler, zikirler çekilir?",
       "link": "https://www.haberturk.com/bilgi/foto/regaip-kandili-zikirleri-ve-tesbihleri-regaip-kandili-nde-hangi-tesbihler-zikirler-cekilir-3933794",
       "source": "Habertürk",
@@ -90,10 +192,34 @@
       "published_at": "2026-12-10T06:36:18Z"
     },
     {
+      "title": "Donald Trump: İran'daki savaşı kazanma sürecindeyiz",
+      "link": "https://www.ensonhaber.com/donald-trump-irandaki-savasi-kazanma-surecindeyiz-h1589850",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:35:23Z"
+    },
+    {
+      "title": "Prenses Diana'nın intikam elbisesinin hikayesi",
+      "link": "https://www.ensonhaber.com/prenses-diananin-intikam-elbisesinin-hikayesi-h1589849",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:32:08Z"
+    },
+    {
+      "title": "Vergi kaçakçılığıyla mücadelede iki ülkeye yapılan ödemelere yüzde 30 kesinti",
+      "link": "https://www.ensonhaber.com/vergi-kacakciligiyla-mucadelede-iki-ulkeye-yapilan-odemelere-yuzde-30-kesinti-h1589848",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:31:18Z"
+    },
+    {
       "title": "25 milyar liralık sazan sarmalı dolandırıcılığında 15 tutuklama",
       "link": "https://www.trthaber.com/haber/turkiye/25-milyar-liralik-sazan-sarmali-dolandiriciliginda-15-tutuklama-966060.html",
       "source": "TRT Haber",
       "published_at": "2026-12-10T06:31:00Z"
+    },
+    {
+      "title": "ABD’deki camilere yönelik tehditler için federal soruşturma çağrısı",
+      "link": "https://www.ensonhaber.com/abddeki-camilere-yonelik-tehditler-icin-federal-sorusturma-cagrisi-h1589847",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:30:38Z"
     },
     {
       "title": "İki beraberlik sonrası puanlar güncellendi: Türkiye kaçıncı sırada?",
@@ -114,6 +240,12 @@
       "published_at": "2026-12-10T06:29:20Z"
     },
     {
+      "title": "Bilim insanlarından sıra dışı buluş: Bakterilerle çalışan canlı bilgisayar geliştirdiler",
+      "link": "https://www.ensonhaber.com/bilim-insanlarindan-sira-disi-bulus-bakterilerle-calisan-canli-bilgisayar-gelistirdiler-h1589846",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:29:20Z"
+    },
+    {
       "title": "Çin pazarı Türk kanatlı sektörüne yeniden açıldı",
       "link": "https://www.haberturk.com/ekonomi/cin-e-kanatli-eti-ihracati-yeniden-basliyor-kisitlama-kaldirildi-3933790",
       "source": "Habertürk",
@@ -126,10 +258,34 @@
       "published_at": "2026-12-10T06:28:47Z"
     },
     {
+      "title": "Yeni Covid-19 varyantı Perijove (PJ.2.1 ) yayılmaya başladı! İşte ilk belirtisi...",
+      "link": "https://www.ensonhaber.com/yeni-covid-19-varyanti-perijove-pj21-yayilmaya-basladi-iste-ilk-belirtisi-h1589845",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:28:39Z"
+    },
+    {
+      "title": "Gazze'de çocuklar zor şartlar altında hayata tutunmaya çalışıyor",
+      "link": "https://www.ensonhaber.com/gazzede-cocuklar-zor-sartlarin-altinda-hayata-tutunmaya-calisiyor-h1589844",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:28:14Z"
+    },
+    {
+      "title": "Dünyanın en zorlu yolları arasında: Erzincan'daki Taş Yolu buz tuttu",
+      "link": "https://www.ensonhaber.com/dunyanin-en-zorlu-yollari-arasinda-erzincandaki-tas-yolu-buz-tuttu-h1589843",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:27:34Z"
+    },
+    {
       "title": "Son dakika: Mevlüt İmamoğlu hakkında gözaltı kararı!",
       "link": "https://www.sozcu.com.tr/son-dakika-mevlut-imamoglu-hakkinda-gozalti-karari-p388347",
       "source": "Sözcü",
       "published_at": "2026-12-10T06:25:02Z"
+    },
+    {
+      "title": "Ülke genelinde sağanak ve kar yağışı birçok bölgeyi etkisi altına alacak",
+      "link": "https://www.ensonhaber.com/ulke-genelinde-saganak-ve-kar-yagisi-bircok-bolgeyi-etkisi-altina-alacak-h1589842",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:24:49Z"
     },
     {
       "title": "Mevlüt İmamoğlu'na gözaltı kararı",
@@ -138,10 +294,22 @@
       "published_at": "2026-12-10T06:24:10Z"
     },
     {
+      "title": "Türkiye S-400’lerin satışı için taslak anlaşmayı tamamladı: Alıcı gizli tutuluyor",
+      "link": "https://www.ensonhaber.com/turkiye-s-400lerin-satisi-icin-taslak-anlasmayi-tamamladi-alici-gizli-tutuluyor-h1589841",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:23:36Z"
+    },
+    {
       "title": "ABD'li senatörlerden Dışişleri Bakanı Rubio'ya Gazze mektubu",
       "link": "https://www.trthaber.com/haber/dunya/abdli-senatorlerden-disisleri-bakani-rubioya-gazze-mektubu-966058.html",
       "source": "TRT Haber",
       "published_at": "2026-12-10T06:23:00Z"
+    },
+    {
+      "title": "Bugün kandil mi, ne kandili? Diyanet 2026-2027 kandil tarihleri",
+      "link": "https://www.ensonhaber.com/bugun-kandil-mi-ne-kandili-diyanet-2026-2027-kandil-tarihleri-h1589840",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:22:13Z"
     },
     {
       "title": "Vergi kayıp ve kaçağıyla mücadelede iki ülkeye yönelik ödemelere kesinti uygulanacak",
@@ -156,16 +324,40 @@
       "published_at": "2026-12-10T06:22:00Z"
     },
     {
+      "title": "Artvin’de tünel girişinde heyelan",
+      "link": "https://www.ensonhaber.com/artvinde-tunel-girisinde-heyelan-h1589824",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:21:56Z"
+    },
+    {
+      "title": "EPDK'dan 35 lisans kararı: 17 lisans sona erdirildi, 1'i iptal edildi",
+      "link": "https://www.ensonhaber.com/epdkden-35-lisans-karari-17-lisans-sona-erdirildi-1i-iptal-edildi-h1589839",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:20:44Z"
+    },
+    {
       "title": "Yanan aracın başında ellerini ısıttı",
       "link": "https://www.haberturk.com/gundem/yanan-aracin-basinda-ellerini-isitti-3933788",
       "source": "Habertürk",
       "published_at": "2026-12-10T06:20:31Z"
     },
     {
+      "title": "Kanada, ABD'ye bağımlılığı azaltmak için yeni dış politika rotasını belirledi",
+      "link": "https://www.ensonhaber.com/kanada-abdye-bagimliligi-azaltmak-icin-yeni-dis-politika-rotasini-belirledi-h1589838",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:20:02Z"
+    },
+    {
       "title": "Artvin’de heyelan korkuttu!",
       "link": "https://www.haberturk.com/artvin-de-tunel-girisinde-heyelan-kayalar-yola-dustu-3933787",
       "source": "Habertürk",
       "published_at": "2026-12-10T06:19:55Z"
+    },
+    {
+      "title": "Mevlüt İmamoğlu hakkında gözaltı kararı verildi",
+      "link": "https://www.ensonhaber.com/mevlut-imamoglu-hakkinda-gozalti-karari-verildi-h1589837",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:19:45Z"
     },
     {
       "title": "Yapay zekanın tek cümlelik yanıtının bedeli ağır olabilir!",
@@ -186,10 +378,52 @@
       "published_at": "2026-12-10T06:16:58Z"
     },
     {
+      "title": "Kemal Memişoğlu açıkladı: Türkiye'de ortalama yaşam süresi uzadı",
+      "link": "https://www.ensonhaber.com/kemal-memisoglu-acikladi-turkiyede-ortalama-yasam-suresi-uzadi-h1589834",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:15:24Z"
+    },
+    {
+      "title": "Borsada takas süresi kısalacak",
+      "link": "https://www.ensonhaber.com/borsada-takas-suresi-kisalacak-h1589832",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:14:41Z"
+    },
+    {
+      "title": "İsrail, Gazze'ye yönelik saldırılarını sürdürüyor",
+      "link": "https://www.ensonhaber.com/israil-gazzeye-yonelik-saldirilarini-surduruyor-49709-h1589831",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:13:28Z"
+    },
+    {
+      "title": "Şampiyonlar Ligi'nde derbi ihtimali arttı!",
+      "link": "https://www.ensonhaber.com/sampiyonlar-liginde-derbi-ihtimali-artti-h1589830",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:12:59Z"
+    },
+    {
       "title": "Mahsur kalan vatandaşların yardımına Kızılay yetişti",
       "link": "https://www.haberturk.com/kara-yollarinda-mahsur-kalan-vatandaslarin-yardimina-kizilay-yetisti-3933786",
       "source": "Habertürk",
       "published_at": "2026-12-10T06:12:46Z"
+    },
+    {
+      "title": "Araziye 40 koyun bıraktılar, çimlerden kurtuldular ama beklenmedik bir olayla karşılaştılar",
+      "link": "https://www.ensonhaber.com/araziye-40-koyun-biraktilar-cimlerden-kurtuldular-ama-beklenmedik-bir-faydayla-karsilastil-h1589829",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:12:32Z"
+    },
+    {
+      "title": "İstanbul Ataşehir'de seyir halindeki araç alevlere teslim oldu",
+      "link": "https://www.ensonhaber.com/istanbul-atasehirde-seyir-halindeki-arac-alevlere-teslim-oldu-h1589828",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:10:11Z"
+    },
+    {
+      "title": "Bitlis'te besicilerin zorlu kış mesaisi başladı",
+      "link": "https://www.ensonhaber.com/bitliste-besicilerin-zorlu-kis-mesaisi-basladi-h1589827",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:10:06Z"
     },
     {
       "title": "Çin, Türkiye'den kanatlı eti ve ürünleri ihracatındaki kısıtlamaları kaldırdı",
@@ -210,10 +444,22 @@
       "published_at": "2026-12-10T06:09:50Z"
     },
     {
+      "title": "Nükleer Düzenleme Kurumu 7 personel istihdam edecek",
+      "link": "https://www.ensonhaber.com/nukleer-duzenleme-kurumu-7-personel-istihdam-edecek-h1589826",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:08:58Z"
+    },
+    {
       "title": "A101 10 Aralık 2026 aktüel ürünler listesi",
       "link": "https://www.haberturk.com/bilgi/foto/a101-10-aralik-2026-aktuel-urunler-listesi-elektrikli-moped-indirimde-a101-katalogunda-hangi-indirimler-var-3933667",
       "source": "Habertürk",
       "published_at": "2026-12-10T06:08:57Z"
+    },
+    {
+      "title": "İstanbul'da 7 katlı binanın bodrum katındaki iş yerinde yangın",
+      "link": "https://www.ensonhaber.com/istanbulda-7-katli-binanin-bodrum-katindaki-is-yerinde-yangin-h1589825",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:08:56Z"
     },
     {
       "title": "Üç aylar duası nasıl yapılır?",
@@ -228,16 +474,82 @@
       "published_at": "2026-12-10T06:07:34Z"
     },
     {
+      "title": "SON DAKİKA! İçişleri ve Sağlık Bakanlığı'nın bütçesi kabul edildi",
+      "link": "https://www.ensonhaber.com/son-dakika-icisleri-ve-saglik-bakanliginin-butcesi-kabul-edildi-h1589769",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:06:33Z"
+    },
+    {
       "title": "Regaip Kandili ibadetleri nelerdir?",
       "link": "https://www.haberturk.com/bilgi/foto/regaip-kandili-ibadetleri-nelerdir-regaip-kandili-nde-okunacak-dualar-sureler-ve-yapilacak-ibadetler-3933589",
       "source": "Habertürk",
       "published_at": "2026-12-10T06:06:19Z"
     },
     {
+      "title": "Mert Hakan Yandaş'a sürpriz talip...",
+      "link": "https://www.ensonhaber.com/mert-hakan-yandasa-surpriz-talip-h1589823",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:06:13Z"
+    },
+    {
       "title": "Apartmanlardaki şarj istasyonlarında yeni kural: Artık herkes kullanamayacak",
       "link": "https://www.sozcu.com.tr/apartmanlardaki-sarj-istasyonlarina-yeni-kural-artik-herkes-kullanamayacak-p388339",
       "source": "Sözcü",
       "published_at": "2026-12-10T06:05:49Z"
+    },
+    {
+      "title": "Barış Yarkadaş, Özgür Özel ile Besim Dutlulu arasındaki gerginliği anlattı",
+      "link": "https://www.ensonhaber.com/baris-yarkadas-ozgur-ozel-ile-besim-dutlulu-arasindaki-gerginligi-anlatti-h1589819",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:05:49Z"
+    },
+    {
+      "title": "Diyarbakır merkezli 8 ilde sazan sarmalı operasyonu: 15 şüpheli tutuklandı",
+      "link": "https://www.ensonhaber.com/diyarbakir-merkezli-8-ilde-sazan-sarmali-operasyonu-15-supheli-tutuklandi-h1589822",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:05:27Z"
+    },
+    {
+      "title": "Murat Kurum paylaştı: Tokat’ımızı çehresini değiştiren projelerle geleceğe taşıyoruz",
+      "link": "https://www.ensonhaber.com/murat-kurum-paylasti-tokatimizi-cehresini-degistiren-projelerle-gelecege-tasiyoruz-h1589821",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:05:08Z"
+    },
+    {
+      "title": "Çin’de akıllı yol güvenliği teknolojileri robotlarla sağlanıyor: Test aşamasında",
+      "link": "https://www.ensonhaber.com/cinde-akilli-yol-guvenligi-teknolojileri-robotlarla-saglaniyor-test-asamasinda-h1589820",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:05:05Z"
+    },
+    {
+      "title": "Siber Güvenlik Başkanlığı ulusal ölçekte güvenlik taraması başlattı",
+      "link": "https://www.ensonhaber.com/siber-guvenlik-baskanligi-ulusal-olcekte-guvenlik-taramasi-baslatti-h1589774",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:04:37Z"
+    },
+    {
+      "title": "Regaip Kandili namazı: 20 rekatlık Regaip namazı nasıl kılınır, hangi dualar okunur?",
+      "link": "https://www.ensonhaber.com/regaip-kandili-namazi-20-rekatlik-regaip-namazi-nasil-kilinir-hangi-dualar-okunur-h1589818",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:04:25Z"
+    },
+    {
+      "title": "Tofaş Türkiye'de iki yeni SUV üretecek: İşte 670 milyon euroluk yatırımın detayları",
+      "link": "https://www.ensonhaber.com/tofas-turkiyede-iki-yeni-suv-uretecek-iste-670-milyon-euroluk-yatirimin-detaylari-h1589817",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:03:57Z"
+    },
+    {
+      "title": "Gram altın güne 6 bin 214 liradan başladı",
+      "link": "https://www.ensonhaber.com/gram-altin-gune-6-bin-214-liradan-basladi-h1589816",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:03:47Z"
+    },
+    {
+      "title": "Yunan basınında gündem Türkiye: F-35'in önündeki engel 14 Aralık'a kadar kalkacak",
+      "link": "https://www.ensonhaber.com/yunan-basininda-gundem-turkiye-f-35in-onundeki-engel-14-aralika-kadar-kalkacak-h1589785",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-10T06:03:22Z"
     },
     {
       "title": "Eminönü'nde şoke eden görüntü! Simit tezgahlarında yasaklı satış",
@@ -442,318 +754,6 @@
       "link": "https://www.haberturk.com/dunya/azerbaycan-da-muhalefet-liderine-hapis-cezasi-3933773",
       "source": "Habertürk",
       "published_at": "2026-12-10T05:00:54Z"
-    },
-    {
-      "title": "Koç'tan milyonlarca euroluk imza: Türkiye'de 1 milyon adet üretilecek",
-      "link": "https://www.sozcu.com.tr/koc-tan-milyonlarca-euroluk-imza-turkiye-de-1-milyon-adet-uretilecek-p388310",
-      "source": "Sözcü",
-      "published_at": "2026-12-10T05:00:09Z"
-    },
-    {
-      "title": "Meteoroloji'den buzlanma ve don uyarısı!",
-      "link": "https://www.haberturk.com/meteoroloji-den-buzlanma-ve-don-uyarisi-3933770",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:54:45Z"
-    },
-    {
-      "title": "Amerikalı gelinin vefası sosyeteye parmak ısırttı",
-      "link": "https://www.sozcu.com.tr/amerikali-gelinin-vefasi-sosyeteye-parmak-isirtti-p388309",
-      "source": "Sözcü",
-      "published_at": "2026-12-10T04:50:58Z"
-    },
-    {
-      "title": "Ticarette yeni ceza tarifesi 1 Ocak’ta yürürlüğe girecek",
-      "link": "https://www.sozcu.com.tr/ticarette-yeni-ceza-tarifesi-1-ocakta-yururluge-girecek-p388308",
-      "source": "Sözcü",
-      "published_at": "2026-12-10T04:50:45Z"
-    },
-    {
-      "title": "Araştırmacılar silikon çipler yerine bakteri kullanan canlı bir bilgisayar geliştirdi",
-      "link": "https://www.trthaber.com/haber/bilim-teknoloji/arastirmacilar-silikon-cipler-yerine-bakteri-kullanan-canli-bir-bilgisayar-gelistirdi-966047.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:50:00Z"
-    },
-    {
-      "title": "Güneş Sistemi dışında ilk kez uydu keşfedilmiş olabilir",
-      "link": "https://www.trthaber.com/haber/dunya/gunes-sistemi-disinda-ilk-kez-uydu-kesfedilmis-olabilir-966046.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:48:00Z"
-    },
-    {
-      "title": "Kanada, ABD'ye bağımlılığı azaltmak için yeni dış politika stratejisini açıkladı",
-      "link": "https://www.trthaber.com/haber/dunya/kanada-abdye-bagimliligi-azaltmak-icin-yeni-dis-politika-stratejisini-acikladi-966045.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:45:00Z"
-    },
-    {
-      "title": "Almanya'da AfD gerilimi",
-      "link": "https://www.haberturk.com/dunya/almanya-da-afd-gerilimi-almanya-basbakani-merz-parlamentoda-protesto-edildi-3933768",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:44:17Z"
-    },
-    {
-      "title": "AB dışa bağımlılığa karşı hamlesini duyurdu",
-      "link": "https://www.haberturk.com/ab-disa-bagimliliga-karsi-hamlesini-resmen-duyurdu-3933767-ekonomi",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:41:38Z"
-    },
-    {
-      "title": "Bedava uçuş için pilot numarası yapan kişiye 6 ay hapis cezası verildi",
-      "link": "https://www.trthaber.com/haber/dunya/bedava-ucus-icin-pilot-numarasi-yapan-kisiye-6-ay-hapis-cezasi-verildi-966044.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:41:00Z"
-    },
-    {
-      "title": "Emekli zammının detayları netleşti: 4 yıl sonra bir ilk yaşanacak",
-      "link": "https://www.sozcu.com.tr/emekli-zamminin-detaylari-netlesti-4-yil-sonra-bir-ilk-yasanacak-p388305",
-      "source": "Sözcü",
-      "published_at": "2026-12-10T04:40:06Z"
-    },
-    {
-      "title": "TL mevduatta yeni dönem: Bankalar müşteri kapmak için yarışacak!",
-      "link": "https://www.sozcu.com.tr/tl-mevduatta-yeni-donem-bankalar-musteri-kapmak-icin-yarisacak-p388299",
-      "source": "Sözcü",
-      "published_at": "2026-12-10T04:38:57Z"
-    },
-    {
-      "title": "GSS borçları kararı Resmi Gazete'de!",
-      "link": "https://www.haberturk.com/bilgi/foto/gss-borclari-silindi-mi-resmi-gazete-de-yayimlandi-gss-borclari-kimleri-kapsiyor-hangi-borclar-silindi-3933769",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:38:37Z"
-    },
-    {
-      "title": "ABD Kongresi, Trump'ın Savaş Bakanlığı isim değişikliğini reddetti",
-      "link": "https://www.trthaber.com/haber/dunya/abd-kongresi-trumpin-savas-bakanligi-isim-degisikligini-reddetti-966043.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:28:00Z"
-    },
-    {
-      "title": "Dünya kayıtlardaki en sıcak kasım ayını açık farkla geride bıraktı",
-      "link": "https://www.trthaber.com/haber/dunya/dunya-kayitlardaki-en-sicak-kasim-ayini-acik-farkla-geride-birakti-966042.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:27:00Z"
-    },
-    {
-      "title": "Ne İTÜ ne de Boğaziçi: Türkiye'nin en iyi üniversitesi belli oldu",
-      "link": "https://www.sozcu.com.tr/ne-itu-ne-de-bogazici-turkiye-nin-en-iyi-universitesi-belli-oldu-p388301",
-      "source": "Sözcü",
-      "published_at": "2026-12-10T04:22:16Z"
-    },
-    {
-      "title": "Regaip Kandili ne zaman?",
-      "link": "https://www.haberturk.com/bilgi/foto/bugun-kandil-mi-ne-kandili-regaip-kandili-ne-zaman-idrak-edilecek-diyanet-ile-regaip-kandilinin-anlam-onemi-ve-faziletleri-3933765",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:20:02Z"
-    },
-    {
-      "title": "Gazze'de şiddetli yağışlar nedeniyle çok sayıda çadır kampı sular altında kaldı",
-      "link": "https://www.trthaber.com/haber/dunya/gazzede-siddetli-yagislar-nedeniyle-cok-sayida-cadir-kampi-sular-altinda-kaldi-966041.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:20:00Z"
-    },
-    {
-      "title": "Bugün kandil mi, ne kandili?",
-      "link": "https://www.haberturk.com/bilgi/foto/bugun-kandil-mi-ne-kandili-regaip-kandili-ne-zaman-idrak-edilecek-diyanet-ile-regaip-kandilinin-anlam-onemi-ve-faziletleri-3933765",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:17:10Z"
-    },
-    {
-      "title": "Rusya'dan NATO'ya: Bizimle savaş için hazırlanmaya devam ediyor",
-      "link": "https://www.haberturk.com/dunya/rusya-nato-bizimle-dogrudan-savas-icin-hazirlanmaya-devam-ediyor-3933764",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:13:45Z"
-    },
-    {
-      "title": "Fazla çalışmada yıllık 270 saat sınırı",
-      "link": "https://www.haberturk.com/ekonomi/fazla-calismada-yillik-270-saat-siniri-3933602",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T04:13:41Z"
-    },
-    {
-      "title": "Ankara'da 5 kiloyu aşkın uyuşturucu madde ele geçirildi",
-      "link": "https://www.trthaber.com/haber/turkiye/ankarada-5-kiloyu-askin-uyusturucu-madde-ele-gecirildi-966040.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:06:00Z"
-    },
-    {
-      "title": "Rubio, Zelenski'yi nankörlükle suçladı",
-      "link": "https://www.trthaber.com/haber/dunya/rubio-zelenskiyi-nankorlukle-sucladi-966039.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:02:00Z"
-    },
-    {
-      "title": "GSS prim borçlarını silen kanun yürürlüğe girdi",
-      "link": "https://www.trthaber.com/haber/ekonomi/gss-prim-borclarini-silen-kanun-yururluge-girdi-966038.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:01:00Z"
-    },
-    {
-      "title": "2027 kayıtlardaki en sıcak yıl olabilir",
-      "link": "https://www.trthaber.com/haber/dunya/2027-kayitlardaki-en-sicak-yil-olabilir-966037.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T04:00:00Z"
-    },
-    {
-      "title": "Altın fiyatlarında aşağı yönlü hareket!",
-      "link": "https://www.haberturk.com/bilgi/foto/altin-fiyatlarinda-asagi-yonlu-hareket-canli-altin-fiyatlari-10-aralik-2026-bugun-gram-altin-ceyrek-altin-yarim-ve-cumhuriyet-altini-ne-kadar-3933763",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T03:58:32Z"
-    },
-    {
-      "title": "Microsoft'taki büyük güvenlik açığı için derhal harekete geçin uyarısı",
-      "link": "https://www.trthaber.com/haber/dunya/microsofttaki-buyuk-guvenlik-acigi-icin-derhal-harekete-gecin-uyarisi-966036.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:55:00Z"
-    },
-    {
-      "title": "Brezilya'da gerilim hattı kulesi çöktü: 6 ölü",
-      "link": "https://www.haberturk.com/dunya/brezilya-da-yuksek-gerilim-hatti-kulesinin-cokmesi-sonucu-6-isci-oldu-3933762",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T03:53:26Z"
-    },
-    {
-      "title": "Japonya genelinde uçuşlar yazılım şirketindeki kesintinin ardından iptal edildi",
-      "link": "https://www.trthaber.com/haber/dunya/japonya-genelinde-ucuslar-yazilim-sirketindeki-kesintinin-ardindan-iptal-edildi-966035.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:50:00Z"
-    },
-    {
-      "title": "Akdeniz 4.2 ile sallandı!",
-      "link": "https://www.haberturk.com/bilgi/foto/akdeniz-4-2-ile-sallandi-10-aralik-2026-son-depremler-listesi-ile-az-once-deprem-mi-oldu-nerede-ve-kac-buyuklugunde-3933761",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T03:47:22Z"
-    },
-    {
-      "title": "ChatGPT'den saldırgana: Seni ihbar etmeyeceğim",
-      "link": "https://www.trthaber.com/haber/dunya/chatgptden-saldirgana-seni-ihbar-etmeyecegim-966034.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:46:00Z"
-    },
-    {
-      "title": "Anthropic, Claude yapay zekasının güvenlik sistemlerini kırmak için kullanılmasını engellemeye çalışıyor",
-      "link": "https://www.trthaber.com/haber/dunya/anthropic-claude-yapay-zekasinin-guvenlik-sistemlerini-kirmak-icin-kullanilmasini-engellemeye-calisiyor-966033.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:44:00Z"
-    },
-    {
-      "title": "İran'da grip salgını ve doğal gaz kıtlığı nedeniyle kamu kurumları tatil edildi",
-      "link": "https://www.trthaber.com/haber/dunya/iranda-grip-salgini-ve-dogal-gaz-kitligi-nedeniyle-kamu-kurumlari-tatil-edildi-966032.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:42:00Z"
-    },
-    {
-      "title": "Husiler: Suudi Arabistan Sana, Hudeyde ve Taiz'i vurdu",
-      "link": "https://www.haberturk.com/husiler-suudi-arabistan-sana-hudeyde-ve-taiz-i-vurdu-3933760",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T03:39:41Z"
-    },
-    {
-      "title": "Nvidia, Çin casusu skandalı iddialarının ardından Huang'ın maaşını 1 dolara düşürdü",
-      "link": "https://www.trthaber.com/haber/dunya/nvidia-cin-casusu-skandali-iddialarinin-ardindan-huangin-maasini-1-dolara-dusurdu-966031.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:37:00Z"
-    },
-    {
-      "title": "Üç aylar orucuna nasıl niyet edilir?",
-      "link": "https://www.haberturk.com/bilgi/foto/uc-aylar-orucuna-nasil-niyet-edilir-uc-aylar-orucu-kac-gun-tutulur-ne-zaman-niyet-edilir-3933600",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T03:30:32Z"
-    },
-    {
-      "title": "ABD'de Çin otomobilleri yasaklanıyor",
-      "link": "https://www.haberturk.com/ekonomi/abd-de-cin-otomobilleri-yasaklaniyor-3933759",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T03:26:42Z"
-    },
-    {
-      "title": "İsrail'de Eisenkot'un koalisyon ortakları arasında bakanlıkların dağılımı belli oldu",
-      "link": "https://www.trthaber.com/haber/dunya/israilde-eisenkotun-koalisyon-ortaklari-arasinda-bakanliklarin-dagilimi-belli-oldu-966030.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:22:00Z"
-    },
-    {
-      "title": "Trump, Fed'in faiz kararının ardından faiz indirimi çağrısını yineledi",
-      "link": "https://www.trthaber.com/haber/dunya/trump-fedin-faiz-kararinin-ardindan-faiz-indirimi-cagrisini-yineledi-966029.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:20:00Z"
-    },
-    {
-      "title": "ABDdeki camilere yönelik tehditler için federal soruşturma çağrısı",
-      "link": "https://www.trthaber.com/haber/dunya/abddeki-camilere-yonelik-tehditler-icin-federal-sorusturma-cagrisi-966028.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T03:18:00Z"
-    },
-    {
-      "title": "Mukaddes üç aylar başladı: Regaip Kandili bugün idrak edilecek",
-      "link": "https://www.trthaber.com/haber/gundem/mukaddes-uc-aylar-basladi-regaip-kandili-bugun-idrak-edilecek-966027.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T02:15:00Z"
-    },
-    {
-      "title": "ABD Temsilciler Meclisi Çin menşeli araçların yasaklanması tasarısını onayladı",
-      "link": "https://www.trthaber.com/haber/dunya/abd-temsilciler-meclisi-cin-menseli-araclarin-yasaklanmasi-tasarisini-onayladi-966026.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T02:12:00Z"
-    },
-    {
-      "title": "ABD Temsilciler Meclisi, Çin bağlantılı araçlara yasak tasarısını kabul etti",
-      "link": "https://www.sozcu.com.tr/abd-temsilciler-meclisi-cin-baglantili-araclara-yasak-tasarisini-kabul-etti-p388293",
-      "source": "Sözcü",
-      "published_at": "2026-12-10T01:26:08Z"
-    },
-    {
-      "title": "Birçok değişiklik Resmi Gazete'de yayımlandı",
-      "link": "https://www.haberturk.com/gundem/bircok-degisiklik-resmi-gazete-de-yayimlandi-3933758",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T01:06:55Z"
-    },
-    {
-      "title": "İsrail'de koalisyon hükümetindeki dağılımlar netleşti",
-      "link": "https://www.haberturk.com/israil-de-koalisyon-hukumetindeki-dagilimlar-netlesti-3933757",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T00:57:02Z"
-    },
-    {
-      "title": "Ankara'da kereste palet fabrikasında yangın",
-      "link": "https://www.trthaber.com/haber/turkiye/ankarada-kereste-palet-fabrikasinda-yangin-966025.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T00:35:00Z"
-    },
-    {
-      "title": "Şara, askeri geçit törenine katıldı",
-      "link": "https://www.haberturk.com/dunya/suriye-cumhurbaskani-sara-askeri-gecit-torenine-katildi-3933756",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T00:05:27Z"
-    },
-    {
-      "title": "ABD Meclisi, geçici bütçeyi onayladı",
-      "link": "https://www.haberturk.com/dunya/abd-meclisi-gecici-butceyi-onayladi-3933755",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T23:50:49Z"
-    },
-    {
-      "title": "\"1 puan bizim için önemliydi\"",
-      "link": "https://www.haberturk.com/spor/dietmar-kuhbauer-1-puan-bizim-icin-onemliydi-3933754",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T23:31:35Z"
-    },
-    {
-      "title": "\"Kötü noktada değiliz! 10 puanla turlarız\"",
-      "link": "https://www.haberturk.com/spor/lask-linz-maci-sonrasi-fenerbahce-teknik-direktoru-emre-belozoglu-kotu-noktada-degiliz-10-puanla-turlariz-3933753",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T23:27:28Z"
-    },
-    {
-      "title": "Greenwood maçın oyuncusu oldu",
-      "link": "https://www.haberturk.com/spor/mason-greenwood-lask-linz-fenerbahce-macinin-oyuncusu-oldu-3933751",
-      "source": "Habertürk",
-      "published_at": "2026-12-09T23:04:54Z"
-    },
-    {
-      "title": "Kante, LASK maçında Fenerbahçe tarihine geçti",
-      "link": "https://www.sozcu.com.tr/kante-lask-macinda-fenerbahce-tarihine-gecti-p388283",
-      "source": "Sözcü",
-      "published_at": "2026-12-09T22:56:03Z"
     }
   ]
 }
