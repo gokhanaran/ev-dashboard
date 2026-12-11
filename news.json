@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:32:30.497394Z",
+  "generated_at": "2026-12-11T14:37:34.561040Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 14
+      "items": 15
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,40 @@
   ],
   "items": [
     {
+      "title": "AB'de \"Made in Europe\" krizi: Türkiye için belirsizlik sürüyor",
+      "link": "https://www.ensonhaber.com/abde-made-in-europe-krizi-turkiye-icin-belirsizlik-suruyor-h1590334",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-11T14:34:52Z"
+    },
+    {
+      "title": "Son dakika...Mevlüt İmamoğlu'na tutuklama talebi",
+      "link": "https://www.sozcu.com.tr/mevlut-imamoglu-ruhsata-aykirilik-sorusturmasinda-adliyeye-sevk-edildi-p388806",
+      "source": "Sözcü",
+      "published_at": "2026-12-11T14:34:45Z"
+    },
+    {
+      "title": "Volkan Demirel'den devre arası için transfer mesajı",
+      "link": "https://www.sozcu.com.tr/volkan-demirelden-devre-arasi-icin-transfer-mesaji-p388852",
+      "source": "Sözcü",
+      "published_at": "2026-12-11T14:33:05Z"
+    },
+    {
+      "title": "İstanbul'u Avrupa Oyunları heyecanı saracak: 49 ülkeden 8 bin sporcu",
+      "link": "https://www.ensonhaber.com/istanbulu-avrupa-oyunlari-heyecani-saracak-49-ulkeden-8-bin-sporcu-h1590332",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-11T14:32:25Z"
+    },
+    {
       "title": "Mevlüt İmamoğlu tutuklama talebiyle mahkemeye sevk edildi",
       "link": "https://www.ensonhaber.com/mevlut-imamoglu-tutuklama-talebiyle-mahkemeye-sevk-edildi-h1590333",
       "source": "Ensonhaber",
       "published_at": "2026-12-11T14:31:04Z"
+    },
+    {
+      "title": "Pezeşkiyandan Trump ve Bessente elektrik kesintileri üzerinden tepki",
+      "link": "https://www.trthaber.com/haber/dunya/pezeskiyandan-trump-ve-bessente-elektrik-kesintileri-uzerinden-tepki-966266.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-11T14:30:00Z"
     },
     {
       "title": "Başka kuzuları seven sahibini gördü! Kıskanç Kuzu zıplayarak uzaklaştı",
@@ -48,10 +78,16 @@
       "published_at": "2026-12-11T14:29:29Z"
     },
     {
-      "title": "İstanbul'u Avrupa Oyunları heyecanı saracak: 49 ülkeden 8 bin sporcu",
-      "link": "https://www.ensonhaber.com/istanbulu-avrupa-oyunlari-heyecani-saracak-49-ulkeden-8-bin-sporcu-h1590332",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-11T14:29:10Z"
+      "title": "Anthropic, yapay zeka riskini düşük tutmasına rağmen ağustostan bu yana arttığını açıkladı",
+      "link": "https://www.trthaber.com/haber/dunya/anthropic-yapay-zeka-riskini-dusuk-tutmasina-ragmen-agustostan-bu-yana-arttigini-acikladi-966267.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-11T14:28:00Z"
+    },
+    {
+      "title": "3 milyon dolarlık villa iddiasına yanıt",
+      "link": "https://www.haberturk.com/magazin/ozcan-deniz-den-3-milyon-dolarlik-villa-iddiasina-yanit-3934289",
+      "source": "Habertürk",
+      "published_at": "2026-12-11T14:26:44Z"
     },
     {
       "title": "İngiltere Deniz Ticareti Operasyonları: Hürmüz Boğazı'ndaki deniz trafiği savaş öncesine göre yüzde 80 azaldı",
@@ -112,6 +148,12 @@
       "link": "https://www.sozcu.com.tr/daglarda-3-gun-mahsur-kaldi-hayatta-kalmak-icin-kendi-terini-icti-p388850",
       "source": "Sözcü",
       "published_at": "2026-12-11T14:15:39Z"
+    },
+    {
+      "title": "Aleksis Çipras: Savunma sanayisinde tek bir vida bile çakmadık",
+      "link": "https://www.ensonhaber.com/aleksis-cipras-savunma-sanayisinde-tek-bir-vida-bile-takmadik-h1590327",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-11T14:15:11Z"
     },
     {
       "title": "Aleksis Çipras: Savunma sanayisinde tek bir vida bile takmadık",
@@ -388,6 +430,12 @@
       "link": "https://www.sozcu.com.tr/anadolu-efes-e-malcolm-dan-kotu-haber-p388837",
       "source": "Sözcü",
       "published_at": "2026-12-11T13:21:33Z"
+    },
+    {
+      "title": "İstanbul Sarıyer'de istinat duvarı ve yol çöktü",
+      "link": "https://www.ensonhaber.com/istanbul-sariyerde-yolda-cokme-meydana-geldi-h1590286",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-11T13:21:25Z"
     },
     {
       "title": "İstanbul Sarıyer’de istinat duvarı çöktü",
@@ -706,54 +754,6 @@
       "link": "https://www.haberturk.com/dunya/trump-netanyahu-doneminin-bitmesi-hakkinda-artik-zamani-gelmisti-yorumunu-yapti-3934252",
       "source": "Habertürk",
       "published_at": "2026-12-11T12:08:58Z"
-    },
-    {
-      "title": "Deniz Yavuzyılmaz'ın istifası: Özgür Özel ile ne konuştu? Eşi ve danışmanlarıyla ilgili iddialar ne? Kim tehdit etti? YENİ Parti'den açıklama",
-      "link": "https://www.sozcu.com.tr/deniz-yavuzyilmaz-in-istifasi-ozgur-ozel-ile-ne-konustu-esi-ve-danismanlariyla-ilgili-iddialar-ne-p388808",
-      "source": "Sözcü",
-      "published_at": "2026-12-11T12:07:41Z"
-    },
-    {
-      "title": "Kedileri çuvala doldurdular!",
-      "link": "https://www.haberturk.com/gundem/bir-yil-once-kaydedilen-goruntuler-sosyal-medyada-tepki-cekti-nisantasi-ndaki-isletme-komplo-dedi-3934246",
-      "source": "Habertürk",
-      "published_at": "2026-12-11T12:06:54Z"
-    },
-    {
-      "title": "Milas'taki sulak alan göçmen kuşları ağırlıyor",
-      "link": "https://www.ensonhaber.com/milastaki-sulak-alan-gocmen-kuslari-agirliyor-h1590294",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-11T12:06:15Z"
-    },
-    {
-      "title": "Modellerini baştan aşağı yeniliyor",
-      "link": "https://www.haberturk.com/ekonomi/maserati-den-yeni-donem-cinli-sirketlerle-anlasti-yeni-levante-yi-tanitti-3934248",
-      "source": "Habertürk",
-      "published_at": "2026-12-11T12:05:40Z"
-    },
-    {
-      "title": "Aydın için kuvvetli yağış uyarısı",
-      "link": "https://www.ensonhaber.com/aydin-icin-kuvvetli-yagis-uyarisi-h1590293",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-11T12:04:22Z"
-    },
-    {
-      "title": "Fenerbahçe'ye transfer müjdesi: Üç futbolcudan fesih başvurusu",
-      "link": "https://www.sozcu.com.tr/fenerbahceye-transfer-mujdesi-iki-futbolcudan-fesih-basvurusu-p388804",
-      "source": "Sözcü",
-      "published_at": "2026-12-11T12:03:21Z"
-    },
-    {
-      "title": "Garanti BBVA ve Token'dan taksicilere mali cihaz",
-      "link": "https://www.haberturk.com/ekonomi/garanti-bbva-ve-token-dan-taksicilere-mali-cihaz-3934250",
-      "source": "Habertürk",
-      "published_at": "2026-12-11T12:02:33Z"
-    },
-    {
-      "title": "Kışın kalorifer peteklerinin üzerine ceviz diziyorlar: Sebebini duyan şaşırıyor",
-      "link": "https://www.ensonhaber.com/kisin-kalorifer-peteklerinin-uzerine-ceviz-diziyorlar-sebebini-duyan-sasiriyor-h1590292",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-11T12:01:03Z"
     }
   ]
 }
