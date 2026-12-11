@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:04:51.433172Z",
+  "generated_at": "2026-12-11T00:09:56.173114Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Hürmüz Boğazı'nda mayına çarpan petrol tankeri alev aldı",
+      "link": "https://www.ensonhaber.com/hurmuz-bogazinda-mayina-carpan-petrol-tankeri-alev-aldi-h1590134",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-11T00:07:54Z"
+    },
     {
       "title": "Trump, Kongre'nin onayı olmadan İran'a saldırı düzenleyemeyecek",
       "link": "https://www.haberturk.com/dunya/trump-kongre-nin-onayi-olmadan-iran-a-saldiri-duzenleyemeyecek-3934079",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/dunya/bm-bati-seriadaki-zeytin-hasadinda-israillilerin-saldirilari-son-20-yilin-en-yuksek-seviyesinde-966148.html",
       "source": "TRT Haber",
       "published_at": "2026-12-10T19:05:00Z"
-    },
-    {
-      "title": "Rize'de firari katil zanlısı yakalandı",
-      "link": "https://www.haberturk.com/gundem/son-dakika-rize-de-firari-katil-zanlisi-yakalandi-3934024",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T19:03:32Z"
     }
   ]
 }
