@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:35:16.240810Z",
+  "generated_at": "2026-12-11T00:40:20.635315Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -40,6 +40,12 @@
       "link": "https://www.ensonhaber.com/fransa-cumhurbaskani-macron-yapay-zeka-5-savas-cagini-baslatti-h1590135",
       "source": "Ensonhaber",
       "published_at": "2026-12-11T00:32:27Z"
+    },
+    {
+      "title": "Eşinin sevgilisi tarafından vuruldu!",
+      "link": "https://www.haberturk.com/gundem/esinin-sevgilisi-tarafindan-vuruldu-3934080",
+      "source": "Habertürk",
+      "published_at": "2026-12-11T00:29:35Z"
     },
     {
       "title": "İsrail'de Netanyahu dönemi sona erdi",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/spor/tvf-ile-tugiad-arasinda-sosyal-yardimlasma-isbirligi-protokolu-imzalandi-3934042",
       "source": "Habertürk",
       "published_at": "2026-12-10T19:17:21Z"
-    },
-    {
-      "title": "Kuzey Kore: Hiçbir koşul altında değişmeyecek",
-      "link": "https://www.haberturk.com/dunya/kuzey-kore-hicbir-kosul-altinda-degismeyecek-3934041",
-      "source": "Habertürk",
-      "published_at": "2026-12-10T19:13:03Z"
     }
   ]
 }
