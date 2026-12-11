@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:20:05.578407Z",
+  "generated_at": "2026-12-11T00:35:16.240810Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Fransa Cumhurbaşkanı Macron: Yapay zeka 5. savaş çağını başlattı",
+      "link": "https://www.ensonhaber.com/fransa-cumhurbaskani-macron-yapay-zeka-5-savas-cagini-baslatti-h1590135",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-11T00:32:27Z"
+    },
     {
       "title": "İsrail'de Netanyahu dönemi sona erdi",
       "link": "https://www.haberturk.com/dunya/son-dakika-israil-de-netanyahu-donemi-sona-erdi-3934054",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/dunya/kuzey-kore-hicbir-kosul-altinda-degismeyecek-3934041",
       "source": "Habertürk",
       "published_at": "2026-12-10T19:13:03Z"
-    },
-    {
-      "title": "BM: Batı Şeria'daki zeytin hasadında İsraillilerin saldırıları son 20 yılın en yüksek seviyesinde",
-      "link": "https://www.trthaber.com/haber/dunya/bm-bati-seriadaki-zeytin-hasadinda-israillilerin-saldirilari-son-20-yilin-en-yuksek-seviyesinde-966148.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-10T19:05:00Z"
     }
   ]
 }
