@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:32:03.061766Z",
+  "generated_at": "2026-12-12T07:37:05.574129Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -52,6 +52,12 @@
       "link": "https://www.sozcu.com.tr/galatasaraydan-devre-arasinda-dev-operasyon-p388947",
       "source": "Sözcü",
       "published_at": "2026-12-12T07:29:03Z"
+    },
+    {
+      "title": "Doğal Gaz Tüketim Desteği birim tutarları artırıldı",
+      "link": "https://www.trthaber.com/haber/gundem/dogal-gaz-tuketim-destegi-birim-tutarlari-artirildi-966314.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-12T07:28:00Z"
     },
     {
       "title": "Yasa dışı bahis operasyonu: 4 hakem ve 13 futbolcu tutuklandı",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/bilgi/foto/uc-aylar-orucuna-nasil-niyet-edilir-uc-aylar-orucu-kac-gun-tutulur-ne-zaman-niyet-edilir-3933600",
       "source": "Habertürk",
       "published_at": "2026-12-12T04:34:49Z"
-    },
-    {
-      "title": "23 il için sarı kod! Sağanak yağmur, kar ve fırtına var",
-      "link": "https://www.haberturk.com/gundem/meteoroloji-den-23-il-icin-sari-kod-saganak-yagmur-kar-ve-firtina-var-3934360",
-      "source": "Habertürk",
-      "published_at": "2026-12-12T04:31:34Z"
     }
   ]
 }
