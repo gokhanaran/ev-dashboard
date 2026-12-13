@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:09:00.559405Z",
+  "generated_at": "2026-12-13T00:29:12.563074Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,22 @@
   ],
   "items": [
     {
+      "title": "Eskişehir’de egzoz gazından zehirlenen 2 genç yoğun bakıma alındı",
+      "link": "https://www.ensonhaber.com/eskisehirde-egzoz-gazindan-zehirlenen-2-genc-yogun-bakima-alindi-h1590676",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-13T00:26:42Z"
+    },
+    {
+      "title": "Bursa'da 5 katlı apartmanın 3'üncü katı alevlere teslim oldu",
+      "link": "https://www.ensonhaber.com/bursada-5-katli-apartmanin-3uncu-kati-alevlere-teslim-oldu-h1590675",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-13T00:24:57Z"
+    },
+    {
       "title": "6 kişi selden kurtarıldı",
       "link": "https://www.haberturk.com/gundem/bursa-da-6-kisi-selden-kurtarildi-3934559",
       "source": "Habertürk",
-      "published_at": "2026-12-12T23:59:51Z"
+      "published_at": "2026-12-13T00:23:46Z"
     },
     {
       "title": "Bakan Fidan: Dış politikamız, ülkemizin etkisini ve ağırlığını artırdı",
@@ -742,18 +754,6 @@
       "link": "https://www.trthaber.com/haber/gundem/meteorolojiden-30-il-icin-sari-kodlu-uyari-verildi-966370.html",
       "source": "TRT Haber",
       "published_at": "2026-12-12T17:18:00Z"
-    },
-    {
-      "title": "CHP'de yeni genel başkan adayı",
-      "link": "https://www.haberturk.com/gundem/chp-li-oguz-kaan-salici-pazartesi-gunu-genel-merkezde-adayligini-resmen-ilan-edecek-3934520",
-      "source": "Habertürk",
-      "published_at": "2026-12-12T17:06:22Z"
-    },
-    {
-      "title": "Fenerbahçe'nin hazırlıkları tamamlandı",
-      "link": "https://www.haberturk.com/spor/fenerbahce-nin-trabzonspor-maci-hazirliklari-tamamlandi-3934512",
-      "source": "Habertürk",
-      "published_at": "2026-12-12T17:02:04Z"
     }
   ]
 }
