@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:53:51.201105Z",
+  "generated_at": "2026-12-13T00:09:00.559405Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "6 kişi selden kurtarıldı",
+      "link": "https://www.haberturk.com/gundem/bursa-da-6-kisi-selden-kurtarildi-3934559",
+      "source": "Habertürk",
+      "published_at": "2026-12-12T23:59:51Z"
+    },
     {
       "title": "Bakan Fidan: Dış politikamız, ülkemizin etkisini ve ağırlığını artırdı",
       "link": "https://www.ensonhaber.com/bakan-fidan-dis-politikamiz-ulkemizin-etkisini-ve-agirligini-artirdi-h1590674",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/spor/fenerbahce-nin-trabzonspor-maci-hazirliklari-tamamlandi-3934512",
       "source": "Habertürk",
       "published_at": "2026-12-12T17:02:04Z"
-    },
-    {
-      "title": "Borussia Dortmund fişi ilk yarıda çekti!",
-      "link": "https://www.haberturk.com/spor/borussia-dortmund-augsburg-mac-sonucu-ozeti-ve-golleri-almanya-bundesliga-3934516",
-      "source": "Habertürk",
-      "published_at": "2026-12-12T17:00:06Z"
     }
   ]
 }
