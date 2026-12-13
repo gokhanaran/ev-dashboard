@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:29:12.563074Z",
+  "generated_at": "2026-12-13T00:44:22.053363Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Türkiye-Irak enerji hattında kritik adım: 600 megavatlık akış başladı",
+      "link": "https://www.ensonhaber.com/turkiye-irak-enerji-hattinda-kritik-adim-600-megavatlik-akis-basladi-h1590677",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-13T00:42:00Z"
+    },
     {
       "title": "Eskişehir’de egzoz gazından zehirlenen 2 genç yoğun bakıma alındı",
       "link": "https://www.ensonhaber.com/eskisehirde-egzoz-gazindan-zehirlenen-2-genc-yogun-bakima-alindi-h1590676",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/nenad-bjelica-3-puanla-ayrilmak-cok-degerliydi-h1590617",
       "source": "Ensonhaber",
       "published_at": "2026-12-12T17:22:25Z"
-    },
-    {
-      "title": "Meteoroloji'den 30 il için sarı kodlu uyarı verildi",
-      "link": "https://www.trthaber.com/haber/gundem/meteorolojiden-30-il-icin-sari-kodlu-uyari-verildi-966370.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-12T17:18:00Z"
     }
   ]
 }
