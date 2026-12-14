@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:37:22.639409Z",
+  "generated_at": "2026-12-14T04:42:26.960528Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Gerilim beklentisi petrolü yükseltti",
+      "link": "https://www.sozcu.com.tr/petrol-yukseldi-gerilim-tirmanirsa-brent-100115-dolara-cikabilir-p389371",
+      "source": "Sözcü",
+      "published_at": "2026-12-14T04:35:28Z"
+    },
     {
       "title": "Fenerbahçe-Trabzonspor maçını dakikalarca durduran iddia",
       "link": "https://www.sozcu.com.tr/fenerbahce-trabzonspor-macini-dakikalarca-durduran-iddia-p389372",
@@ -748,12 +754,6 @@
       "link": "https://www.ensonhaber.com/istanbulda-camide-dans-eden-5-ogrenciden-4u-yakalandi-h1590931",
       "source": "Ensonhaber",
       "published_at": "2026-12-13T19:39:44Z"
-    },
-    {
-      "title": "Trabzonspor'dan Kadıköy'deki taraftarlarına teşekkür",
-      "link": "https://www.ensonhaber.com/trabzonspordan-kadikoydeki-taraftarlarina-tesekkur-h1590930",
-      "source": "Ensonhaber",
-      "published_at": "2026-12-13T19:39:42Z"
     }
   ]
 }
