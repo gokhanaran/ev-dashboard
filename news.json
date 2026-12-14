@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:26:22.394988Z",
+  "generated_at": "2026-12-14T22:31:27.426047Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,22 @@
   ],
   "items": [
     {
+      "title": "Hull City'yi Tottenham da durduramadı",
+      "link": "https://www.ensonhaber.com/hull-cityyi-tottenham-da-durduramadi-h1591271",
+      "source": "Ensonhaber",
+      "published_at": "2026-12-14T22:26:35Z"
+    },
+    {
       "title": "Kenan Yıldız, 113 gün sonra sahalara döndü",
       "link": "https://www.ensonhaber.com/kenan-yildiz-113-gun-sonra-sahalara-dondu-h1591270",
       "source": "Ensonhaber",
       "published_at": "2026-12-14T22:21:00Z"
+    },
+    {
+      "title": "20 bin restorana müfettiş yetmiyor",
+      "link": "https://www.haberturk.com/htgastro/kesfet/20-bin-restorana-mufettis-yetmiyor-kapali-restoranlar-listede-3934878",
+      "source": "Habertürk",
+      "published_at": "2026-12-14T22:20:31Z"
     },
     {
       "title": "ABD ile Vietnam anlaştı",
@@ -742,18 +754,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-ordusu-hurmuz-bogazinda-mayina-carpan-6nci-petrol-tankeri-alev-aldi-966538.html",
       "source": "TRT Haber",
       "published_at": "2026-12-14T18:23:00Z"
-    },
-    {
-      "title": "Dağın zirvesindeki göllere helikopterle yüzlerce alabalık taşıdılar",
-      "link": "https://www.sozcu.com.tr/dagin-zirvesindeki-gollere-helikopterle-yuzlerce-alabalik-tasidilar-p389630",
-      "source": "Sözcü",
-      "published_at": "2026-12-14T18:22:48Z"
-    },
-    {
-      "title": "İran: Hürmüz'de 6'ncı petrol tankeri alev aldı",
-      "link": "https://www.haberturk.com/dunya/iran-hurmuz-de-6-nci-petrol-tankeri-alev-aldi-3934952",
-      "source": "Habertürk",
-      "published_at": "2026-12-14T18:22:18Z"
     }
   ]
 }
