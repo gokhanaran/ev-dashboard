@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:55:20.864537Z",
+  "generated_at": "2026-12-15T17:00:27.899961Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Yasa dışı cinsiyet değiştirme operasyonunda detaylar ortaya çıktı",
+      "link": "https://www.sozcu.com.tr/yasa-disi-cinsiyet-degistirme-operasyonu-p389905",
+      "source": "Sözcü",
+      "published_at": "2026-12-15T16:55:40Z"
+    },
     {
       "title": "IMDb 2026'nın en popüler 20 filmini açıkladı: Sürpriz yapım zirveye oturdu",
       "link": "https://www.sozcu.com.tr/imdb-2026-nin-en-populer-20-filmini-acikladi-surpriz-yapim-zirveye-oturdu-p389904",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/dunya/yunanistanda-israil-baglantili-dinleme-skandali-nedeniyle-hukumete-elestiriler-suruyor-966654.html",
       "source": "TRT Haber",
       "published_at": "2026-12-15T12:33:00Z"
-    },
-    {
-      "title": "IEA: Küresel enerji istihdamındaki büyümenin lokomotifi elektrik sektörü oldu",
-      "link": "https://www.haberturk.com/ekonomi/iea-kuresel-enerji-istihdamindaki-buyumenin-lokomotifi-elektrik-sektoru-oldu-3935122",
-      "source": "Habertürk",
-      "published_at": "2026-12-15T12:26:18Z"
     }
   ]
 }
