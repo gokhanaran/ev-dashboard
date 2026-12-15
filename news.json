@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:40:06.753414Z",
+  "generated_at": "2026-12-15T16:45:11.162247Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -58,6 +58,12 @@
       "link": "https://www.haberturk.com/nedir-bu-ergenekon-62924",
       "source": "Habertürk",
       "published_at": "2026-12-15T16:29:05Z"
+    },
+    {
+      "title": "ABD Başkanı Trump: Liderler gerçekten harika bir iş çıkardılar",
+      "link": "https://www.trthaber.com/haber/dunya/abd-baskani-trump-liderler-gercekten-harika-bir-is-cikardilar-966673.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-15T16:29:00Z"
     },
     {
       "title": "Zengezur Koridoru için kritik imza! Trump'tan Cumhurbaşkanı Erdoğan'a: F-35'leriniz hazır",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/27-ildeki-dolandiricilik-aginin-sifreleri-cozuldu-magdurlara-kod-isim-koymuslar-p389849",
       "source": "Sözcü",
       "published_at": "2026-12-15T12:18:01Z"
-    },
-    {
-      "title": "İlk deneme çekimini paylaştı",
-      "link": "https://www.haberturk.com/magazin/akin-akinozu-ilk-deneme-cekimini-paylasti-magazin-haberleri-3797453",
-      "source": "Habertürk",
-      "published_at": "2026-12-15T12:13:24Z"
     }
   ]
 }
