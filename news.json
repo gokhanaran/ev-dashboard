@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:15:41.573531Z",
+  "generated_at": "2026-12-15T17:20:45.874789Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Rojin Kabaiş soruşturmasında yeni gelişme: 9 kişi için hapis talebi",
+      "link": "https://www.sozcu.com.tr/rojin-kabais-dosyasinda-iddianame-duzenlendi-p389907",
+      "source": "Sözcü",
+      "published_at": "2026-12-15T17:15:05Z"
+    },
     {
       "title": "Cumhurbaşkanı Erdoğan konuşuyor",
       "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-966671.html",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/ekonomi/istanbul-da-en-pahali-mezar-yerinin-670-bin-liraya-yukseltilmesi-istendi-3935165",
       "source": "Habertürk",
       "published_at": "2026-12-15T12:50:13Z"
-    },
-    {
-      "title": "Adana'da Kadın Emeği Pazarı açıldı",
-      "link": "https://www.haberturk.com/gundem/adana-buyuksehir-in-duzenledigi-kadin-emegi-pazari-acildi-3935167",
-      "source": "Habertürk",
-      "published_at": "2026-12-15T12:47:33Z"
     }
   ]
 }
