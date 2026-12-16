@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:31:23.632809Z",
+  "generated_at": "2026-12-16T08:36:26.408945Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 10
+      "items": 11
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,70 @@
   ],
   "items": [
     {
+      "title": "Hrant Dink cinayetinde flaş gelişme: Aile savcılığa rapor sundu",
+      "link": "https://www.sozcu.com.tr/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-p390095",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T08:34:38Z"
+    },
+    {
+      "title": "Ünlü fenomenin villasını soyguncular bastı: Ailesini kelepçelerle bağladılar",
+      "link": "https://www.sozcu.com.tr/unlu-fenomenin-villasini-soyguncular-basti-ailesini-kelepcelerle-bagladilar-p390097",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T08:33:28Z"
+    },
+    {
+      "title": "Attığı imza gündem olmuştu! Zeynep Mestan başkanı çıldırttı, kariyeri riske girdi",
+      "link": "https://www.sozcu.com.tr/attigi-imza-gundem-olmustu-zeynep-mestan-baskani-cildirtti-kariyeri-riske-girdi-p390042",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T08:33:00Z"
+    },
+    {
+      "title": "Reyting savaşında rakiplerine fark attı: 15 Aralık'ın şampiyonu üç kategoride de zirvede",
+      "link": "https://www.sozcu.com.tr/reyting-savasinda-rakiplerine-fark-atti-15-aralik-in-sampiyonu-uc-kategoride-de-zirvede-p390096",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T08:31:11Z"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan yurda döndü",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-yurda-dondu-966759.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T08:31:00Z"
+    },
+    {
+      "title": "Uyuşturucu operasyonunda 6 zanlı tutuklandı",
+      "link": "https://www.haberturk.com/gundem/istanbul-da-duzenlenen-uyusturucu-operasyonunda-6-zanli-tutuklandi-3935368",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T08:30:29Z"
+    },
+    {
+      "title": "Rojin Kabaiş'in ölümünde ihmal ve gecikme tespiti: 9 görevli hakkında dava açıldı",
+      "link": "https://www.trthaber.com/haber/gundem/rojin-kabaisin-olumunde-ihmal-ve-gecikme-tespiti-9-gorevli-hakkinda-dava-acildi-966758.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T08:29:00Z"
+    },
+    {
+      "title": "Pakistan'da terör eylemine Dışişleri'nden taziye mesajı",
+      "link": "https://www.haberturk.com/dunya/pakistan-da-teror-eylemi-10-sivil-hayatini-kaybetti-disisleri-nden-taziye-mesaji-paylasildi-3935367",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T08:28:41Z"
+    },
+    {
+      "title": "Yok ettiğiniz belgeler artık güvende değil",
+      "link": "https://www.haberturk.com/ekonomi/openai-in-yeni-modeli-kagit-imha-makinesinde-parcalanan-4-belgeyi-20-dakikada-birlestirdi-3935347",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T08:27:59Z"
+    },
+    {
       "title": "Şener Üşümezsoy ödül töreninde üstünü çıkarıp kaslarını sergiledi: Görenler şaşkınlığını gizleyemedi",
       "link": "https://www.sozcu.com.tr/sener-usumezsoy-odul-toreninde-ustunu-cikarip-kaslarini-sergiledi-gorenler-saskinligini-gizleyemedi-p390066",
       "source": "Sözcü",
       "published_at": "2026-12-16T08:27:43Z"
+    },
+    {
+      "title": "İstanbul için hava kirliliği raporu",
+      "link": "https://www.haberturk.com/gundem/istanbul-da-hava-kirliligi-kasimda-yuzde-38-azaldi-3935358",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T08:27:40Z"
     },
     {
       "title": "Ev alacaklar ve kiracılar dikkat! İstanbul, Ankara ve İzmir'de yeni fiyat ve kira tablosu belli oldu",
@@ -48,10 +108,16 @@
       "published_at": "2026-12-16T08:27:14Z"
     },
     {
-      "title": "Yok ettiğiniz belgeler artık güvende değil",
-      "link": "https://www.haberturk.com/ekonomi/openai-in-yeni-modeli-kagit-imha-makinesinde-parcalanan-4-belgeyi-20-dakikada-birlestirdi-3935347",
+      "title": "Jeopolitik risk primi enerji devlerinin karını yüzde 54,3 artırdı",
+      "link": "https://www.trthaber.com/haber/ekonomi/jeopolitik-risk-primi-enerji-devlerinin-karini-yuzde-543-artirdi-966757.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T08:26:00Z"
+    },
+    {
+      "title": "G.Saray'da transfer için gözler o tarihte!",
+      "link": "https://www.haberturk.com/spor/galatasaray-in-ocak-ayi-plani-belli-oldu-transfer-icin-gozler-o-tarihte-3935363",
       "source": "Habertürk",
-      "published_at": "2026-12-16T08:21:11Z"
+      "published_at": "2026-12-16T08:22:57Z"
     },
     {
       "title": "Avustralya'da siber saldırıya uğrayan şirket, çevrim içi sipariş sistemini bu yıl aktif etmeyecek",
@@ -106,12 +172,6 @@
       "link": "https://www.trthaber.com/haber/dunya/hindistanin-dogusundaki-komur-madenindeki-patlamada-olenlerin-sayisi-18e-cikti-966751.html",
       "source": "TRT Haber",
       "published_at": "2026-12-16T08:17:00Z"
-    },
-    {
-      "title": "İstanbul için hava kirliliği raporu",
-      "link": "https://www.haberturk.com/gundem/istanbul-da-hava-kirliligi-kasimda-yuzde-38-azaldi-3935358",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T08:16:23Z"
     },
     {
       "title": "Netanyahu gitti, politikaları değişecek mi?",
@@ -636,12 +696,6 @@
       "published_at": "2026-12-16T06:55:27Z"
     },
     {
-      "title": "Attığı imza gündem olmuştu! Zeynep Mestan başkanı çıldırttı, kariyeri riske girdi",
-      "link": "https://www.sozcu.com.tr/attigi-imza-gundem-olmustu-zeynep-mestan-baskani-cildirtti-kariyeri-riske-girdi-p390042",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T06:55:09Z"
-    },
-    {
       "title": "Punch'ın ölümünde ihmal mi var?",
       "link": "https://www.haberturk.com/yasam/punch-in-olumunde-ihmal-iddialarinin-arastirilmasi-icin-imza-kampanyasi-baslatildi-3935310",
       "source": "Habertürk",
@@ -700,60 +754,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-966731.html",
       "source": "TRT Haber",
       "published_at": "2026-12-16T06:35:00Z"
-    },
-    {
-      "title": "Küresel piyasalar gözler PMI verilerinde",
-      "link": "https://www.haberturk.com/ekonomi/kuresel-piyasalar-gozler-pmi-verilerinde-3935303",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T06:31:47Z"
-    },
-    {
-      "title": "2027'de 4,5 gün izin alan tam 34,5 gün tatil yapacak: İzin dilekçenizi şimdiden hazırlayın",
-      "link": "https://www.sozcu.com.tr/2027-de-4-5-gun-izin-alan-tam-34-5-gun-tatil-yapacak-izin-dilekcenizi-simdiden-hazirlayin-p390031",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T06:31:38Z"
-    },
-    {
-      "title": "Trabzonspor, Konferans Ligi'nde Kızılyıldız deplasmanında",
-      "link": "https://www.trthaber.com/haber/spor/trabzonspor-konferans-liginde-kizilyildiz-deplasmaninda-966730.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T06:31:00Z"
-    },
-    {
-      "title": "ABD: Ukrayna için Rusya'yla görüşmeliyiz",
-      "link": "https://www.haberturk.com/dunya/abd-disisleri-bakani-ukrayna-daki-savasi-sona-erdirmek-icin-rusya-ile-gorusmeleri-gerektigini-belirtti-3935302",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T06:30:43Z"
-    },
-    {
-      "title": "Kaşif Kozinoğlu'nun ölümü soruşturmasında 2 oyuncu gözaltında",
-      "link": "https://www.trthaber.com/haber/gundem/kasif-kozinoglunun-olumu-sorusturmasinda-2-oyuncu-gozaltinda-966729.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T06:30:00Z"
-    },
-    {
-      "title": "Japon otomotiv devi, bir döneme damga vuran modelini yeniden üretecek: 2 yıl önce veda etmişti",
-      "link": "https://www.sozcu.com.tr/japon-otomotiv-devi-bir-doneme-damga-vuran-modelini-yeniden-uretecek-2-yil-once-veda-etmisti-p390041",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T06:29:59Z"
-    },
-    {
-      "title": "Aslan payı Türkiye'nin",
-      "link": "https://www.haberturk.com/kesfet/turk-mallari-haftasinda-ihracat-karnesi-3934876",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T06:29:55Z"
-    },
-    {
-      "title": "ABD merkezli The New York Times gazetesi, Google ile yapay zeka anlaşması yaptı",
-      "link": "https://www.trthaber.com/haber/dunya/abd-merkezli-the-new-york-times-gazetesi-google-ile-yapay-zeka-anlasmasi-yapti-966728.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T06:29:00Z"
-    },
-    {
-      "title": "Yıllardır istavrit yiyenler bile ilk kez görüyor: Sakın yutmayın",
-      "link": "https://www.sozcu.com.tr/yillardir-istavrit-yiyenler-bile-ilk-kez-goruyor-sakin-yutmayin-p390039",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T06:25:20Z"
     }
   ]
 }
