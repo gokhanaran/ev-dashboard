@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:46:18.108738Z",
+  "generated_at": "2026-12-16T18:51:22.238581Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Guterres'ten İsrail'e ilhak tepkisi",
+      "link": "https://www.haberturk.com/dunya/bm-genel-sekreteri-guterres-uluslararasi-hukukun-saldiri-altinda-oldugunu-soyledi-3935540",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T18:41:38Z"
+    },
     {
       "title": "Kayalıktan düşen genç öldü",
       "link": "https://www.haberturk.com/gundem/hakkari-de-kayaliktan-dusen-genc-oldu-3935538",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/ingiliz-ekibi-dev-proje-icin-onay-aldi-2-milyar-sterlinlik-gelir-kapisi-p390173",
       "source": "Sözcü",
       "published_at": "2026-12-16T13:20:42Z"
-    },
-    {
-      "title": "Küçük Erkan'ın yürek burkan ölümü",
-      "link": "https://www.haberturk.com/gundem/8-yasindaki-erkan-okul-cikisinda-yururken-yere-dustu-kaldirildigi-hastanede-kurtarilamadi-3935463",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T13:20:09Z"
     }
   ]
 }
