@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:06:33.566365Z",
+  "generated_at": "2026-12-16T19:11:38.646104Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Büfenin önünde silahlı saldırı",
+      "link": "https://www.haberturk.com/dunya/bakirkoy-de-bufenin-onunde-silahli-saldiri-3935543",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T19:06:38Z"
+    },
+    {
+      "title": "Trabzonspor, Kızılyıldız deplasmanında!",
+      "link": "https://www.haberturk.com/bilgi/uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-canli-yayinlanacak-3935352",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T19:04:42Z"
+    },
     {
       "title": "Hukukçu Mustafa Zafer dolandırıcılık tehlikesini anlattı: T.C. kimlik numaranızı sakın paylaşmayın",
       "link": "https://www.sozcu.com.tr/hukukcu-mustafa-zafer-tc-kimlik-no-uyarisi-p390233",
@@ -322,12 +334,6 @@
       "link": "https://www.haberturk.com/bilgi/kisin-evde-baslayan-bas-agrisini-hafife-almayin-uzmanlardan-onemli-uyari-3935207",
       "source": "Habertürk",
       "published_at": "2026-12-16T16:56:42Z"
-    },
-    {
-      "title": "Trabzonspor, Kızılyıldız deplasmanında!",
-      "link": "https://www.haberturk.com/bilgi/uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-canli-yayinlanacak-3935352",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T16:54:36Z"
     },
     {
       "title": "Bakan Işıkhan'dan maaş zammı açıklaması",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-malatya-da-48-buyuklugunde-deprem-3935412",
       "source": "Habertürk",
       "published_at": "2026-12-16T13:26:31Z"
-    },
-    {
-      "title": "Hava sıcaklıkları yarından itibaren artacak",
-      "link": "https://www.trthaber.com/haber/gundem/hava-sicakliklari-yarindan-itibaren-artacak-966805.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T13:26:00Z"
     }
   ]
 }
