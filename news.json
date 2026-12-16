@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:11:38.646104Z",
+  "generated_at": "2026-12-16T19:16:42.666287Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -40,6 +40,12 @@
       "link": "https://www.haberturk.com/dunya/bakirkoy-de-bufenin-onunde-silahli-saldiri-3935543",
       "source": "Habertürk",
       "published_at": "2026-12-16T19:06:38Z"
+    },
+    {
+      "title": "EGO otobüsü ile kamyon çarpıştı: 14 yaralı",
+      "link": "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T19:05:00Z"
     },
     {
       "title": "Trabzonspor, Kızılyıldız deplasmanında!",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/spor/dunya-sampiyonu-vakifbank-ta-medya-gunu-duzenlendi-3935472",
       "source": "Habertürk",
       "published_at": "2026-12-16T13:29:26Z"
-    },
-    {
-      "title": "Malatya'da 4.7 büyüklüğünde deprem",
-      "link": "https://www.haberturk.com/gundem/son-dakika-malatya-da-48-buyuklugunde-deprem-3935412",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T13:26:31Z"
     }
   ]
 }
