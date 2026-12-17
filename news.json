@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:09:36.127259Z",
+  "generated_at": "2026-12-17T01:29:42.122439Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Küba'da 709 mahkuma af: Tahliyeler başladı",
+      "link": "https://www.sozcu.com.tr/kubada-709-mahkuma-af-tahliyeler-basladi-p390276",
+      "source": "Sözcü",
+      "published_at": "2026-12-17T01:25:58Z"
+    },
     {
       "title": "Mersin'de kar ve tipide mahsur kalan 12 kişi kurtarıldı",
       "link": "https://www.sozcu.com.tr/mersinde-kar-ve-tipide-mahsur-kalan-12-kisi-kurtarildi-p390270",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/sultangazide-catlaklarin-meydana-geldigi-bina-muhurlendi-966823.html",
       "source": "TRT Haber",
       "published_at": "2026-12-16T17:00:00Z"
-    },
-    {
-      "title": "Bakan Işıkhan'dan maaş zammı açıklaması",
-      "link": "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T16:50:10Z"
     }
   ]
 }
