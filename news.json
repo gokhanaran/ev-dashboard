@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:42:04.788277Z",
+  "generated_at": "2026-12-17T00:49:28.518758Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 17
+      "items": 13
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,346 @@
   ],
   "items": [
     {
+      "title": "Google'dan 1 milyar dolarlık uzlaşma: Aileler yapay zekâyı kapatabilecek",
+      "link": "https://www.sozcu.com.tr/googledan-1-milyar-dolarlik-uzlasma-aileler-yapay-zek%C3%A2yi-kapatabilecek-p390273",
+      "source": "Sözcü",
+      "published_at": "2026-12-17T00:46:34Z"
+    },
+    {
+      "title": "AB’den Putin’e net mesaj",
+      "link": "https://www.haberturk.com/dunya/ab-liderlerinden-kisaltilmis-zirve-3935564",
+      "source": "Habertürk",
+      "published_at": "2026-12-17T00:36:19Z"
+    },
+    {
+      "title": "TSMC'den Texas'a 22,6 milyar dolarlık çip tesisi hamlesi",
+      "link": "https://www.sozcu.com.tr/tsmcden-texasa-226-milyar-dolarlik-cip-tesisi-plani-p390277",
+      "source": "Sözcü",
+      "published_at": "2026-12-17T00:34:19Z"
+    },
+    {
+      "title": "Dilenciden pes dedirten oyun",
+      "link": "https://www.haberturk.com/gundem/dilenciden-pes-dedirten-oyun-3935562",
+      "source": "Habertürk",
+      "published_at": "2026-12-17T00:26:31Z"
+    },
+    {
+      "title": "Düzce'de otomobil mobilya mağazasına daldı: Sürücü ağır yaralı",
+      "link": "https://www.sozcu.com.tr/duzcede-otomobil-mobilya-magazasina-carpti-surucu-agir-yarali-p390275",
+      "source": "Sözcü",
+      "published_at": "2026-12-17T00:21:18Z"
+    },
+    {
+      "title": "AB'den Trump'a Zelenskiy yanıtı: Barışı engelleyen Rusya",
+      "link": "https://www.sozcu.com.tr/abden-trumpa-zelenskiy-yaniti-barisi-engelleyen-rusya-p390274",
+      "source": "Sözcü",
+      "published_at": "2026-12-17T00:12:21Z"
+    },
+    {
+      "title": "İsrail'in BM gözlem noktasına saldırısına Dışişleri'nden tepki",
+      "link": "https://www.sozcu.com.tr/israilin-bm-gozlem-noktasina-saldirisina-disislerinden-tepki-p390262",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T23:49:03Z"
+    },
+    {
+      "title": "Son Dakika... Birçok ilde eğitime kar tatili",
+      "link": "https://www.sozcu.com.tr/son-dakika-bircok-ilde-egitime-kar-tatili-p390272",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T23:36:47Z"
+    },
+    {
+      "title": "İsrail ve ABD'den İran görüşmesi",
+      "link": "https://www.haberturk.com/dunya/israil-ve-abd-den-iran-gorusmesi-3935565",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T23:34:39Z"
+    },
+    {
+      "title": "ABD'nin sağlık faturası dudak uçuklattı!",
+      "link": "https://www.sozcu.com.tr/abdnin-2025-saglik-faturasi-57-trilyon-dolara-ulasti-p390271",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T23:32:19Z"
+    },
+    {
+      "title": "AYM, SPK'nın kripto ve erişim engeli yetkilerinin bir bölümünü iptal etti",
+      "link": "https://www.sozcu.com.tr/aym-spknin-kripto-ve-erisim-engeli-yetkilerinin-bir-bolumunu-iptal-etti-p390269",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T23:17:33Z"
+    },
+    {
+      "title": "Otomobil istinat duvarına çarptı: 2 ölü 4 yaralı",
+      "link": "https://www.haberturk.com/gundem/malatya-da-otomobil-istinat-duvarina-carpti-2-olu-4-yarali-3935563",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T22:55:13Z"
+    },
+    {
+      "title": "Türkiye de destek verdi... BM'de Filistin kararı: 9'a karşı 163 oyla kabul edildi",
+      "link": "https://www.sozcu.com.tr/bmde-filistin-karari-9a-karsi-163-oyla-kabul-edildi-p390266",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T22:51:44Z"
+    },
+    {
+      "title": "BM Genel Kurulu, Filistin'in kendi kaderini tayin etme hakkını kabul etti",
+      "link": "https://www.trthaber.com/haber/dunya/bm-genel-kurulu-filistinin-kendi-kaderini-tayin-etme-hakkini-kabul-etti-966850.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T22:37:00Z"
+    },
+    {
+      "title": "Yem fiyatları artınca sinek yetiştirmeye başladılar: Tavuk ve balıkları sineklerle besliyorlar",
+      "link": "https://www.sozcu.com.tr/yem-fiyatlari-artinca-sinek-yetistirmeye-basladilar-tavuk-ve-baliklari-sineklerle-besliyorlar-p390259",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T22:03:18Z"
+    },
+    {
+      "title": "Ümit Özat'ın basın toplantısında olay soru: Daha imzayı atar atmaz ortam gerildi",
+      "link": "https://www.sozcu.com.tr/umit-ozatin-basin-toplantisinda-olay-soru-daha-imzayi-atar-atmaz-ortam-gerildi-p390257",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T22:02:20Z"
+    },
+    {
+      "title": "Kar tatili olan iller",
+      "link": "https://www.haberturk.com/gundem/hakkari-sivas-ordu-ve-giresun-da-olumsuz-hava-kosullari-egitimi-aksatti-3935552",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T22:01:03Z"
+    },
+    {
+      "title": "Ümit Özat resmen imzayı attı: Beklentilerin farkındayım",
+      "link": "https://www.sozcu.com.tr/umit-ozat-resmen-imzayi-atti-beklentilerin-farkindayim-p390208",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:58:25Z"
+    },
+    {
+      "title": "Terkos Gölü'nde kaybolan son kişinin de cansız bedeni bulundu",
+      "link": "https://www.haberturk.com/gundem/terkos-golu-nde-kaybolan-son-kisinin-de-cansiz-bedeni-bulundu-3935561",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:56:06Z"
+    },
+    {
+      "title": "Balıkesir'de 4 büyüklüğünde deprem",
+      "link": "https://www.sozcu.com.tr/balikesir-deprem-16-aralik-2026-p390202",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:55:18Z"
+    },
+    {
+      "title": "Google, 1 milyar dolarlık uzlaşma kapsamında, çocuklara yapay zekasız arama seçeneği sunacak",
+      "link": "https://www.trthaber.com/haber/turkiye/google-1-milyar-dolarlik-uzlasma-kapsaminda-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-966849.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T21:52:00Z"
+    },
+    {
+      "title": "Zelenskiy’den Putin’e rest: Türkiye’yi işaret etti",
+      "link": "https://www.sozcu.com.tr/zelenskiy-den-putin-e-rest-turkiye-yi-isaret-etti-p390255",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:48:36Z"
+    },
+    {
+      "title": "İsrail'de yeni hükümetten işgal altındaki Batı Şeria'da 3 bin 104 yasa dışı konut inşasına onay",
+      "link": "https://www.trthaber.com/haber/dunya/israilde-yeni-hukumetten-isgal-altindaki-bati-seriada-3-bin-104-yasa-disi-konut-insasina-onay-966848.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T21:47:00Z"
+    },
+    {
+      "title": "Icardi üçüncü kez baba olacağını açıkladı",
+      "link": "https://www.sozcu.com.tr/icardi-ucuncu-kez-baba-olacagini-acikladi-p390253",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:46:28Z"
+    },
+    {
+      "title": "Ünlü futbolcular 'vergi yüzsüzleri' listesinde! Milyonlarca liralık borçları ortaya çıktı",
+      "link": "https://www.sozcu.com.tr/unlu-futbolcular-vergi-yuzsuzleri-listesinde-milyonlarca-liralik-borclari-ortaya-cikti-p390222",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:45:03Z"
+    },
+    {
+      "title": "Katil İsrail ordusu Cenin Mülteci Kampı arazilerinin 93 dönümüne el koydu",
+      "link": "https://www.trthaber.com/haber/dunya/katil-israil-ordusu-cenin-multeci-kampi-arazilerinin-93-donumune-el-koydu-966847.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T21:45:00Z"
+    },
+    {
+      "title": "HSK'nın kararı Resmi Gazete'de",
+      "link": "https://www.haberturk.com/gundem/hsk-gokceada-yi-kesan-agir-ceza-mahkemesi-yargi-cevresine-bagladi-3935560",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:44:17Z"
+    },
+    {
+      "title": "Merkez Bankası reeskont ve avans faiz oranlarını yeniden belirledi",
+      "link": "https://www.sozcu.com.tr/merkez-bankasi-yeni-faiz-17-aralik-2026-p390251",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:36:09Z"
+    },
+    {
+      "title": "Bayern Münih'ten flaş Sacha Boey kararı",
+      "link": "https://www.sozcu.com.tr/bayern-munihten-flas-sacha-boey-karari-p390254",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:31:13Z"
+    },
+    {
+      "title": "Çıkmaz sokağın sonuna yaptıkları dönel kavşak şehri karıştırdı: Sürücüler anlam veremiyor",
+      "link": "https://www.sozcu.com.tr/cikmaz-sokagin-sonuna-yaptiklari-donel-kavsak-sehri-karistirdi-suruculer-anlam-veremiyor-p390252",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:26:18Z"
+    },
+    {
+      "title": "Son dakika... Irak'ta hareketlilik: Başbakan orduya talimat verdi",
+      "link": "https://www.sozcu.com.tr/son-dakika-irak-ta-hareketlilik-basbakan-orduya-talimat-verdi-p390249",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:20:23Z"
+    },
+    {
+      "title": "Irak Başbakanı Zeydi'den orduya 'tartışmalı bölgeye' ilerleme talimatı",
+      "link": "https://www.haberturk.com/dunya/irak-basbakani-zeydi-den-orduya-tartismali-bolgeye-ilerleme-talimati-3935558",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:19:34Z"
+    },
+    {
+      "title": "Büfenin önünde silahlı saldırı",
+      "link": "https://www.haberturk.com/gundem/bakirkoy-de-bufenin-onunde-silahli-saldiri-3935543",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:17:09Z"
+    },
+    {
+      "title": "Türkiye'den İsrail'e tepki",
+      "link": "https://www.haberturk.com/dunya/son-dakika-disisleri-nden-israil-e-tepki-3935557",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:16:36Z"
+    },
+    {
+      "title": "Trabzonspor, Kızılyıldız deplasmanında!",
+      "link": "https://www.haberturk.com/bilgi/uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-canli-yayinlanacak-3935352",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:16:18Z"
+    },
+    {
+      "title": "Market raflarına dünyaca ünlü çanta! Fiyatı dudak uçuklattı",
+      "link": "https://www.sozcu.com.tr/a101-canta-satisi-gundem-oldu-p390250",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T21:15:54Z"
+    },
+    {
+      "title": "Cumhurbaşkanlığı ile Çalışma Bakanlığı'nın bütçeleri kabul edildi",
+      "link": "https://www.haberturk.com/gundem/cumhurbaskanligi-ile-calisma-ve-sosyal-guvenlik-bakanligi-nin-2027-yili-butceleri-kabul-edildi-3935559",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:12:55Z"
+    },
+    {
+      "title": "Kışın evde başlayan baş ağrısını hafife almayın",
+      "link": "https://www.haberturk.com/bilgi/kisin-evde-baslayan-bas-agrisini-hafife-almayin-uzmanlardan-onemli-uyari-3935207",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T21:09:16Z"
+    },
+    {
+      "title": "Prens Harry'nin ailesiyle birlikte sarayda bir gece kalma talebi reddedildi",
+      "link": "https://www.trthaber.com/haber/dunya/prens-harrynin-ailesiyle-birlikte-sarayda-bir-gece-kalma-talebi-reddedildi-966846.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T20:53:00Z"
+    },
+    {
+      "title": "100 yıl önce avlamak için getirdikleri yaban domuzları başlarına bela oldu",
+      "link": "https://www.sozcu.com.tr/100-yil-once-avlamak-icin-getirdikleri-yaban-domuzlari-baslarina-bela-oldu-p390247",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T20:46:21Z"
+    },
+    {
+      "title": "Dışişleri'nden işgalci İsrail'e tepki",
+      "link": "https://www.trthaber.com/haber/gundem/disislerinden-isgalci-israile-tepki-966845.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T20:44:00Z"
+    },
+    {
+      "title": "Google, yapay zekasız arama seçeneği sunacak",
+      "link": "https://www.haberturk.com/ekonomi/google-cocuklara-yapay-zekasiz-arama-secenegi-sunacak-3935556",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T20:43:24Z"
+    },
+    {
+      "title": "Kadın öğretmen, eşini bıçaklayarak öldürdü!",
+      "link": "https://www.haberturk.com/gundem/fethiye-de-kadin-ogretmen-esini-bicaklayarak-oldurdu-3935273",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T20:38:05Z"
+    },
+    {
+      "title": "Cumhurbaşkanlığının 2027 bütçesi kabul edildi",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskanliginin-2027-butcesi-kabul-edildi-966844.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T20:34:00Z"
+    },
+    {
+      "title": "Ziraat ev sahibine mağlup",
+      "link": "https://www.haberturk.com/spor/warta-zawiercie-3-ziraat-bankkart-0-mac-sonucu-fivb-kulupler-dunya-sampiyonasi-3935555",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T20:24:34Z"
+    },
+    {
+      "title": "Oyuncu Reha Beyoğlu'na 12 yıl 6 aya kadar hapis talebi",
+      "link": "https://www.haberturk.com/gundem/oyuncu-reha-beyoglu-na-12-yil-6-aya-kadar-hapis-talebi-3935554",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T20:21:30Z"
+    },
+    {
+      "title": "Dolandırıcıların yeni yöntemi pes dedirtti! Hukukçu Mustafa Zafer uyardı: T.C. kimlik numaranızı sakın paylaşmayın",
+      "link": "https://www.sozcu.com.tr/hukukcu-mustafa-zafer-tc-kimlik-no-uyarisi-p390233",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T20:19:08Z"
+    },
+    {
+      "title": "WhatsApp'ta büyük tuzak: Emniyet'ten kritik uyarı",
+      "link": "https://www.sozcu.com.tr/whatsapp-ta-buyuk-tuzak-emniyet-ten-kritik-uyari-p390245",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T20:18:41Z"
+    },
+    {
+      "title": "TOFAŞ evinde kayıp",
+      "link": "https://www.haberturk.com/spor/buducnost-voli-103-tofas-90-mac-sonucu-3935553",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T20:16:22Z"
+    },
+    {
+      "title": "Birçok ilde eğitime kar molası",
+      "link": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-molasi-966843.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T20:11:00Z"
+    },
+    {
+      "title": "SGK uzmanı canlı yayında hesapladı! İşte asgari ücret ve emekli zammında senaryolar",
+      "link": "https://www.sozcu.com.tr/asgari-ucret-2027-de-ne-kadar-olacak-sgk-uzmani-acikladi-p390244",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T20:09:59Z"
+    },
+    {
+      "title": "Arap Koalisyonu: Suudi Arabistan'daki elektrik üretim santraline Husiler saldırdı",
+      "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistandaki-elektrik-uretim-santraline-husiler-saldirdi-966842.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T20:09:00Z"
+    },
+    {
+      "title": "EGO otobüsü ile hafriyat kamyonu çarpıştı: 14 yaralı",
+      "link": "https://www.haberturk.com/gundem/ankara-da-ego-otobusu-ile-hafriyat-kamyonu-carpisti-14-yarali-3935551",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T20:01:21Z"
+    },
+    {
+      "title": "Belediye Başkanına taksi çarptı",
+      "link": "https://www.haberturk.com/gundem/kaynasli-belediye-baskani-efdal-altundal-a-taksi-carpti-3935550",
+      "source": "Habertürk",
+      "published_at": "2026-12-16T20:00:58Z"
+    },
+    {
+      "title": "Çölün ortasına kilometrelerce ray döşediler: İki ülke arasında yeni dönem başlıyor",
+      "link": "https://www.sozcu.com.tr/colun-ortasina-kilometrelerce-ray-dosediler-iki-ulke-arasinda-yeni-donem-basliyor-p390242",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T19:47:22Z"
+    },
+    {
       "title": "Ronaldo saymaya devam ediyor: Tarihi hedefine çok az kaldı",
       "link": "https://www.sozcu.com.tr/ronaldo-saymaya-devam-ediyor-tarihi-hedefine-cok-az-kaldi-p390240",
       "source": "Sözcü",
-      "published_at": "2026-12-16T19:36:49Z"
+      "published_at": "2026-12-16T19:44:16Z"
+    },
+    {
+      "title": "Kıtalararası Kupa'da kazanan belli oldu: Üst üste ikinci kez..",
+      "link": "https://www.sozcu.com.tr/kitalararasi-kupada-kazanan-belli-oldu-ust-uste-ikinci-kez-p390241",
+      "source": "Sözcü",
+      "published_at": "2026-12-16T19:42:49Z"
     },
     {
       "title": "Reis: Bir mağlubiyet nedeniyle takımın tamamını değiştirecek değilim",
@@ -48,10 +384,10 @@
       "published_at": "2026-12-16T19:31:53Z"
     },
     {
-      "title": "Dolandırıcıların yeni yöntemi pes dedirtti! Hukukçu Mustafa Zafer uyardı: T.C. kimlik numaranızı sakın paylaşmayın",
-      "link": "https://www.sozcu.com.tr/hukukcu-mustafa-zafer-tc-kimlik-no-uyarisi-p390233",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T19:31:28Z"
+      "title": "TBMM Başkanı Kurtulmuş: Terörsüz Türkiye meselesini başarıyla gerçekleştireceğiz",
+      "link": "https://www.trthaber.com/haber/gundem/tbmm-baskani-kurtulmus-terorsuz-turkiye-meselesini-basariyla-gerceklestirecegiz-966841.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-16T19:31:00Z"
     },
     {
       "title": "G.Saray Litvanya'da kazandı!",
@@ -126,22 +462,10 @@
       "published_at": "2026-12-16T19:10:47Z"
     },
     {
-      "title": "Büfenin önünde silahlı saldırı",
-      "link": "https://www.haberturk.com/dunya/bakirkoy-de-bufenin-onunde-silahli-saldiri-3935543",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T19:06:38Z"
-    },
-    {
       "title": "EGO otobüsü ile kamyon çarpıştı: 14 yaralı",
       "link": "https://www.trthaber.com/haber/turkiye/ego-otobusu-ile-kamyon-carpisti-14-yarali-966838.html",
       "source": "TRT Haber",
       "published_at": "2026-12-16T19:05:00Z"
-    },
-    {
-      "title": "Trabzonspor, Kızılyıldız deplasmanında!",
-      "link": "https://www.haberturk.com/bilgi/uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-canli-yayinlanacak-3935352",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T19:04:42Z"
     },
     {
       "title": "Hukukçu Mustafa Zafer dolandırıcılık tehlikesini anlattı: T.C. kimlik numaranızı sakın paylaşmayın",
@@ -342,12 +666,6 @@
       "published_at": "2026-12-16T17:32:18Z"
     },
     {
-      "title": "Ünlü futbolcular vergi yüzsüzleri listesinde! Milyonlarca liralık borçları ortaya çıktı",
-      "link": "https://www.sozcu.com.tr/unlu-futbolcular-vergi-yuzsuzleri-listesinde-milyonlarca-liralik-borclari-ortaya-cikti-p390222",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T17:32:01Z"
-    },
-    {
       "title": "Bakan Çiftçi: Şehitlerimizin emaneti attığımız her adımda vicdanımızın pusulası olacak",
       "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacak-966829.html",
       "source": "TRT Haber",
@@ -426,12 +744,6 @@
       "published_at": "2026-12-16T17:00:00Z"
     },
     {
-      "title": "Kışın evde başlayan baş ağrısını hafife almayın",
-      "link": "https://www.haberturk.com/bilgi/kisin-evde-baslayan-bas-agrisini-hafife-almayin-uzmanlardan-onemli-uyari-3935207",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T16:56:42Z"
-    },
-    {
       "title": "Bakan Işıkhan'dan maaş zammı açıklaması",
       "link": "https://www.haberturk.com/ekonomi/bakan-isikhan-memur-ve-emekli-maaslarina-iliskin-zam-calismalarini-anlatti-3935517",
       "source": "Habertürk",
@@ -442,318 +754,6 @@
       "link": "https://www.sozcu.com.tr/facianin-esiginden-donuldu-6-katli-bina-muhurlendi-p390221",
       "source": "Sözcü",
       "published_at": "2026-12-16T16:49:16Z"
-    },
-    {
-      "title": "Otobüsleri ücretsiz yaptıkları ülkede toplu taşımaya ilgi patladı: 1 yıl daha bedava olacak",
-      "link": "https://www.sozcu.com.tr/otobusleri-ucretsiz-yaptiklari-ulkede-toplu-tasimaya-ilgi-patladi-1-yil-daha-bedava-olacak-p390220",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T16:43:58Z"
-    },
-    {
-      "title": "Katil İsrail, Suriyenin güneyinde BM tesisini yanlışlıkla vurdu: Ölen asker sayısı 4'e çıktı",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israil-suriyenin-guneyinde-bm-tesisini-yanlislikla-vurdu-olen-asker-sayisi-4e-cikti-966822.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T16:42:00Z"
-    },
-    {
-      "title": "Bakan Işıkhan: Amacımız çalışanlarımız ve işverenlerimiz için en iyi noktada buluşmak",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-amacimiz-calisanlarimiz-ve-isverenlerimiz-icin-en-iyi-noktada-bulusmak-966821.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T16:42:00Z"
-    },
-    {
-      "title": "Hamas, Gazze Barış Kurulunu İsrail'in ihlallerini görmezden gelmekle suçladı",
-      "link": "https://www.trthaber.com/haber/dunya/hamas-gazze-baris-kurulunu-israilin-ihlallerini-gormezden-gelmekle-sucladi-966820.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T16:25:00Z"
-    },
-    {
-      "title": "Yeni metro hattında ücretsiz seferler",
-      "link": "https://www.haberturk.com/ekonomi/umraniye-atasehir-goztepe-metro-hatti-nda-yilbasina-kadar-yolculuklar-ucretsiz-olarak-yapilacak-3935514",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T16:19:14Z"
-    },
-    {
-      "title": "CHP'li Sarı: Kurultay en geç mayısta yapılacak",
-      "link": "https://www.haberturk.com/gundem/chp-li-sari-chp-en-gec-mayista-kurultayini-yapacak-3935512",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T16:16:29Z"
-    },
-    {
-      "title": "AK Parti’den seçim tarihiyle ilgili açıklama: O tarihe işaret etti",
-      "link": "https://www.sozcu.com.tr/ak-parti-den-secim-tarihiyle-ilgili-aciklama-o-tarihe-isaret-etti-p390218",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T16:11:28Z"
-    },
-    {
-      "title": "Jandarma arama kurtarma ekipleri 121 kişiyi kurtardı",
-      "link": "https://www.trthaber.com/haber/turkiye/jandarma-arama-kurtarma-ekipleri-121-kisiyi-kurtardi-966818.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T15:58:00Z"
-    },
-    {
-      "title": "Alanya kıyılarında \"Çöp Kapar\" dönemi",
-      "link": "https://www.haberturk.com/gundem/alanya-nin-kiyi-temizliginde-cop-kapar-donemi-3935511",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:56:51Z"
-    },
-    {
-      "title": "Terkos Gölü'nde kaybolan gencin cansız bedeni bulundu",
-      "link": "https://www.sozcu.com.tr/terkos-golu-nde-kaybolan-enes-selim-in-cansiz-bedeni-bulundu-p390207",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T15:56:45Z"
-    },
-    {
-      "title": "ABD'de rakun faciası: 4 aylık bebek öldü",
-      "link": "https://www.trthaber.com/haber/dunya/abdde-rakun-faciasi-4-aylik-bebek-oldu-966819.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T15:54:00Z"
-    },
-    {
-      "title": "İsrail ordusu Suriye'deki BM tesisini vurdu! Ölü ve yaralılar var",
-      "link": "https://www.sozcu.com.tr/israil-ordusu-bm-merkezini-mi-vurdu-p390211",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T15:53:13Z"
-    },
-    {
-      "title": "Arda Turan ile yollar ayrılıyor mu? Yönetim kararını verdi",
-      "link": "https://www.sozcu.com.tr/arda-turan-ile-yollar-ayriliyor-mu-yonetim-kararini-verdi-p390216",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T15:50:31Z"
-    },
-    {
-      "title": "Emine Erdoğan'dan G20 Liderler Zirvesi'ne ilişkin paylaşım",
-      "link": "https://www.haberturk.com/gundem/emine-erdogan-dan-g20-liderler-zirvesi-ne-iliskin-paylasim-3935507",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:48:42Z"
-    },
-    {
-      "title": "38 yıllık havayolu şirketi son uçuşunu gerçekleştirdi",
-      "link": "https://www.sozcu.com.tr/38-yillik-havayolu-sirketi-son-ucusunu-gerceklestirdi-p390215",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T15:46:46Z"
-    },
-    {
-      "title": "Greenwood için olay sözler!",
-      "link": "https://www.haberturk.com/spor/foto/benatia-dan-greenwood-icin-olay-sozler-hic-saygisi-yok-3935508",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:44:55Z"
-    },
-    {
-      "title": "Dere yatağı ve yol kenarı çöplüğe döndü",
-      "link": "https://www.haberturk.com/gundem/adiyaman-da-dere-yatagi-ve-yol-kenarini-coplugu-cevirdiler-3935510",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:43:31Z"
-    },
-    {
-      "title": "Demre'de sahil bandı daha güvenli hale geldi",
-      "link": "https://www.haberturk.com/gundem/demre-de-zarar-goren-sahil-bandi-yenilendi-daha-guvenli-hale-geldi-3935506",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:38:47Z"
-    },
-    {
-      "title": "İzmir'de 7,2 milyon bitki toprakla buluştu",
-      "link": "https://www.haberturk.com/gundem/izmir-de-82-bin-615-agac-ile-7-2-milyon-bitki-toprakla-bulustu-3935505",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:33:08Z"
-    },
-    {
-      "title": "Hakan Çalhanoğlu düğümü çözülüyor: Kararını verdi",
-      "link": "https://www.sozcu.com.tr/hakan-calhanoglu-dugumu-cozuluyor-kararini-verdi-p390213",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T15:27:25Z"
-    },
-    {
-      "title": "Bitlis'te karlar kamyonlarla şehir dışına taşınıyor",
-      "link": "https://www.haberturk.com/gundem/bitlis-te-biriken-karlar-kamyonlarla-sehir-disina-tasiniyor-3935504",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:21:52Z"
-    },
-    {
-      "title": "Erzincan'da Ümit Özat dönemi",
-      "link": "https://www.haberturk.com/spor/erzincan-da-umit-ozat-donemi-3935502",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:13:42Z"
-    },
-    {
-      "title": "Sındırgı'da 4 büyüklüğünde deprem",
-      "link": "https://www.haberturk.com/gundem/son-dakika-sindirgi-da-4-buyuklugunde-deprem-3935498",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T15:13:24Z"
-    },
-    {
-      "title": "Erkek arkadaşını öldüren kadın için istenen ceza belli oldu",
-      "link": "https://www.sozcu.com.tr/erkek-arkadasini-olduren-kadin-icin-istenen-ceza-belli-oldu-p390209",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T15:08:47Z"
-    },
-    {
-      "title": "Emine Erdoğan'dan G20 Liderler Zirvesi paylaşımı",
-      "link": "https://www.trthaber.com/haber/gundem/emine-erdogandan-g20-liderler-zirvesi-paylasimi-966817.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T15:06:00Z"
-    },
-    {
-      "title": "Ümit Özat resmen imzayı attı: Beklentilerin farkındayım",
-      "link": "https://www.sozcu.com.tr/umit-ozat-resmen-imzayi-atti-beklentilerin-farkindayim-p390208",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T15:04:43Z"
-    },
-    {
-      "title": "Trabzonspor'un yıldızına İtalya'dan kanca",
-      "link": "https://www.sozcu.com.tr/trabzonsporun-yildizina-italyadan-kanca-p390206",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T14:59:00Z"
-    },
-    {
-      "title": "\"Made in EU\" görüşmesi yarına alındı",
-      "link": "https://www.haberturk.com/ekonomi/ab-nin-made-in-eu-duzenlemesine-iliskin-konsey-gorusmesi-yarina-alindi-3935500",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:58:39Z"
-    },
-    {
-      "title": "Balıkesir'de 4 büyüklüğünde deprem",
-      "link": "https://www.sozcu.com.tr/balikesir-deprem-16-aralik-2026-p390202",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T14:58:18Z"
-    },
-    {
-      "title": "Fatih Tekke Süper Lig'e geri dönüyor: Yeni takımı çok şaşırtacak",
-      "link": "https://www.sozcu.com.tr/fatih-tekke-super-lige-geri-donuyor-yeni-takimi-cok-sasirtacak-p390194",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T14:50:18Z"
-    },
-    {
-      "title": "Kışın yakıt tüketimini farkında olmadan artıran alışkanlıklar!",
-      "link": "https://www.haberturk.com/bilgi/foto/kisin-yakit-tuketimini-farkinda-olmadan-artiran-aliskanliklar-suruculerin-en-sik-yaptigi-6-kritik-hata-3935494",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:49:59Z"
-    },
-    {
-      "title": "Tarlaları suyun üzerinde yüzüyor: Domatesten salatalığa kadar çeşit çeşit sebze yetiştiriyorlar",
-      "link": "https://www.sozcu.com.tr/tarlalari-suyun-uzerinde-yuzuyor-domatesten-salataliga-kadar-cesit-cesit-sebze-yetistiriyorlar-p390204",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T14:48:40Z"
-    },
-    {
-      "title": "Yedikleri et sonrası 5 kişi öldü: Ülkede yüzlerce kişi için alarm verildi",
-      "link": "https://www.sozcu.com.tr/yedikleri-et-sonrasi-5-kisi-oldu-ulkede-yuzlerce-kisi-icin-alarm-verildi-p390193",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T14:35:16Z"
-    },
-    {
-      "title": "Avrupa ülkeleri Ukrayna için ortak Patriot füze rezervi oluşturmayı planlıyor",
-      "link": "https://www.trthaber.com/haber/dunya/avrupa-ulkeleri-ukrayna-icin-ortak-patriot-fuze-rezervi-olusturmayi-planliyor-966815.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T14:35:00Z"
-    },
-    {
-      "title": "Bugün Ne Oldu? 16 Aralık 2026 haberleri",
-      "link": "https://www.haberturk.com/video/haber/izle/bugun-ne-oldu-16-aralik-2026-haberleri-f-35lerin-tedarik-sureci-nasil-olacak-hrant-dink-cinayetini-ogun-samast-islememis-olabilir-taksilerde-y/926023",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:34:32Z"
-    },
-    {
-      "title": "İki kardeşin sele kapılarak öldüğü davada karar",
-      "link": "https://www.haberturk.com/gundem/sele-kapilan-otomobilde-iki-kiz-kardes-hayatini-kaybetmisti-hakim-karsisina-cikan-saniklardan-dogal-afet-savunmasi-3935492",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:32:41Z"
-    },
-    {
-      "title": "Gazze'de diyaliz hastaları Katil İsrail'in ablukası nedeniyle hayati tehlikeyle karşı karşıya",
-      "link": "https://www.trthaber.com/haber/dunya/gazzede-diyaliz-hastalari-katil-israilin-ablukasi-nedeniyle-hayati-tehlikeyle-karsi-karsiya-966814.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T14:31:00Z"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan: F-35'e dönüş iradesi güçlendi",
-      "link": "https://www.haberturk.com/dunya/son-dakika-cumhurbaskani-erdogan-f-35-e-donus-iradesi-guclendi-3935485",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:23:59Z"
-    },
-    {
-      "title": "SETEM Emek Ödülü, Makal’a verilecek",
-      "link": "https://www.haberturk.com/kultur-sanat/14-ipekyolu-film-festivali-setem-emek-odulu-prof-dr-oguz-makal-a-verilecek-3935442",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:21:49Z"
-    },
-    {
-      "title": "TGD sosyal medyadaki yanlış sağlık bilgilerine savaş açtı",
-      "link": "https://www.haberturk.com/saglik/tgd-den-bilgi-kirliligine-karsi-hasta-bilgilendirme-merkezi-web-sitesi-3935491",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:21:01Z"
-    },
-    {
-      "title": "10,5 milyon kez indirilen KADES'te ihbarlara ortalama 67 dakikada ulaşıldı",
-      "link": "https://www.trthaber.com/haber/gundem/105-milyon-kez-indirilen-kadeste-ihbarlara-ortalama-6-7-dakikada-ulasildi-966813.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T14:21:00Z"
-    },
-    {
-      "title": "Ediz Ün'ün aracıyla kaçakçılık davasında karar",
-      "link": "https://www.haberturk.com/gundem/chp-li-eski-vekil-ediz-un-un-araciyla-gundeme-gelen-kacakcilik-davasinda-iki-saniga-hapis-cezasi-3935488",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:15:58Z"
-    },
-    {
-      "title": "FIFA kokartı takacak hakemler açıklandı",
-      "link": "https://www.haberturk.com/spor/tff-yeni-yilda-fifa-kokarti-takacak-hakemleri-acikladi-3935487",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:14:22Z"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan “Made in EU” tasarısına tepki gösterdi, ﻿S-400 ve F-35’lerle ilgili mesaj verdi",
-      "link": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-made-in-eu-tasarisina-tepki-gosterdi-s-400-ve-f-35-lerle-ilgili-mesaj-verdi-p390187",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T14:10:13Z"
-    },
-    {
-      "title": "6 bin 500 yıllık mumya görücüye çıktı",
-      "link": "https://www.haberturk.com/yasam/foto/peru-da-6-bin-500-yillik-mumya-bulundu-3935475",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:09:15Z"
-    },
-    {
-      "title": "ABD'de 9 şirkete yapay zeka davası",
-      "link": "https://www.haberturk.com/ekonomi/abd-de-9-sirkete-yapay-zeka-davasi-3935479",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:09:11Z"
-    },
-    {
-      "title": "\"Sağlığınızı algoritmalara değil, eczacınıza emanet edin\"",
-      "link": "https://www.haberturk.com/saglik/sagliginizi-algoritmalara-degil-eczaciniza-emanet-edin-3935486",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T14:07:48Z"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan: Türkiye'yi dışlayan hiçbir politika Avrupa'da başarılı olamaz",
-      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiyeyi-dislayan-hicbir-politika-avrupada-basarili-olamaz-966810.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T14:00:00Z"
-    },
-    {
-      "title": "Altın gün sonunda geriledi",
-      "link": "https://www.trthaber.com/haber/ekonomi/altin-gun-sonunda-geriledi-966812.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-16T13:55:00Z"
-    },
-    {
-      "title": "İstanbul'u terk etti: Aile Arasında'nın sevilen oyuncusu yazları Foça'da kışları Sapanca'da yaşıyor",
-      "link": "https://www.sozcu.com.tr/aile-arasinda-nin-sevilen-oyuncusu-yazlari-foca-da-kislari-sapanca-da-yasiyor-p390144",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T13:54:24Z"
-    },
-    {
-      "title": "Saç tipinizi doğru tanıyor musunuz?",
-      "link": "https://www.haberturk.com/bilgi/foto/sac-tipinizi-dogru-taniyor-musunuz-bakimda-en-sik-yapilan-hatalar-ve-farklar-3935478",
-      "source": "Habertürk",
-      "published_at": "2026-12-16T13:53:36Z"
-    },
-    {
-      "title": "Hayatını kaybeden Eren Kaşıkçı ile anısını anlattı: MasterChef Emre sözleriyle duygulandırdı",
-      "link": "https://www.sozcu.com.tr/hayatini-kaybeden-eren-kasikci-ile-anisini-anlatti-masterchef-emre-sozleriyle-duygulandirdi-p390186",
-      "source": "Sözcü",
-      "published_at": "2026-12-16T13:52:06Z"
     }
   ]
 }
