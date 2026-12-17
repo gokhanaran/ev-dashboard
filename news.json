@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:35:05.947884Z",
+  "generated_at": "2026-12-17T14:40:09.062136Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Beşiktaş'a Antony için kötü haber",
+      "link": "https://www.sozcu.com.tr/besiktasa-antony-icin-kotu-haber-p390507",
+      "source": "Sözcü",
+      "published_at": "2026-12-17T14:36:51Z"
+    },
     {
       "title": "Son dakika...İstanbul’da mezar yerlerine zam: İBB meclisinde kabul edildi",
       "link": "https://www.sozcu.com.tr/son-dakika-istanbul-da-mezar-yerlerine-zam-ibb-meclisinde-kabul-edildi-p390505",
@@ -414,6 +420,12 @@
       "published_at": "2026-12-17T12:42:35Z"
     },
     {
+      "title": "52 yıl önce Rumlar tarafından şehit edilen 12 Türk törenle defnedildi",
+      "link": "https://www.trthaber.com/haber/dunya/52-yil-once-rumlar-tarafindan-sehit-edilen-12-turk-torenle-defnedildi-966965.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-17T12:39:00Z"
+    },
+    {
       "title": "İlk durak Kahramanmaraş",
       "link": "https://www.haberturk.com/ekonomi/bacaci-yatirim-holding-deprem-bolgesinde-50-bin-meyve-fidanini-toprakla-bulusturacak--3935753",
       "source": "Habertürk",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/dunya/abd-baskani-trump-israil-in-yeni-basbakani-eisenkot-ile-gorusecek-3935723",
       "source": "Habertürk",
       "published_at": "2026-12-17T11:22:56Z"
-    },
-    {
-      "title": "Pep Guardiola'dan Filistin'e destek!",
-      "link": "https://www.haberturk.com/spor/pep-guardiola-lajee-celtic-formasi-giydi-filistin-e-destegini-gosterdi-3935725",
-      "source": "Habertürk",
-      "published_at": "2026-12-17T11:21:57Z"
-    },
-    {
-      "title": "Ağzında sigarayla lastiğe hava bastı, bomba gibi patladı: 3 aydır bitkisel hayatta",
-      "link": "https://www.sozcu.com.tr/agzinda-sigarayla-lastige-hava-basti-bomba-gibi-patladi-3-aydir-bitkisel-hayatta-p390431",
-      "source": "Sözcü",
-      "published_at": "2026-12-17T11:21:20Z"
     }
   ]
 }
