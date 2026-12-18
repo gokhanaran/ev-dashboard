@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:49:27.677961Z",
+  "generated_at": "2026-12-18T04:54:30.985805Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,6 +36,18 @@
   ],
   "items": [
     {
+      "title": "Balayı fotoğrafları geldi",
+      "link": "https://www.haberturk.com/magazin/foto/derya-ulug-ve-asil-gok-un-miami-balayi-3935804",
+      "source": "Habertürk",
+      "published_at": "2026-12-18T04:46:05Z"
+    },
+    {
+      "title": "Boston Dynamics'in robotu her 20 dakikada bir insan yardımına ihtiyaç duydu",
+      "link": "https://www.trthaber.com/haber/dunya/boston-dynamicsin-robotu-her-20-dakikada-bir-insan-yardimina-ihtiyac-duydu-967022.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-18T04:43:00Z"
+    },
+    {
       "title": "ABD'li emlak devi Türkiye'den çekildi",
       "link": "https://www.haberturk.com/ekonomi/abd-li-emlak-devi-exp-realty-turkiye-den-cekildi-3935889",
       "source": "Habertürk",
@@ -46,6 +58,12 @@
       "link": "https://www.sozcu.com.tr/26-yillik-cagla-tugaltay-cinayetinde-yeni-perde-gozler-eski-savcilara-cevrildi-p390594",
       "source": "Sözcü",
       "published_at": "2026-12-18T04:39:55Z"
+    },
+    {
+      "title": "Japonya merkez bankası politika faizini 31 yılın en yüksek seviyesine çıkardı",
+      "link": "https://www.trthaber.com/haber/dunya/japonya-merkez-bankasi-politika-faizini-31-yilin-en-yuksek-seviyesine-cikardi-967021.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-18T04:38:00Z"
     },
     {
       "title": "\"Baba-kız bir tiyatro yazıyoruz\"",
@@ -736,24 +754,6 @@
       "link": "https://www.sozcu.com.tr/40-donumluk-arazinin-isini-470-metrekareye-sigdirdilar-yilda-50-ton-cilek-hedefliyorlar-p390546",
       "source": "Sözcü",
       "published_at": "2026-12-17T19:20:52Z"
-    },
-    {
-      "title": "Ender Akacan hayatını kaybetti",
-      "link": "https://www.haberturk.com/magazin/ender-akacan-hayatini-kaybetti-3935844",
-      "source": "Habertürk",
-      "published_at": "2026-12-17T19:18:07Z"
-    },
-    {
-      "title": "Erdoğan'dan 'Şebiarus' mesajı",
-      "link": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-sebiarus-mesaji-3935825",
-      "source": "Habertürk",
-      "published_at": "2026-12-17T19:16:00Z"
-    },
-    {
-      "title": "Putin'in 2027 planı ortaya çıktı: Askeri birlikler konuşlandırılacak",
-      "link": "https://www.sozcu.com.tr/putin-in-2027-plani-ortaya-cikti-askeri-birlikler-konuslandirilacak-p390544",
-      "source": "Sözcü",
-      "published_at": "2026-12-17T19:14:52Z"
     }
   ]
 }
