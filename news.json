@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:51:08.178491Z",
+  "generated_at": "2026-12-18T22:06:13.982740Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Inter ilk yarıda fişi çekti!",
+      "link": "https://www.haberturk.com/spor/lecce-inter-mac-sonucu-iste-lecce-inter-maci-ozeti-ve-golleri-italya-serie-a-3936160",
+      "source": "Habertürk",
+      "published_at": "2026-12-18T21:52:47Z"
+    },
     {
       "title": "New York'ta sokak çöktü, binalar boşaltıldı",
       "link": "https://www.trthaber.com/haber/dunya/new-yorkta-sokak-coktu-binalar-bosaltildi-967129.html",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/yunanistan-da-micotakis-i-sarsan-sonuc-halkin-yarisindan-fazlasi-istifasini-istiyor-p390826",
       "source": "Sözcü",
       "published_at": "2026-12-18T15:03:55Z"
-    },
-    {
-      "title": "Bakan Kurum: İzmir'e müjdelerimizi Cumhurbaşkanı'mız önümüzdeki günlerde paylaşacak",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-kurum-izmire-mujdelerimizi-cumhurbaskanimiz-onumuzdeki-gunlerde-paylasacak-967108.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-18T15:02:00Z"
     }
   ]
 }
