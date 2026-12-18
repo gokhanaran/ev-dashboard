@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:54:30.985805Z",
+  "generated_at": "2026-12-18T05:04:36.776368Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Son dakika... TFF yöneticisi Tahir Ediz Kıray gözaltına alındı",
+      "link": "https://www.sozcu.com.tr/son-dakika-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi-p390601",
+      "source": "Sözcü",
+      "published_at": "2026-12-18T05:03:36Z"
+    },
+    {
+      "title": "Milli yıldızın takımı 4 dakikada elenmekten kurtuldu: Yok böyle geri dönüş",
+      "link": "https://www.sozcu.com.tr/milli-yildizin-takimi-4-dakikada-elenmekten-kurtuldu-yok-boyle-geri-donus-p390602",
+      "source": "Sözcü",
+      "published_at": "2026-12-18T05:01:17Z"
+    },
     {
       "title": "Balayı fotoğrafları geldi",
       "link": "https://www.haberturk.com/magazin/foto/derya-ulug-ve-asil-gok-un-miami-balayi-3935804",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/spor/eczacibasi-scandicci-yi-devirdi-3-te-3-yapti-3935847",
       "source": "Habertürk",
       "published_at": "2026-12-17T19:25:40Z"
-    },
-    {
-      "title": "İranlı komutan: Hürmüz Boğazı'ndan günlük gemi geçişi 130140'tan 23'e geriledi",
-      "link": "https://www.trthaber.com/haber/dunya/iranli-komutan-hurmuz-bogazindan-gunluk-gemi-gecisi-130-140tan-2-3e-geriledi-966992.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-17T19:25:00Z"
-    },
-    {
-      "title": "40 dönümlük arazinin işini 470 metrekareye sığdırdılar: Yılda 50 ton çilek hedefliyorlar",
-      "link": "https://www.sozcu.com.tr/40-donumluk-arazinin-isini-470-metrekareye-sigdirdilar-yilda-50-ton-cilek-hedefliyorlar-p390546",
-      "source": "Sözcü",
-      "published_at": "2026-12-17T19:20:52Z"
     }
   ]
 }
