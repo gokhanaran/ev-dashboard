@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:59:06.774068Z",
+  "generated_at": "2026-12-19T08:04:10.150750Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,40 @@
   ],
   "items": [
     {
+      "title": "Kırmızı bültenle aranıyordu... Suç örgütü yöneticisi lider Camgöz Türkiye'ye getiriliyor",
+      "link": "https://www.sozcu.com.tr/kirmizi-bultenle-araniyordu-suc-orgutu-yoneticisi-lider-camgoz-turkiye-ye-getiriliyor-p391949",
+      "source": "Sözcü",
+      "published_at": "2026-12-19T08:00:35Z"
+    },
+    {
+      "title": "Yılanların neden çatallı dilleri var",
+      "link": "https://www.sozcu.com.tr/yilanlarin-neden-catalli-dilleri-var-p391948",
+      "source": "Sözcü",
+      "published_at": "2026-12-19T07:59:44Z"
+    },
+    {
+      "title": "Lider Camgöz Türkiye'ye getiriliyor",
+      "link": "https://www.haberturk.com/gundem/son-dakika-lider-camgoz-turkiye-ye-getiriliyor-3936201",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T07:56:14Z"
+    },
+    {
       "title": "5 şehirde mola verecek, 33 saat sürecek: İşte ilk sefer tarihi",
       "link": "https://www.sozcu.com.tr/5-sehirde-mola-verecek-33-saat-surecek-iste-ilk-sefer-tarihi-p391944",
       "source": "Sözcü",
       "published_at": "2026-12-19T07:54:59Z"
+    },
+    {
+      "title": "Günde 20 dakika bisiklet sürerseniz vücudunuzda ve zihninizde neler değişir?",
+      "link": "https://www.haberturk.com/yasam/gunde-20-dakika-bisiklet-surerseniz-vucudunuzda-ve-zihninizde-neler-degisir-3929831",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T07:53:54Z"
+    },
+    {
+      "title": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
+      "link": "https://www.haberturk.com/ekonomi/anthropic-in-piyasa-degeri-2-trilyon-dolari-asti-3936199",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T07:53:16Z"
     },
     {
       "title": "Ağaçların dibine kömür gömmeye başladılar",
@@ -130,12 +160,6 @@
       "link": "https://www.haberturk.com/dunya/trump-yonetimi-israil-e-6-milyar-dolarlik-silah-gondermek-icin-harekete-geciyor-3936191",
       "source": "Habertürk",
       "published_at": "2026-12-19T07:13:43Z"
-    },
-    {
-      "title": "Günde 20 dakika bisiklet sürerseniz vücudunuzda ve zihninizde neler değişir?",
-      "link": "https://www.haberturk.com/yasam/gunde-20-dakika-bisiklet-surerseniz-vucudunuzda-ve-zihninizde-neler-degisir-3929831",
-      "source": "Habertürk",
-      "published_at": "2026-12-19T07:13:37Z"
     },
     {
       "title": "Fırtınaya dikkat! Hafta sonu hava durumu",
@@ -450,12 +474,6 @@
       "published_at": "2026-12-19T03:47:00Z"
     },
     {
-      "title": "Anthropic'in piyasa değeri 2 trilyon doları aştı",
-      "link": "https://www.trthaber.com/haber/dunya/anthropicin-piyasa-degeri-2-trilyon-dolari-asti-967134.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-19T03:14:00Z"
-    },
-    {
       "title": "İsrail'in yıktığı tarihi Kemaliye Medresesi'nin duvarı eğitim çadırlarının üzerine çöktü",
       "link": "https://www.trthaber.com/haber/dunya/israilin-yiktigi-tarihi-kemaliye-medresesinin-duvari-egitim-cadirlarinin-uzerine-coktu-967133.html",
       "source": "TRT Haber",
@@ -736,24 +754,6 @@
       "link": "https://www.haberturk.com/spor/ht-spor-yorumcularindan-fenerbahce-degerlendirmesi-greenwood-un-ayagina-bakiyor-3936147",
       "source": "Habertürk",
       "published_at": "2026-12-18T20:12:45Z"
-    },
-    {
-      "title": "Emre Belözoğlu'dan transfer açıklaması!",
-      "link": "https://www.haberturk.com/spor/fenerbahce-de-emre-belozoglu-dan-transfer-aciklamasi-3936145",
-      "source": "Habertürk",
-      "published_at": "2026-12-18T20:11:34Z"
-    },
-    {
-      "title": "\"Avrupa’da 250 bin istihdam kaybolabilir\"",
-      "link": "https://www.haberturk.com/ekonomi/ticaret-bakani-omer-bolat-dan-made-in-eu-aciklamasi-3936149",
-      "source": "Habertürk",
-      "published_at": "2026-12-18T20:05:32Z"
-    },
-    {
-      "title": "Emre Belözoğlu transfer için tarih verdi!",
-      "link": "https://www.sozcu.com.tr/emre-belozoglu-transfer-bugunun-konusu-degil-p390867",
-      "source": "Sözcü",
-      "published_at": "2026-12-18T20:04:55Z"
     }
   ]
 }
