@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:21:47.754654Z",
+  "generated_at": "2026-12-19T18:26:50.408074Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Bodrum FK, Ege Bilsel'le geriden geldi!",
+      "link": "https://www.haberturk.com/spor/fatih-karagumruk-bodrum-fk-mac-sonucu-iste-fatih-karagumruk-bodrum-fk-maci-ozeti-ve-golleri-1-lig-3936326",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T18:16:34Z"
+    },
     {
       "title": "Netanyahu'ya Araplara karşı sokağı terörize ediyor suçlaması",
       "link": "https://www.trthaber.com/haber/dunya/netanyahuya-araplara-karsi-sokagi-terorize-ediyor-suclamasi-967189.html",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/kasimda-yagislar-gecen-yila-gore-yuzde-100den-fazla-artti-967172.html",
       "source": "TRT Haber",
       "published_at": "2026-12-19T12:31:00Z"
-    },
-    {
-      "title": "İşte Okan Buruk'un Alanyaspor 11'i",
-      "link": "https://www.haberturk.com/spor/galatasaray-alanyaspor-maci-canli-anlatim-gs-alanya-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-canli-yayinlanacak-iste-muhtemel-11-ler-ve-mac-kadrosu-3936183",
-      "source": "Habertürk",
-      "published_at": "2026-12-19T12:30:43Z"
     }
   ]
 }
