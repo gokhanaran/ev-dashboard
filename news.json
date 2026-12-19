@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:47:59.878172Z",
+  "generated_at": "2026-12-19T22:53:02.676064Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "AÖL 1.Dönem sınav saati ve oturum bilgisi",
+      "link": "https://www.haberturk.com/bilgi/foto/aol-sinavi-ne-zaman-saat-kacta-meb-aol-1-donem-sinav-tarihi-saati-ve-oturum-bilgisi-3936354",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T22:46:33Z"
+    },
     {
       "title": "Son dakika...Muğla ve Van'da art arda depremler",
       "link": "https://www.sozcu.com.tr/son-dakika-mugla-da-4-0-buyuklugunde-deprem-p392064",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/yasa-disi-ureme-hucresi-ticareti-operasyonu-44-supheliden-3-u-tutuklandi-p392035",
       "source": "Sözcü",
       "published_at": "2026-12-19T15:22:28Z"
-    },
-    {
-      "title": "Zonguldak'ta bir bina daha eğildi",
-      "link": "https://www.haberturk.com/gundem/zonguldak-ta-daha-once-uc-binanin-coktugu-sokakta-guvenlik-onlemleri-artirildi-3936295",
-      "source": "Habertürk",
-      "published_at": "2026-12-19T15:22:03Z"
     }
   ]
 }
