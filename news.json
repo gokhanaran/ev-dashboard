@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:33:08.843264Z",
+  "generated_at": "2026-12-19T14:38:12.157058Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -7,7 +7,7 @@
       "source": "Habertürk",
       "url": "https://www.haberturk.com/rss",
       "ok": true,
-      "items": 100
+      "items": 99
     },
     {
       "source": "Sözcü",
@@ -36,16 +36,16 @@
   ],
   "items": [
     {
+      "title": "Özür diledi: 'Kanlı Nigar' oyunu durduruldu",
+      "link": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T14:28:11Z"
+    },
+    {
       "title": "Mustafa Dalcı: 'Hiç hak etmediğimiz bir mağlubiyet'",
       "link": "https://www.sozcu.com.tr/mustafa-dalci-hic-hak-etmedigimiz-bir-maglubiyet-p392028",
       "source": "Sözcü",
       "published_at": "2026-12-19T14:27:45Z"
-    },
-    {
-      "title": "Özür diledi: 'Kanlı Nigar' oyunu durduruldu",
-      "link": "https://www.haberturk.com/magazin/hulya-avsar-ozur-diledi-kanli-nigar-oyunu-durduruldu-3936083",
-      "source": "Habertürk",
-      "published_at": "2026-12-19T14:27:17Z"
     },
     {
       "title": "İlhan Palut: '3 puan çok önemliydi'",
