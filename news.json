@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:31:52.716541Z",
+  "generated_at": "2026-12-19T18:36:55.410278Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Bahçeli'den başsağlığı mesajı",
+      "link": "https://www.haberturk.com/gundem/bahceli-den-ebru-yasar-a-bassagligi-mesaji-3936329",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T18:31:10Z"
+    },
+    {
+      "title": "Hürmüz'de iki tankerde patlama",
+      "link": "https://www.haberturk.com/dunya/iran-hurmuz-bogazi-nin-dogusunda-iki-petrol-tankerinde-patlama-meydana-geldigini-duyurdu-3936327",
+      "source": "Habertürk",
+      "published_at": "2026-12-19T18:26:40Z"
+    },
     {
       "title": "İki polis görevden uzaklaştırıldı: Valilik açıkladı",
       "link": "https://www.sozcu.com.tr/iki-polis-gorevden-uzaklastirildi-valilik-acikladi-p392052",
@@ -742,18 +754,6 @@
       "link": "https://www.sozcu.com.tr/serdal-adali-ayrilik-iddialarina-son-noktayi-koydu-p391971",
       "source": "Sözcü",
       "published_at": "2026-12-19T12:42:22Z"
-    },
-    {
-      "title": "1000 lira verildiğini duyan akın etti",
-      "link": "https://www.sozcu.com.tr/1000-lira-verildigini-duyan-akin-etti-p392004",
-      "source": "Sözcü",
-      "published_at": "2026-12-19T12:38:51Z"
-    },
-    {
-      "title": "Beşiktaş'ın listesindeki isme şok suçlama: İddianame hazırlandı",
-      "link": "https://www.sozcu.com.tr/besiktas-in-listesindeki-isme-sok-suclama-iddianame-hazirlandi-p392001",
-      "source": "Sözcü",
-      "published_at": "2026-12-19T12:38:43Z"
     }
   ]
 }
