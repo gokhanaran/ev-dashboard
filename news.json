@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:06:34.362031Z",
+  "generated_at": "2026-12-19T01:11:38.616347Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Huzur İstanbul uygulamasında 1160 kişi yakalandı",
+      "link": "https://www.trthaber.com/haber/turkiye/huzur-istanbul-uygulamasinda-1160-kisi-yakalandi-967131.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-19T01:01:00Z"
+    },
     {
       "title": "\"Eisenkot yeni saldırı planlıyor\" iddiası",
       "link": "https://www.haberturk.com/dunya/eisenkot-yeni-saldiri-planliyor-iddiasi-3936171",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/ankarada-kayitsiz-veya-tarihi-gecmis-36-bin-kozmetik-urun-ele-gecirildi-967111.html",
       "source": "TRT Haber",
       "published_at": "2026-12-18T15:47:00Z"
-    },
-    {
-      "title": "Terörle mücadelede hız kesmek yok",
-      "link": "https://www.haberturk.com/gundem/icisleri-bakani-mustafa-ciftci-terorle-mucadeleden-trafik-denetimlerine-guncel-verileri-paylasti-3936101",
-      "source": "Habertürk",
-      "published_at": "2026-12-18T15:44:12Z"
     }
   ]
 }
