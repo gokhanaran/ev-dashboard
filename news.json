@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:11:45.213681Z",
+  "generated_at": "2026-12-20T12:21:51.482661Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "AnkaraEskişehir YHT Hattı'na ekolojik köprü",
+      "link": "https://www.trthaber.com/haber/turkiye/ankara-eskisehir-yht-hattina-ekolojik-kopru-967238.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-20T12:13:00Z"
+    },
+    {
+      "title": "Araç içinde ölüm! Silah ateş aldı iddiası!",
+      "link": "https://www.haberturk.com/gundem/arac-icinde-arkadasinin-silahindan-cikan-kursunla-hayatini-kaybetti-3936434",
+      "source": "Habertürk",
+      "published_at": "2026-12-20T12:11:47Z"
+    },
     {
       "title": "Abdullah Kiğılı için mevlit okutuldu",
       "link": "https://www.haberturk.com/spor/fenerbahce-de-abdullah-kigili-icin-mevlit-okutuldu-3936433",
@@ -742,18 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/trafikte-tartistiklari-kisinin-yolunu-kesenlere-360-bin-lira-ceza-967211.html",
       "source": "TRT Haber",
       "published_at": "2026-12-20T07:09:00Z"
-    },
-    {
-      "title": "Van'da 5,7 büyüklüğünde deprem",
-      "link": "https://www.haberturk.com/gundem/son-dakika-van-da-57-buyuklugunde-deprem-3936351",
-      "source": "Habertürk",
-      "published_at": "2026-12-20T07:02:06Z"
-    },
-    {
-      "title": "Doların zirveyi göreceği tarih belli oldu",
-      "link": "https://www.sozcu.com.tr/dolarin-zirveyi-gorecegi-tarih-belli-oldu-p392122",
-      "source": "Sözcü",
-      "published_at": "2026-12-20T07:00:56Z"
     }
   ]
 }
