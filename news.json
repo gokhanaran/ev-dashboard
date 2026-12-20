@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:25:39.950081Z",
+  "generated_at": "2026-12-20T21:30:43.719904Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Enes, Getafe'ye hayat verdi!",
+      "link": "https://www.haberturk.com/spor/getafe-levante-mac-sonucu-iste-getafe-levante-maci-ozeti-ve-golleri-ispanya-laliga-3936500",
+      "source": "Habertürk",
+      "published_at": "2026-12-20T21:22:05Z"
+    },
+    {
+      "title": "Erhürman'dan yeni sınır kapılarına ilişkin açıklama",
+      "link": "https://www.haberturk.com/dunya/kktc-cumhurbaskani-erhurman-dan-yeni-sinir-kapilarina-iliskin-aciklama-3936499",
+      "source": "Habertürk",
+      "published_at": "2026-12-20T21:19:28Z"
+    },
     {
       "title": "Emekli maaşları için son açıklama Cevdet Yılmaz'dan geldi! Zam için kaynağı açıkladı",
       "link": "https://www.sozcu.com.tr/cevdet-yilmaz-emekli-maasi-aciklamasi-p392293",
@@ -742,18 +754,6 @@
       "link": "https://www.sozcu.com.tr/guldur-guldur-show-ekibinden-duygulandiran-veda-hosca-kal-ihtiyar-p392235",
       "source": "Sözcü",
       "published_at": "2026-12-20T14:04:25Z"
-    },
-    {
-      "title": "Tek şarjla 921 kilometre giden otomotiv tanıtıldı: Yollara çıkmak için gün sayıyor",
-      "link": "https://www.sozcu.com.tr/tek-sarjla-921-kilometre-giden-otomotiv-tanitildi-yollara-cikmak-icin-gun-sayiyor-p392233",
-      "source": "Sözcü",
-      "published_at": "2026-12-20T13:56:28Z"
-    },
-    {
-      "title": "Malatya İkizce'de 368 deprem konutunun teslimine yarın başlanacak",
-      "link": "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-20T13:55:00Z"
     }
   ]
 }
