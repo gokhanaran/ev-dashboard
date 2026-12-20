@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:20:36.078662Z",
+  "generated_at": "2026-12-20T21:25:39.950081Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -244,6 +244,12 @@
       "link": "https://www.haberturk.com/dunya/irak-gunluk-petrol-uretimini-10-milyon-varile-cikarmayi-hedefliyor-3936488",
       "source": "Habertürk",
       "published_at": "2026-12-20T19:09:22Z"
+    },
+    {
+      "title": "Burdur'da dağda mahsur kalan 3 genç kurtarıldı",
+      "link": "https://www.trthaber.com/haber/turkiye/burdurda-dagda-mahsur-kalan-3-genc-kurtarildi-967257.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-20T19:09:00Z"
     },
     {
       "title": "Burdur'da dağda mahsur kalan 3 genç için çalışma başlatıldı",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/malatya-ikizcede-368-deprem-konutunun-teslimine-yarin-baslanacak-967245.html",
       "source": "TRT Haber",
       "published_at": "2026-12-20T13:55:00Z"
-    },
-    {
-      "title": "Beyrut'ta Hizbullah destekçilerinden gösteri",
-      "link": "https://www.haberturk.com/dunya/foto/lubnan-da-hizbullah-destekcileri-beyrut-ta-on-binlerce-kisinin-katilimiyla-hukumet-karsiti-gosteri-duzenledi-3936443",
-      "source": "Habertürk",
-      "published_at": "2026-12-20T13:54:02Z"
     }
   ]
 }
