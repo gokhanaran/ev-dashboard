@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:06:41.108319Z",
+  "generated_at": "2026-12-20T12:11:45.213681Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Abdullah Kiğılı için mevlit okutuldu",
+      "link": "https://www.haberturk.com/spor/fenerbahce-de-abdullah-kigili-icin-mevlit-okutuldu-3936433",
+      "source": "Habertürk",
+      "published_at": "2026-12-20T12:04:42Z"
+    },
     {
       "title": "Beşiktaş'ta hedef puan farkını azaltmak!",
       "link": "https://www.haberturk.com/spor/besiktas-caykur-rizespor-maci-ne-zaman-saat-kacta-hangi-kanalda-canli-yayinlanacak-muhtemel-11-ler-3936370",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/dolarin-zirveyi-gorecegi-tarih-belli-oldu-p392122",
       "source": "Sözcü",
       "published_at": "2026-12-20T07:00:56Z"
-    },
-    {
-      "title": "Demokrat lider İsrail ve BAE'ye silah satışına karşı çıktı",
-      "link": "https://www.haberturk.com/dunya/abd-temsilciler-meclisi-demokrat-lideri-jeffries-israil-ve-bae-ye-silah-satisina-karsi-cikti-3936371",
-      "source": "Habertürk",
-      "published_at": "2026-12-20T06:59:51Z"
     }
   ]
 }
