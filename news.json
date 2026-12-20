@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:24:24.522093Z",
+  "generated_at": "2026-12-20T06:29:27.130775Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Van'da 5,7'lik depremi uzmanlar yorumladı: “5 bin ton dinamitin patladığını düşünün”",
+      "link": "https://www.sozcu.com.tr/van-depremi-sonrasi-uzmanlar-ayni-uyariyi-yapti-artcilar-gelebilir-hasarli-yapilara-girmeyin-p392086",
+      "source": "Sözcü",
+      "published_at": "2026-12-20T06:27:08Z"
+    },
+    {
+      "title": "Kahramanmaraş'ta ev yangını: Anne ile 2 kızı yaşamını yitirdi",
+      "link": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-ev-yangini-anne-ile-2-kizi-yasamini-yitirdi-967207.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-20T06:24:00Z"
+    },
     {
       "title": "Van'da 5.7'lik deprem: Uzmanlar yorumladı, 'artçılar' için uyarı yaptı",
       "link": "https://www.sozcu.com.tr/van-depremi-sonrasi-uzmanlar-ayni-uyariyi-yapti-artcilar-gelebilir-hasarli-yapilara-girmeyin-p392086",
@@ -124,6 +136,12 @@
       "link": "https://www.sozcu.com.tr/van-da-deprem-nedeniyle-sinav-ertelendi-p392096",
       "source": "Sözcü",
       "published_at": "2026-12-20T06:00:31Z"
+    },
+    {
+      "title": "Kıbrısta Rum barbarlığı: Kanlı Noel",
+      "link": "https://www.trthaber.com/haber/turk-dunyasi/kibrista-rum-barbarligi-kanli-noel-967190.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-20T06:00:00Z"
     },
     {
       "title": "Dizisi apar topar final yapan oyuncunun yeni dizisi belli oldu",
@@ -736,24 +754,6 @@
       "link": "https://www.sozcu.com.tr/seccadeyi-atese-veren-kadin-hakkinda-toplumsal-degerler-egitimi-sartiyla-ev-hapsi-p392049",
       "source": "Sözcü",
       "published_at": "2026-12-19T17:55:21Z"
-    },
-    {
-      "title": "\"Tanrı yardımcım olsun\" talimatı",
-      "link": "https://www.haberturk.com/dunya/abd-savunma-bakani-pete-hegseth-ten-tanri-yardimcim-olsun-talimati-3936322",
-      "source": "Habertürk",
-      "published_at": "2026-12-19T17:54:43Z"
-    },
-    {
-      "title": "İki polis görevden uzaklaştırıldı",
-      "link": "https://www.haberturk.com/gundem/istanbul-da-mahkemeye-sahte-evrak-sunduklari-belirlenen-iki-polis-gorevden-uzaklastirildi-3936314",
-      "source": "Habertürk",
-      "published_at": "2026-12-19T17:54:42Z"
-    },
-    {
-      "title": "Seccade yakan kadına ev hapsi",
-      "link": "https://www.haberturk.com/gundem/istanbul-da-seccade-yakan-kadina-30-saatlik-toplumsal-degerler-egitimi-verilecek-3936306",
-      "source": "Habertürk",
-      "published_at": "2026-12-19T17:52:42Z"
     }
   ]
 }
