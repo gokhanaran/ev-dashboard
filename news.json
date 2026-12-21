@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:54:23.597138Z",
+  "generated_at": "2026-12-21T07:59:28.093947Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,22 @@
   ],
   "items": [
     {
+      "title": "Tüketici güveni aralıkta geriledi",
+      "link": "https://www.haberturk.com/ekonomi/tuketici-guven-endeksi-aralikta-85-6-oldu-3936583",
+      "source": "Habertürk",
+      "published_at": "2026-12-21T07:51:42Z"
+    },
+    {
       "title": "Ünlü oyuncunun işletmecilikten ağzı yandı: Kafe açıp hüsrana uğradığını açıkladı",
       "link": "https://www.sozcu.com.tr/unlu-oyuncunun-isletmecilikten-agzi-yandi-kafe-acip-husrana-ugradigini-acikladi-p392400",
       "source": "Sözcü",
       "published_at": "2026-12-21T07:51:24Z"
+    },
+    {
+      "title": "Yeni Alzheimer iğnesinde tedavi umudu!",
+      "link": "https://www.haberturk.com/saglik/yeni-alzheimer-ignesinde-tedavi-umudu-hafiza-kaybiyla-iliskili-proteini-yuzde-73-azaltti-3936575",
+      "source": "Habertürk",
+      "published_at": "2026-12-21T07:48:01Z"
     },
     {
       "title": "Ne altın ne gümüş ne de dolar... Bankacılık devi 2027'nin favorisini açıkladı",
@@ -58,12 +70,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-haber-kurtarma-calismasinda-can-verdi-eskisehir-haberleri-3936577",
       "source": "Habertürk",
       "published_at": "2026-12-21T07:44:51Z"
-    },
-    {
-      "title": "Yeni Alzheimer iğnesinde tedavi umudu!",
-      "link": "https://www.haberturk.com/saglik/yeni-alzheimer-ignesinde-tedavi-umudu-hafiza-kaybiyla-iliskili-proteini-yuzde-73-azaltti-3936575",
-      "source": "Habertürk",
-      "published_at": "2026-12-21T07:44:46Z"
     },
     {
       "title": "Alperen'in 26 sayısı Houston'a yetmedi",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/turkiye-ye-4-yeni-havalimani-daha-geliyor-p392329",
       "source": "Sözcü",
       "published_at": "2026-12-21T05:00:15Z"
-    },
-    {
-      "title": "Çin, gösterge kredi faizlerini sabit tuttu",
-      "link": "https://www.haberturk.com/ekonomi/cin-gosterge-kredi-faizlerini-19-uncu-kez-sabit-tuttu-3936527",
-      "source": "Habertürk",
-      "published_at": "2026-12-21T04:58:10Z"
     }
   ]
 }
