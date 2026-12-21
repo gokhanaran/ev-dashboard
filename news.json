@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:39:09.966381Z",
+  "generated_at": "2026-12-21T07:44:15.150216Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Derinlik: 130 metre! 14 saat sonra kör kuyudan kara haber...",
+      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-harun-12-yasindaydi-130-metrelik-kuyudan-kara-haber-geldi-gaziantep-haberleri-3936536",
+      "source": "Habertürk",
+      "published_at": "2026-12-21T07:36:23Z"
+    },
+    {
+      "title": "Otobüs devrildi, yaralılar var!",
+      "link": "https://www.haberturk.com/gundem/otobus-devrildi-yaralilar-var-3936576",
+      "source": "Habertürk",
+      "published_at": "2026-12-21T07:36:17Z"
+    },
     {
       "title": "IBAN'dan para gönderenlere yeni ücret: 10 gün sonra devreye girecek",
       "link": "https://www.sozcu.com.tr/iban-dan-para-gonderenlere-yeni-ucret-10-gun-sonra-devreye-girecek-p392392",
@@ -402,12 +414,6 @@
       "published_at": "2026-12-21T06:32:43Z"
     },
     {
-      "title": "Derinlik: 130 metre! 14 saat sonra kör kuyudan kara haber...",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-harun-12-yasindaydi-130-metrelik-kuyudan-kara-haber-geldi-gaziantep-haberleri-3936536",
-      "source": "Habertürk",
-      "published_at": "2026-12-21T06:32:10Z"
-    },
-    {
       "title": "Ekşisu Sazlığı’ndaki gölette tehlikeli eğlence",
       "link": "https://www.haberturk.com/gundem/eksisu-sazligindaki-golette-tehlikeli-eglence-3936538",
       "source": "Habertürk",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html",
       "source": "TRT Haber",
       "published_at": "2026-12-21T04:42:00Z"
-    },
-    {
-      "title": "Akaryakıtta yeni fiyatlar: Tabelalar bir kez daha değişiyor",
-      "link": "https://www.sozcu.com.tr/akaryakitta-yeni-fiyatlar-tabelalar-bir-kez-daha-degisiyor-p392326",
-      "source": "Sözcü",
-      "published_at": "2026-12-21T04:39:01Z"
     }
   ]
 }
