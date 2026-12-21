@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:44:15.150216Z",
+  "generated_at": "2026-12-21T07:49:19.500897Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Ne altın ne gümüş ne de dolar... Bankacılık devi 2027'nin favorisini açıkladı",
+      "link": "https://www.sozcu.com.tr/ne-altin-ne-gumus-ne-de-dolar-bankacilik-devi-2027-nin-favorisini-acikladi-p392394",
+      "source": "Sözcü",
+      "published_at": "2026-12-21T07:47:02Z"
+    },
     {
       "title": "Derinlik: 130 metre! 14 saat sonra kör kuyudan kara haber...",
       "link": "https://www.haberturk.com/gundem/son-dakika-haberi-harun-12-yasindaydi-130-metrelik-kuyudan-kara-haber-geldi-gaziantep-haberleri-3936536",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/ekonomi/bag-kur-lulara-ucuz-ihya-icin-son-10-gun-3936525",
       "source": "Habertürk",
       "published_at": "2026-12-21T04:44:00Z"
-    },
-    {
-      "title": "Yurt genelinde sıcaklıklar mevsim normallerinin üzerinde seyredecek",
-      "link": "https://www.trthaber.com/haber/turkiye/yurt-genelinde-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-967274.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-21T04:42:00Z"
     }
   ]
 }
