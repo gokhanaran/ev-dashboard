@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:54:51.252663Z",
+  "generated_at": "2026-12-22T21:59:57.620755Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 6
+      "items": 7
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,28 @@
   ],
   "items": [
     {
+      "title": "YÖK üyeliklerine 4 yeni isim seçildi",
+      "link": "https://www.sozcu.com.tr/yok-uyeliklerine-secme-karari-resmi-gazete-de-p392827",
+      "source": "Sözcü",
+      "published_at": "2026-12-22T21:58:28Z"
+    },
+    {
       "title": "Türk futbolunda bahis ve şantaj depremi: Özkurt’tan dikkat çeken sözler",
       "link": "https://www.sozcu.com.tr/turk-futbolunda-bahis-ve-santaj-depremi-ozkurt-tan-dikkat-ceken-sozler-p392830",
       "source": "Sözcü",
-      "published_at": "2026-12-22T21:50:23Z"
+      "published_at": "2026-12-22T21:56:04Z"
+    },
+    {
+      "title": "2027 yılı noterlik ücret tarifesi Resmi Gazete'de yayımlandı",
+      "link": "https://www.sozcu.com.tr/2027-yili-noterlik-ucret-tarifesi-resmi-gazete-de-yayimlandi-p392831",
+      "source": "Sözcü",
+      "published_at": "2026-12-22T21:54:27Z"
+    },
+    {
+      "title": "Zamlı asgari ücret ne zaman yatacak?",
+      "link": "https://www.haberturk.com/bilgi/foto/zamli-asgari-ucret-odeme-tarihi-2027-ocak-zamli-asgari-ucret-ne-zaman-yatacak-ilk-maas-hangi-tarihte-odenecek-3937061",
+      "source": "Habertürk",
+      "published_at": "2026-12-22T21:50:26Z"
     },
     {
       "title": "Polis maaşı ne kadar olacak?",
@@ -154,12 +172,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/2027-yili-taniklik-ucret-tarifesi-belli-oldu-967546.html",
       "source": "TRT Haber",
       "published_at": "2026-12-22T21:09:00Z"
-    },
-    {
-      "title": "YÖK üyeliklerine 4 yeni isim seçildi",
-      "link": "https://www.trthaber.com/haber/gundem/yok-uyeliklerine-4-yeni-isim-secildi-967545.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-22T21:05:00Z"
     },
     {
       "title": "Almanya’da bir ilk yaşanabilir: Türk aday yaşadıklarını Sözcü TV’ye anlattı",
@@ -462,12 +474,6 @@
       "published_at": "2026-12-22T19:03:00Z"
     },
     {
-      "title": "Zamlı asgari ücret ne zaman yatacak?",
-      "link": "https://www.haberturk.com/bilgi/foto/zamli-asgari-ucret-odeme-tarihi-2027-ocak-zamli-asgari-ucret-ne-zaman-yatacak-ilk-maas-hangi-tarihte-odenecek-3937061",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T19:02:16Z"
-    },
-    {
       "title": "Peru’da toprak kayması: Otobüs ve otomobilleri nehir yuttu",
       "link": "https://www.sozcu.com.tr/peru-da-toprak-kaymasi-otobus-ve-otomobilleri-nehir-yuttu-p392812",
       "source": "Sözcü",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/opucuk-baskaninin-sonunu-getirdi-eski-ispanya-futbol-federasyonu-nun-baskani-luis-rubiales-in-p392791",
       "source": "Sözcü",
       "published_at": "2026-12-22T16:33:58Z"
-    },
-    {
-      "title": "\"Benim karıma kim tuzak kurdu?\"",
-      "link": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-yeni-tanitim-3937036",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T16:32:17Z"
     }
   ]
 }
