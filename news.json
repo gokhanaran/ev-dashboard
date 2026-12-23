@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:55:54.391322Z",
+  "generated_at": "2026-12-23T17:00:58.425449Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -58,6 +58,12 @@
       "link": "https://www.sozcu.com.tr/son-dakika-merdan-yanardag-tahliye-edildi-p393095",
       "source": "Sözcü",
       "published_at": "2026-12-23T16:49:13Z"
+    },
+    {
+      "title": "Edirne'de işçi servisi devrildi: 14 yaralı",
+      "link": "https://www.trthaber.com/haber/turkiye/edirnede-isci-servisi-devrildi-14-yarali-967667.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T16:49:00Z"
     },
     {
       "title": "Gişelerde 1 ton sakatat yakalandı",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/ekonomi/kripto-para-borsasi-paribu-da-guvenlik-alarmi-kullanici-varliklari-guvende-mi-paribu-dan-aciklama-geldi-3937114",
       "source": "Habertürk",
       "published_at": "2026-12-23T12:26:55Z"
-    },
-    {
-      "title": "Çin, yasa dışı galyum ihraç ettikleri gerekçesiyle iki Japon şirketine para cezası verdi",
-      "link": "https://www.trthaber.com/haber/dunya/cin-yasa-disi-galyum-ihrac-ettikleri-gerekcesiyle-iki-japon-sirketine-para-cezasi-verdi-967642.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-23T12:22:00Z"
     }
   ]
 }
