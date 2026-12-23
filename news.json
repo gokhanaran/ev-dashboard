@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T22:15:11.206971Z",
+  "generated_at": "2026-12-23T02:01:51.055003Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 7
+      "items": 8
     },
     {
       "source": "Sözcü",
@@ -36,6 +36,90 @@
   ],
   "items": [
     {
+      "title": "Katil İsrail, Lübnan'ın güneyinde Bint Cübeyl'i bombaladı",
+      "link": "https://www.trthaber.com/haber/dunya/katil-israil-lubnanin-guneyinde-bint-cubeyli-bombaladi-967554.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T01:54:00Z"
+    },
+    {
+      "title": "Arap Koalisyonu: Suudi Arabistan'ın batısına yönelik füze ve İHA saldırıları engellendi",
+      "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-suudi-arabistanin-batisina-yonelik-fuze-ve-iha-saldirilari-engellendi-967553.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T01:52:00Z"
+    },
+    {
+      "title": "Trump: Cumhurbaşkanı Erdoğana büyük saygı duyuyorum, o benim dostum",
+      "link": "https://www.trthaber.com/haber/dunya/trump-cumhurbaskani-erdogana-buyuk-saygi-duyuyorum-o-benim-dostum-967552.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T01:30:00Z"
+    },
+    {
+      "title": "Trump: Türkiye güçlü bir ülke",
+      "link": "https://www.haberturk.com/dunya/trump-tan-turkiye-nin-orta-dogu-daki-rolune-iliskin-aciklamalar-3937097",
+      "source": "Habertürk",
+      "published_at": "2026-12-23T01:19:39Z"
+    },
+    {
+      "title": "Trump, Eisenkot ile ilk kez bir araya geldi! Açıklamalarda Türkiye detayı dikkat çekti",
+      "link": "https://www.sozcu.com.tr/trump-israil-in-yeni-basbakani-eisenkot-ile-ilk-kez-bir-araya-geldi-p392842",
+      "source": "Sözcü",
+      "published_at": "2026-12-23T01:19:16Z"
+    },
+    {
+      "title": "Körfezde gerilim tırmandı: ABD, ticari gemiyi vurdu",
+      "link": "https://www.sozcu.com.tr/korfezde-gerilim-tirmandi-abd-ticari-gemiyi-vurdu-p392846",
+      "source": "Sözcü",
+      "published_at": "2026-12-23T01:08:41Z"
+    },
+    {
+      "title": "Netanyahu'nun yolsuzluk davaları masada",
+      "link": "https://www.haberturk.com/dunya/israil-cumhurbaskani-herzog-ile-bassavci-miara-netanyahu-nun-yolsuzluk-davalarini-sonuclandirmayi-gorustu-3937099",
+      "source": "Habertürk",
+      "published_at": "2026-12-23T00:44:02Z"
+    },
+    {
+      "title": "ABD, İran ablukasını delen gemiyi vurdu",
+      "link": "https://www.haberturk.com/dunya/centcom-iran-a-uygulanan-ablukayi-ihlal-etmeye-calisan-panama-bayrakli-ticari-gemi-etkisiz-hale-getirildi-3937093",
+      "source": "Habertürk",
+      "published_at": "2026-12-22T23:43:07Z"
+    },
+    {
+      "title": "Zeydi: Ülkenin egemenliğini hedef alan hiçbir saldırıya müsamaha gösterilmeyecek",
+      "link": "https://www.trthaber.com/haber/dunya/zeydi-ulkenin-egemenligini-hedef-alan-hicbir-saldiriya-musamaha-gosterilmeyecek-967551.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-22T23:35:00Z"
+    },
+    {
+      "title": "Akaryakıt tabelaları yeniden değişiyor",
+      "link": "https://www.sozcu.com.tr/akaryakit-tabelalari-yeniden-degisiyor-p392844",
+      "source": "Sözcü",
+      "published_at": "2026-12-22T23:28:40Z"
+    },
+    {
+      "title": "Trump, Eisenkot ile ilk kez bir araya geldi",
+      "link": "https://www.haberturk.com/dunya/trump-israil-in-yeni-basbakani-eisenkot-ile-ilk-kez-bir-araya-geldi-3937092",
+      "source": "Habertürk",
+      "published_at": "2026-12-22T23:10:29Z"
+    },
+    {
+      "title": "Yeni sezonun ilk seferine çıkan Turistik Doğu Ekspresi son durak Kars'a geldi",
+      "link": "https://www.sozcu.com.tr/yeni-sezonun-ilk-seferine-cikan-turistik-dogu-ekspresi-son-durak-kars-a-geldi-p392841",
+      "source": "Sözcü",
+      "published_at": "2026-12-22T22:55:59Z"
+    },
+    {
+      "title": "Bakırköy'deki çifte cinayette 5 tutuklama",
+      "link": "https://www.haberturk.com/gundem/bakirkoy-deki-cifte-cinayette-5-tutuklama-3937091",
+      "source": "Habertürk",
+      "published_at": "2026-12-22T22:54:17Z"
+    },
+    {
+      "title": "Turistik Doğu Ekspresi Kars'ta coşkuyla karşılandı",
+      "link": "https://www.trthaber.com/haber/yasam/turistik-dogu-ekspresi-karsta-coskuyla-karsilandi-967549.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-22T22:19:00Z"
+    },
+    {
       "title": "Lazio fırtınası devam ediyor! İtalya Süper Kupası Gattuso ve öğrencilerinin",
       "link": "https://www.sozcu.com.tr/lazio-firtinasi-devam-ediyor-italya-super-kupasi-gattuso-ve-ogrencilerinin-p392837",
       "source": "Sözcü",
@@ -52,6 +136,12 @@
       "link": "https://www.sozcu.com.tr/kars-ta-kurt-surusu-dronla-goruntulendi-p392832",
       "source": "Sözcü",
       "published_at": "2026-12-22T22:08:23Z"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan, kafede vatandaşlarla bir araya geldi",
+      "link": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-kafede-vatandaslarla-bir-araya-geldi-p392835",
+      "source": "Sözcü",
+      "published_at": "2026-12-22T22:05:47Z"
     },
     {
       "title": "2027 asgari ücret belli oldu: Yüzde 30 zam",
@@ -664,96 +754,6 @@
       "link": "https://www.trthaber.com/haber/dunya/abdnin-kizamigin-ortadan-kaldirildigi-ulke-statusune-kavusmasi-3-ila-7-yil-surebilir-967523.html",
       "source": "TRT Haber",
       "published_at": "2026-12-22T17:57:00Z"
-    },
-    {
-      "title": "ABD'den Orta Doğu'daki vatandaşlarına seyahat uyarısı",
-      "link": "https://www.haberturk.com/dunya/abd-den-orta-dogu-daki-vatandaslarina-guvenlik-ve-seyahat-uyarisi-3937044",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:56:41Z"
-    },
-    {
-      "title": "Türkiye ve Türkmenistan'dan göç alanında işbirliği",
-      "link": "https://www.haberturk.com/gundem/turkiye-ile-turkmenistan-arasinda-goc-alaninda-isbirligi-3937022",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:38:20Z"
-    },
-    {
-      "title": "Eski Sırbistan Başbakanı Vucevic gözaltına alındı",
-      "link": "https://www.haberturk.com/dunya/eski-sirbistan-basbakani-vucevic-gozaltina-alindi-3937042",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:31:13Z"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan'dan Türk sineması vurgusu",
-      "link": "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-konusuyor-3937038",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:30:20Z"
-    },
-    {
-      "title": "Yeni asgari ücret belli oldu",
-      "link": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucret-belli-oldu-967522.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-22T17:30:00Z"
-    },
-    {
-      "title": "Robotun dansına eşlik etti",
-      "link": "https://www.haberturk.com/magazin/bulent-ersoy-robotun-dansina-eslik-etti-3937041",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:26:58Z"
-    },
-    {
-      "title": "DHKP/C operasyonu: 16 gözaltı",
-      "link": "https://www.haberturk.com/gundem/istanbul-da-dhkp-c-nin-yapilanmasina-yonelik-operasyon-16-gozalti-3936994",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:20:59Z"
-    },
-    {
-      "title": "Ne tuğla ne çimento: Saman, kil ve gübreyle 100 saatte ev inşa edecekler",
-      "link": "https://www.sozcu.com.tr/ne-tugla-ne-cimento-saman-kil-ve-gubreyle-100-saatte-ev-insa-edecekler-p392802",
-      "source": "Sözcü",
-      "published_at": "2026-12-22T17:19:47Z"
-    },
-    {
-      "title": "Bölgede sular ısınıyor: Pakistan’dan 2 ülkeye askeri müdahale sinyali",
-      "link": "https://www.sozcu.com.tr/bolgede-sular-isiniyor-pakistan-dan-2-ulkeye-askeri-mudahale-sinyali-p392800",
-      "source": "Sözcü",
-      "published_at": "2026-12-22T17:10:07Z"
-    },
-    {
-      "title": "Boşanma aşamasındaki eşini vurdu",
-      "link": "https://www.haberturk.com/gundem/bosanma-asamasindaki-esini-sokak-ortasinda-silahla-agir-yaraladi-3937040",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:07:56Z"
-    },
-    {
-      "title": "Galatasaray'da Muş hazırlıkları tamamlandı",
-      "link": "https://www.sozcu.com.tr/galatasaray-da-mus-hazirliklari-tamamlandi-p392798",
-      "source": "Sözcü",
-      "published_at": "2026-12-22T17:04:11Z"
-    },
-    {
-      "title": "Amedspor kupada üç golle turladı",
-      "link": "https://www.sozcu.com.tr/amedspor-kupada-uc-golle-turladi-p392797",
-      "source": "Sözcü",
-      "published_at": "2026-12-22T17:02:03Z"
-    },
-    {
-      "title": "Amedspor, Adana'da 3 golle turladı!",
-      "link": "https://www.haberturk.com/spor/adana-01-fk-1-amedspor-3-mac-sonucu-turkiye-kupasi-3937039",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T17:01:59Z"
-    },
-    {
-      "title": "Bakan Uraloğlu: Uçuş ağımızı 133 ülkede 357 noktaya ulaştırdık",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-uraloglu-ucus-agimizi-133-ulkede-357-noktaya-ulastirdik-967521.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-22T16:57:00Z"
-    },
-    {
-      "title": "İstanbul'da yollar kilitlendi",
-      "link": "https://www.haberturk.com/gundem/istanbul-da-mesai-bitimiyle-birlikte-trafik-yogunlugu-yuzde-81-e-ulasti-3937037",
-      "source": "Habertürk",
-      "published_at": "2026-12-22T16:53:59Z"
     }
   ]
 }
