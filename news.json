@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:16:35.070950Z",
+  "generated_at": "2026-12-23T09:21:38.126642Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,36 @@
     }
   ],
   "items": [
+    {
+      "title": "'Bir annenin en büyük gururu': Fenerbahçe'nin 18 yaşındaki yıldızından annesine unutulmaz hediye",
+      "link": "https://www.sozcu.com.tr/bir-annenin-en-buyuk-gururu-fenerbahce-nin-18-yasindaki-genc-yildizi-formasini-annesine-hediye-etti-p392989",
+      "source": "Sözcü",
+      "published_at": "2026-12-23T09:20:31Z"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan konuşuyor",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-konusuyor-967614.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T09:19:00Z"
+    },
+    {
+      "title": "Kendi kendini geliştiren yapay zeka yarışı, sektördeki güvenlik istifalarını yeniden gündeme taşıdı",
+      "link": "https://www.trthaber.com/haber/dunya/kendi-kendini-gelistiren-yapay-zeka-yarisi-sektordeki-guvenlik-istifalarini-yeniden-gundeme-tasidi-967615.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T09:18:00Z"
+    },
+    {
+      "title": "Zelenski: Ukrayna hava saldırıları altında",
+      "link": "https://www.trthaber.com/haber/dunya/zelenski-ukrayna-hava-saldirilari-altinda-967613.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T09:17:00Z"
+    },
+    {
+      "title": "Üniversitede gizli kamera skandalı: Rektör yardımcısı profesörün telefon numarasına ulaşıldı",
+      "link": "https://www.sozcu.com.tr/universitede-gizli-kamera-skandali-rektor-yardimcisi-profesorun-telefon-numarasina-ulasildi-p392973",
+      "source": "Sözcü",
+      "published_at": "2026-12-23T09:16:54Z"
+    },
     {
       "title": "\"Benim karıma kim tuzak kurdu?\"",
       "link": "https://www.haberturk.com/magazin/sevdan-bir-ates-ten-yeni-tanitim-3937036",
@@ -178,12 +208,6 @@
       "link": "https://www.haberturk.com/magazin/foto/oyuncu-tolga-yuce-kaldirimda-baygin-bulundu-yenikoy-u-birbirine-katti-3937195",
       "source": "Habertürk",
       "published_at": "2026-12-23T08:51:37Z"
-    },
-    {
-      "title": "Üniversitede gizli kamera skandalı: Rektör yardımcısı profesörün telefon numarasına ulaşıldı",
-      "link": "https://www.sozcu.com.tr/universitede-gizli-kamera-skandali-rektor-yardimcisi-profesorun-telefon-numarasina-ulasildi-p392973",
-      "source": "Sözcü",
-      "published_at": "2026-12-23T08:51:24Z"
     },
     {
       "title": "A.Efes, Maccabi Tel Aviv deplasmanında!",
@@ -468,6 +492,12 @@
       "published_at": "2026-12-23T08:03:12Z"
     },
     {
+      "title": "Türkiyenin kara yolu verileri milli yazılıma emanet",
+      "link": "https://www.trthaber.com/haber/gundem/turkiyenin-kara-yolu-verileri-milli-yazilima-emanet-967598.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-23T08:00:00Z"
+    },
+    {
       "title": "Lazio'nun dirilişi!",
       "link": "https://www.haberturk.com/spor/lazio-nun-dirilisi-27-yillik-hasret-bitecek-mi-3937172",
       "source": "Habertürk",
@@ -724,36 +754,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza-967592.html",
       "source": "TRT Haber",
       "published_at": "2026-12-23T07:16:00Z"
-    },
-    {
-      "title": "Elektrikli araçlara kalıcı şarj sınırı geliyor: Kapasite düşürüldü",
-      "link": "https://www.sozcu.com.tr/elektrikli-araclara-kalici-sarj-siniri-geliyor-kapasite-dusuruldu-p392924",
-      "source": "Sözcü",
-      "published_at": "2026-12-23T07:15:27Z"
-    },
-    {
-      "title": "Kuantum korkusu azaldı Bitcoin yükseldi",
-      "link": "https://www.haberturk.com/ekonomi/kuantum-korkusu-azaldi-bitcoin-yukseldi-3937154",
-      "source": "Habertürk",
-      "published_at": "2026-12-23T07:15:04Z"
-    },
-    {
-      "title": "Merkez Bankası açıkladı: Hanehalkının enflasyon beklentisi yükseldi",
-      "link": "https://www.sozcu.com.tr/merkez-bankasi-acikladi-hanehalkinin-enflasyon-beklentisi-yukseldi-p392923",
-      "source": "Sözcü",
-      "published_at": "2026-12-23T07:13:38Z"
-    },
-    {
-      "title": "MasterChef'te ikinci beyaz ceketi kim kazandı? 50,5 puanla ceketi giyen isim belli oldu",
-      "link": "https://www.sozcu.com.tr/masterchef-te-ikinci-beyaz-ceketi-kim-kazandi-50-5-puanla-ceketi-giyen-isim-belli-oldu-p392874",
-      "source": "Sözcü",
-      "published_at": "2026-12-23T07:12:37Z"
-    },
-    {
-      "title": "Kasası tamamen boşalan ülke iflasın eşiğinde: Acil 6,55 milyar dolar aranıyor",
-      "link": "https://www.sozcu.com.tr/memura-maas-odeyemeyecek-noktaya-geldiler-bir-ulke-cokuyor-6-55-milyar-dolar-araniyor-p392920",
-      "source": "Sözcü",
-      "published_at": "2026-12-23T07:10:53Z"
     }
   ]
 }
