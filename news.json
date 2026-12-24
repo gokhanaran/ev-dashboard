@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:09:49.969596Z",
+  "generated_at": "2026-12-24T03:14:54.779993Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Çorum'da otomobil tırın altına girdi",
+      "link": "https://www.trthaber.com/haber/turkiye/corumda-otomobil-tirin-altina-girdi-967694.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-24T03:07:00Z"
+    },
     {
       "title": "Taksiciler için yeni düzenleme: KDV oranı yüzde 1,5 oldu",
       "link": "https://www.sozcu.com.tr/taksiciler-icin-yeni-duzenleme-kdv-orani-yuzde-1-5-oldu-p393154",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-imamoglu-ve-2-ismin-tutukluluguna-devam-karari-3937331",
       "source": "Habertürk",
       "published_at": "2026-12-23T16:50:49Z"
-    },
-    {
-      "title": "Edirne'de işçi servisi devrildi: 14 yaralı",
-      "link": "https://www.trthaber.com/haber/turkiye/edirnede-isci-servisi-devrildi-14-yarali-967667.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-23T16:49:00Z"
     }
   ]
 }
