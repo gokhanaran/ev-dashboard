@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:50:00.476566Z",
+  "generated_at": "2026-12-24T10:55:03.549015Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Ülkenin bütün köylerini satışa çıkardılar",
+      "link": "https://www.sozcu.com.tr/ulkenin-butun-koylerini-bir-daire-fiyatina-satisa-cikardilar-p393321",
+      "source": "Sözcü",
+      "published_at": "2026-12-24T10:50:35Z"
+    },
+    {
+      "title": "Basmati ve yasemin pirinci arasındaki gizli fark: Hangisi daha sağlıklı?",
+      "link": "https://www.sozcu.com.tr/basmati-ve-yasemin-pirinci-arasindaki-gizli-fark-hangisi-daha-saglikli-p393326",
+      "source": "Sözcü",
+      "published_at": "2026-12-24T10:49:47Z"
+    },
     {
       "title": "Cumhurbaşkanı Erdoğan Aliyev ile görüştü",
       "link": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-aliyev-ile-gorustu-3937522",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/ekonomi/insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi-3937438",
       "source": "Habertürk",
       "published_at": "2026-12-24T07:34:35Z"
-    },
-    {
-      "title": "\"Kişisel veri\" davası yarın",
-      "link": "https://www.haberturk.com/gundem/ekrem-imamoglu-nun-kisisel-verileri-yaymak-davasi-yarin-silivri-de-basliyor-3937449",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T07:32:39Z"
-    },
-    {
-      "title": "Vodafone gönüllüleri Mersin'de 250 çocukla atölyede buluştu",
-      "link": "https://www.haberturk.com/ekonomi/vodafone-gonullulerinden-cocuklara-yapay-zeka-ve-cevre-atolyesi-3937448",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T07:32:06Z"
     }
   ]
 }
