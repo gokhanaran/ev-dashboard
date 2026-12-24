@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:44:57.476765Z",
+  "generated_at": "2026-12-24T10:50:00.476566Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Cumhurbaşkanı Erdoğan Aliyev ile görüştü",
+      "link": "https://www.haberturk.com/dunya/cumhurbaskani-erdogan-aliyev-ile-gorustu-3937522",
+      "source": "Habertürk",
+      "published_at": "2026-12-24T10:43:50Z"
+    },
     {
       "title": "2 yıl içinde kaza yapanları ilgilendiriyor: Başvuran tüm parasını geri alıyor",
       "link": "https://www.sozcu.com.tr/2-yil-icinde-kaza-yapanlari-ilgilendiriyor-basvuran-tum-parasini-geri-aliyor-p393323",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/ekonomi/vodafone-gonullulerinden-cocuklara-yapay-zeka-ve-cevre-atolyesi-3937448",
       "source": "Habertürk",
       "published_at": "2026-12-24T07:32:06Z"
-    },
-    {
-      "title": "İmamoğlu için kaç imza toplandı?",
-      "link": "https://www.haberturk.com/gundem/muslim-sari-ekrem-imamoglu-icin-8-8-milyon-imza-kaydi-var-3937447",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T07:31:19Z"
     }
   ]
 }
