@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:00:17.325127Z",
+  "generated_at": "2026-12-24T18:05:20.162431Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 11
+      "items": 12
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,28 @@
   ],
   "items": [
     {
+      "title": "Son dakika...Hürmüz Boğazı'nda patlama",
+      "link": "https://www.sozcu.com.tr/son-dakika-hurmuz-bogazi-nda-patlama-p393441",
+      "source": "Sözcü",
+      "published_at": "2026-12-24T18:02:53Z"
+    },
+    {
       "title": "Canlı | Beşiktaş - Eskişehirspor maçı canlı anlatımı (Ziraat Türkiye Kupası)",
       "link": "https://www.sozcu.com.tr/canli-veya-besiktas-eskisehirspor-maci-canli-anlatimi-ziraat-turkiye-kupasi-p393382",
       "source": "Sözcü",
-      "published_at": "2026-12-24T17:56:25Z"
+      "published_at": "2026-12-24T18:02:21Z"
+    },
+    {
+      "title": "Heyecan sürüyor!",
+      "link": "https://www.haberturk.com/spor/besiktas-eskisehirspor-maci-ne-zaman-saat-kacta-hangi-kanalda-canli-yayinlanacak-ziraat-turkiye-kupasi-3937419",
+      "source": "Habertürk",
+      "published_at": "2026-12-24T17:57:11Z"
+    },
+    {
+      "title": "Gök Vatan'da KAAN gururu",
+      "link": "https://www.haberturk.com/ekonomi/milli-muharip-ucak-kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-3937635",
+      "source": "Habertürk",
+      "published_at": "2026-12-24T17:55:29Z"
     },
     {
       "title": "Trabzonspor kupada zorlanmadan turladı",
@@ -48,10 +66,10 @@
       "published_at": "2026-12-24T17:54:25Z"
     },
     {
-      "title": "Heyecan sürüyor!",
-      "link": "https://www.haberturk.com/spor/besiktas-eskisehirspor-maci-ne-zaman-saat-kacta-hangi-kanalda-canli-yayinlanacak-ziraat-turkiye-kupasi-3937419",
+      "title": "Trabzonspor 4 golle son 16'da!",
+      "link": "https://www.haberturk.com/spor/trabzonspor-4-sebat-spor-1-mac-sonucu-iste-ts-sebat-spor-maci-ozeti-ve-golleri-turkiye-kupasi-3937633",
       "source": "Habertürk",
-      "published_at": "2026-12-24T17:51:03Z"
+      "published_at": "2026-12-24T17:54:02Z"
     },
     {
       "title": "Kayserispor'un yeni teknik direktörü belli oldu",
@@ -736,24 +754,6 @@
       "link": "https://www.haberturk.com/gundem/2-iscinin-oldugu-maden-gocugu-davasinda-karar-yeni-bilirkisi-raporu-hazirlanacak-3937576",
       "source": "Habertürk",
       "published_at": "2026-12-24T12:57:56Z"
-    },
-    {
-      "title": "Soğuk havanın vücudumuza şaşırtıcı etkisi!",
-      "link": "https://www.haberturk.com/bilgi/soguk-havalarda-neden-daha-sik-tuvalete-gidiyoruz-vucudumuzun-bu-tepkisi-sasirtiyor-3937561",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T12:57:08Z"
-    },
-    {
-      "title": "Beşiktaş'ın eski yıldızı Galatasaray'a önerildi: Yönetim yeşil ışık yaktı",
-      "link": "https://www.sozcu.com.tr/besiktas-in-eski-yildizi-galatasaray-a-onerildi-yonetim-yesil-isik-yakti-p393379",
-      "source": "Sözcü",
-      "published_at": "2026-12-24T12:57:08Z"
-    },
-    {
-      "title": "İmamoğlu davasının mütalaasında örgütün Şişli Belediyesindeki yapılanması anlatıldı",
-      "link": "https://www.trthaber.com/haber/turkiye/imamoglu-davasinin-mutalaasinda-orgutun-sisli-belediyesindeki-yapilanmasi-anlatildi-967775.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-24T12:57:00Z"
     }
   ]
 }
