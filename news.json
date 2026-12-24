@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T02:39:33.178276Z",
+  "generated_at": "2026-12-24T03:04:45.848917Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Taksiciler için yeni düzenleme: KDV oranı yüzde 1,5 oldu",
+      "link": "https://www.sozcu.com.tr/taksiciler-icin-yeni-duzenleme-kdv-orani-yuzde-1-5-oldu-p393154",
+      "source": "Sözcü",
+      "published_at": "2026-12-24T03:03:53Z"
+    },
     {
       "title": "Arap Koalisyonu: Husilerin Suudi Arabistana fırlattığı balistik füze imha edildi",
       "link": "https://www.trthaber.com/haber/dunya/arap-koalisyonu-husilerin-suudi-arabistana-firlattigi-balistik-fuze-imha-edildi-967693.html",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/edirnede-isci-servisi-devrildi-14-yarali-967667.html",
       "source": "TRT Haber",
       "published_at": "2026-12-23T16:49:00Z"
-    },
-    {
-      "title": "Gişelerde 1 ton sakatat yakalandı",
-      "link": "https://www.haberturk.com/gundem/sakarya-nin-arifiye-ilcesinde-uygunsuz-kosullarda-tasinan-sakatatlar-imha-edildi-3937329",
-      "source": "Habertürk",
-      "published_at": "2026-12-23T16:43:32Z"
     }
   ]
 }
