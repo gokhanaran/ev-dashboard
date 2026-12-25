@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:32:34.533691Z",
+  "generated_at": "2026-12-25T17:37:38.122691Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 13
+      "items": 14
     },
     {
       "source": "Sözcü",
@@ -36,16 +36,46 @@
   ],
   "items": [
     {
+      "title": "Şehit Eren Bülbül ve annesine hakaret içerikli paylaşım yapan şüpheli tutuklandı",
+      "link": "https://www.sozcu.com.tr/eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-supheli-tutuklandi-p393727",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T17:34:19Z"
+    },
+    {
       "title": "Milli yıldızdan olay açıklama! ‘Fenerbahçe stadında oynamayı hayal ederdim’",
       "link": "https://www.sozcu.com.tr/milli-yildizdan-olay-aciklama-fenerbahce-stadinda-oynamayi-hayal-ederdim-p393725",
       "source": "Sözcü",
-      "published_at": "2026-12-25T17:31:49Z"
+      "published_at": "2026-12-25T17:32:38Z"
+    },
+    {
+      "title": "Kuveyt, İHA saldırısının Irak'taki silahlı milislerden kaynaklandığını açıkladı",
+      "link": "https://www.trthaber.com/haber/dunya/kuveyt-iha-saldirisinin-iraktaki-silahli-milislerden-kaynaklandigini-acikladi-967914.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T17:31:00Z"
     },
     {
       "title": "Özcan Deniz’in sözlerine abisinden yanıt: Çok konuşulacak iddia",
       "link": "https://www.sozcu.com.tr/ozcan-deniz-in-sozlerine-abisinden-yanit-cok-konusulacak-iddia-p393726",
       "source": "Sözcü",
       "published_at": "2026-12-25T17:28:20Z"
+    },
+    {
+      "title": "Altının yönü belli oldu!",
+      "link": "https://www.haberturk.com/bilgi/foto/canli-altin-fiyatlari-25-aralik-2026-gram-altin-ceyrek-altin-yarim-altin-ve-cumhuriyet-altini-bugun-ne-kadar-3937682",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T17:28:15Z"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'dan Guterres'e teşekkür!",
+      "link": "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-dan-guterres-e-tesekkur-3937891",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T17:27:54Z"
+    },
+    {
+      "title": "Covid geri mi geldi? DSÖ'den vaka artışı açıklaması",
+      "link": "https://www.haberturk.com/bilgi/foto/covid-geri-mi-geldi-koronavirus-salgini-mi-basliyor-dso-den-vaka-artisi-ve-yeni-varyant-aciklamasi-3937457",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T17:27:31Z"
     },
     {
       "title": "Türkiye'den Kongo Demokratik Cumhuriyeti'ne taziye mesajı",
@@ -60,12 +90,6 @@
       "published_at": "2026-12-25T17:19:38Z"
     },
     {
-      "title": "Cumhurbaşkanı Erdoğan'dan Guterres'e teşekkür!",
-      "link": "https://www.haberturk.com/gundem/son-dakika-cumhurbaskani-erdogan-dan-guterres-e-tesekkur-3937891",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T17:18:51Z"
-    },
-    {
       "title": "Dron saldırısına uğramıştı, İstanbul Boğazı'ndan geçti",
       "link": "https://www.haberturk.com/gundem/dron-saldirisina-ugrayan-gemi-istanbul-bogazi-ndan-gecti-3937890",
       "source": "Habertürk",
@@ -76,6 +100,12 @@
       "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-bm-genel-sekreteri-guterres-ile-gorustu-967911.html",
       "source": "TRT Haber",
       "published_at": "2026-12-25T17:06:00Z"
+    },
+    {
+      "title": "İsrailli eski bakan ve milletvekilleri, aşırı sağcıların İsrail vatandaşı Filistinlilere saldırılarını kınadı",
+      "link": "https://www.trthaber.com/haber/dunya/israilli-eski-bakan-ve-milletvekilleri-asiri-sagcilarin-israil-vatandasi-filistinlilere-saldirilarini-kinadi-967913.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T17:05:00Z"
     },
     {
       "title": "Kongo DC'ye taziye mesajı",
@@ -486,18 +516,6 @@
       "published_at": "2026-12-25T13:29:26Z"
     },
     {
-      "title": "Covid geri mi geldi? DSÖ'den vaka artışı açıklaması",
-      "link": "https://www.haberturk.com/bilgi/foto/covid-geri-mi-geldi-koronavirus-salgini-mi-basliyor-dso-den-vaka-artisi-ve-yeni-varyant-aciklamasi-3937457",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T13:29:22Z"
-    },
-    {
-      "title": "Altının yönü belli oldu!",
-      "link": "https://www.haberturk.com/bilgi/foto/canli-altin-fiyatlari-25-aralik-2026-gram-altin-ceyrek-altin-yarim-altin-ve-cumhuriyet-altini-bugun-ne-kadar-3937682",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T13:29:05Z"
-    },
-    {
       "title": "İran'dan ABD'ye yapay zeka tehdidi",
       "link": "https://www.trthaber.com/haber/dunya/irandan-abdye-yapay-zeka-tehdidi-967899.html",
       "source": "TRT Haber",
@@ -736,24 +754,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti-967887.html",
       "source": "TRT Haber",
       "published_at": "2026-12-25T12:09:00Z"
-    },
-    {
-      "title": "Hastanenin 'canlı rehberi': 20 yıllık tecrübe, 3 bin kişilik dev hafıza",
-      "link": "https://www.trthaber.com/haber/turkiye/hastanenin-canli-rehberi-20-yillik-tecrube-3-bin-kisilik-dev-hafiza-967886.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-25T12:09:00Z"
-    },
-    {
-      "title": "Rusya, Starlink'e alternatif uydu internet ağını 2028'e kadar tamamlamayı hedefliyor",
-      "link": "https://www.trthaber.com/haber/dunya/rusya-starlinke-alternatif-uydu-internet-agini-2028e-kadar-tamamlamayi-hedefliyor-967890.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-25T12:01:00Z"
-    },
-    {
-      "title": "Akran zorbalığıyla mücadele çalışmalarında 6,2 milyon öğrenciye ulaşıldı",
-      "link": "https://www.trthaber.com/haber/egitim/akran-zorbaligiyla-mucadele-calismalarinda-62-milyon-ogrenciye-ulasildi-967885.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-25T12:01:00Z"
     }
   ]
 }
