@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:11:58.930311Z",
+  "generated_at": "2026-12-25T03:17:03.401752Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Belçika'nın en büyük telekomünikasyon şirketi siber saldırıya uğradı",
+      "link": "https://www.trthaber.com/haber/dunya/belcikanin-en-buyuk-telekomunikasyon-sirketi-siber-saldiriya-ugradi-967824.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T03:11:00Z"
+    },
     {
       "title": "Altın ve gümüşte 30 Aralık'a dikkat!",
       "link": "https://www.sozcu.com.tr/altin-ve-gumuste-30-aralik-a-dikkat-p393490",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/110-milyon-metrekarelik-alanda-hem-tarim-hem-elektrik-uretimi-yapacaklar-p393428",
       "source": "Sözcü",
       "published_at": "2026-12-24T16:48:40Z"
-    },
-    {
-      "title": "Ticaret Bakanlığı: Made in EU konusunda ortak çalışmalarımızı sürdürüyoruz",
-      "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-made-in-eu-konusunda-ortak-calismalarimizi-surduruyoruz-967796.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-24T16:41:00Z"
     }
   ]
 }
