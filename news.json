@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:44:12.329241Z",
+  "generated_at": "2026-12-25T22:49:17.809190Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Diyarbakır'da yangın: 7 kişi dumandan etkilendi",
+      "link": "https://www.haberturk.com/gundem/diyarbakir-da-bina-yangini-7-kisi-dumandan-etkilendi-3937920",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T22:43:43Z"
+    },
     {
       "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi",
       "link": "https://www.sozcu.com.tr/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-getirildi-p393749",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/magazin/foto/biran-damla-yilmaz-in-eski-sevgilisi-abdurrahman-aydin-ala-tokel-ile-goruntulendi-3937708",
       "source": "Habertürk",
       "published_at": "2026-12-25T14:52:53Z"
-    },
-    {
-      "title": "Şişli'de mezarlık bitişiğindeki 3 dükkan yıkıldı",
-      "link": "https://www.haberturk.com/gundem/sisli-de-tarihi-mezarligin-bitisigindeki-3-dukkan-yikildi-3937870",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T14:52:40Z"
     }
   ]
 }
