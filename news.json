@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:14:09.700648Z",
+  "generated_at": "2026-12-25T10:19:12.236335Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 9
+      "items": 10
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,178 @@
   ],
   "items": [
     {
+      "title": "Peş peşe gelen istifaların ardından Erbakan sessizliğini bozdu!",
+      "link": "https://www.sozcu.com.tr/pes-pese-gelen-istifalarin-ardindan-erbakan-sessizligini-bozdu-p393649",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T10:16:00Z"
+    },
+    {
+      "title": "Fenerbahçe'de tam 7 ayrılık: Bazı isimler hiç beklenmiyordu",
+      "link": "https://www.sozcu.com.tr/fenerbahce-de-tam-7-ayrilik-bazi-isimler-hic-beklenmiyordu-p393506",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T10:14:33Z"
+    },
+    {
+      "title": "Pazarda herkes kanadının altına bakmaya başladı",
+      "link": "https://www.sozcu.com.tr/pazarda-herkes-kanadinin-altina-bakmaya-basladi-p393648",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T10:14:10Z"
+    },
+    {
+      "title": "Türkiye'nin en kalabalık ilçeleri belli oldu",
+      "link": "https://www.sozcu.com.tr/turkiye-nin-en-kalabalik-ilceleri-belli-oldu-p393644",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T10:10:55Z"
+    },
+    {
+      "title": "Takdir teşekkür hesaplama nasıl yapılır?",
+      "link": "https://www.haberturk.com/takdir-tesekkur-hesaplama-2025-5678-sinif-ve-lise-9101112-sinif-takdir-tesekkur-kac-puanla-alinir-hesaplama-nasil-yapilir-3798850",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:35Z"
+    },
+    {
+      "title": "12 Haziran 2025: Bugün ne oldu?",
+      "link": "https://www.haberturk.com/video/haber/izle/12-haziran-2025-bugun-ne-oldu-iste-gunun-one-cikan-haberleri/884748",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:31Z"
+    },
+    {
+      "title": "İlk kez görücüye çıktı... 2 bin 300 yıllık!",
+      "link": "https://www.haberturk.com/hasankeyf-muzesi-nde-2-bin-300-yillik-26-tarihi-eser-teshire-sunuldu-3798852",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:27Z"
+    },
+    {
+      "title": "Hidayet Türkoğlu'ndan Fenerbahçe açıklaması!",
+      "link": "https://www.haberturk.com/hidayet-turkoglu-ndan-fenerbahce-aciklamasi-3798853-spor",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:22Z"
+    },
+    {
+      "title": "Bitcoin piyasa değerinde teknoloji devlerini zorluyor",
+      "link": "https://www.haberturk.com/bitcoin-piyasa-degerinde-teknoloji-devlerini-zorluyor-3798854",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:18Z"
+    },
+    {
       "title": "İmamoğlu'nun diploma davası 29 Ocak'a ertelendi",
       "link": "https://www.sozcu.com.tr/imamoglu-nun-diploma-davasi-29-ocak-a-ertelendi-p393640",
       "source": "Sözcü",
       "published_at": "2026-12-25T10:10:18Z"
+    },
+    {
+      "title": "Vefat etti",
+      "link": "https://www.haberturk.com/magazin/hazal-kaya-yi-yezdan-kayacan-vefat-etti-magazin-haberleri-3798855",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:16Z"
+    },
+    {
+      "title": "Kraliyetin mayo tabusunu yıktı",
+      "link": "https://www.haberturk.com/magazin/mayolu-prenses-eugenie-kraliyet-tabusunu-yikti-magazin-haberleri-3798856",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:12Z"
+    },
+    {
+      "title": "BioNTech'ten 1.25 milyar dolarlık satın alma",
+      "link": "https://www.haberturk.com/biontech-ten-125-milyar-dolarlik-satin-alma-3798857-ekonomi",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:06Z"
+    },
+    {
+      "title": "New York borsası düşüşle açıldı",
+      "link": "https://www.haberturk.com/new-york-borsasi-dususle-acildi-3798858-ekonomi",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:10:02Z"
+    },
+    {
+      "title": "Estetik ameliyatlara servet harcadı",
+      "link": "https://www.haberturk.com/danla-bilic-guzellesmek-icin-300-bin-dolar-harcadim-magazin-haberleri-3798859-magazin",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:58Z"
+    },
+    {
+      "title": "Kevin De Bruyne resmen Napoli'de!",
+      "link": "https://www.haberturk.com/kevin-de-bruyne-resmen-napoli-de-3798861-spor",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:52Z"
+    },
+    {
+      "title": "G.Saray, Sane'nin maliyetini açıkladı!",
+      "link": "https://www.haberturk.com/galatasaray-leroy-sane-nin-maliyetini-acikladi-3798862-spor",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:49Z"
+    },
+    {
+      "title": "DGS geç başvuruları ne zaman başlıyor?",
+      "link": "https://www.haberturk.com/dgs-gec-basvuru-tarihi-2025-dgs-gec-basvurulari-ne-zaman-basliyor-dgs-gec-basvuru-ucreti-ne-kadar-3798863",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:44Z"
+    },
+    {
+      "title": "Ukrayna'dan Rusya'ya baskı çağrısı",
+      "link": "https://www.haberturk.com/ukrayna-disisleri-bakani-ndan-rusya-ya-diplomatik-baski-cagrisi-3798864",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:38Z"
+    },
+    {
+      "title": "Nişanlandıklarını açıkladı",
+      "link": "https://www.haberturk.com/magazin/dua-lipa-ve-oyuncu-callum-turner-nisanlandilar-magazin-haberleri-3798865",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:34Z"
+    },
+    {
+      "title": "Pezeşkiyan: Bombalasalar da yeniden yapacağız",
+      "link": "https://www.haberturk.com/mesud-pezeskiyan-bombalasalar-da-yeniden-yapacagiz-3798866",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:29Z"
+    },
+    {
+      "title": "Davutoğlu'ndan HÜDA PAR'a ziyaret",
+      "link": "https://www.haberturk.com/gelecek-partisi-genel-baskani-davutoglu-huda-par-genel-baskani-yapicioglu-nu-ziyaret-etti-guncel-haberler-3798867",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:26Z"
+    },
+    {
+      "title": "Sane 30 Haziran'a kadar B.Münih'te!",
+      "link": "https://www.haberturk.com/galatasaray-ile-anlasan-leroy-sane-30-haziran-a-kadar-bayern-munih-te-3798868-spor",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:24Z"
+    },
+    {
+      "title": "Piyasa raporu (12 Haziran 2025 Perşembe): Borsa, dolar, altın ve kripto paralarda son durum",
+      "link": "https://www.haberturk.com/piyasa-raporu-12-haziran-2025-persembe-borsa-dolar-altin-ve-kripto-paralarda-son-durum-fai-3798869-ekonomi",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:20Z"
+    },
+    {
+      "title": "Borsa neden düşüyor?",
+      "link": "https://www.haberturk.com/borsa-neden-dustu-12-haziran-2025-persembe-borsa-istanbul-bist-100-endeksi-ile-borsa-bugun-neden-dusuyor-3798870",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:15Z"
+    },
+    {
+      "title": "İDO, Burgaz seferlerine başladı",
+      "link": "https://www.haberturk.com/ido-burgaz-seferlerine-basladi-3798871-ekonomi",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:09:10Z"
+    },
+    {
+      "title": "12 fenomen serbest bırakıldı",
+      "link": "https://www.haberturk.com/son-dakika-12-fenomen-serbest-birakildi-3798872",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:08:26Z"
+    },
+    {
+      "title": "Satırla saldıran oğlunu vurdu",
+      "link": "https://www.haberturk.com/gundem/antalya-da-baba-ogul-kavgasi-kanli-bitti-satirla-saldiran-oglunu-vurdu-3937793",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T10:06:48Z"
+    },
+    {
+      "title": "Güney Kore'nin gümrük sistemine siber saldırıda yaklaşık 860 bin kişinin verisi sızdırılmış olabilir",
+      "link": "https://www.trthaber.com/haber/dunya/guney-korenin-gumruk-sistemine-siber-saldirida-yaklasik-860-bin-kisinin-verisi-sizdirilmis-olabilir-967873.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T10:03:00Z"
     },
     {
       "title": "Taylor tartışmalı pozisyonları açıkladı",
@@ -586,174 +754,6 @@
       "link": "https://www.haberturk.com/magazin/foto/bianca-censori-den-dugunde-esi-kanye-west-e-ozel-gosteri-3937729",
       "source": "Habertürk",
       "published_at": "2026-12-25T08:20:20Z"
-    },
-    {
-      "title": "59 bin yıl önce diş tedavisi, 67 bin yıl önce mağara sanatı...",
-      "link": "https://www.haberturk.com/yasam/2026-nin-insanlik-sureci-kesifleri-3937738",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:18:38Z"
-    },
-    {
-      "title": "1 Ocak’ta ÖTV muafiyetinde her şey değişiyor: Yeni sınır ve kritik şartlar belli oldu",
-      "link": "https://www.sozcu.com.tr/1-ocak-ta-otv-muafiyetinde-her-sey-degisiyor-yeni-sinir-ve-kritik-sartlar-belli-oldu-p393593",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T08:18:27Z"
-    },
-    {
-      "title": "BİLGE'den yeni yapay zeka modelleri doğacak",
-      "link": "https://www.trthaber.com/haber/bilim-teknoloji/bilgeden-yeni-yapay-zeka-modelleri-dogacak-967855.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-25T08:18:00Z"
-    },
-    {
-      "title": "\"Diploma neyin karşılığında verildi\"",
-      "link": "https://www.haberturk.com/gundem/bakan-gurlek-ten-belcika-daki-diploma-aciklamasi-neyin-karsiliginda-verildi-3937746",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:16:57Z"
-    },
-    {
-      "title": "Süper Lig'de 42 futbolcudan 16 haftalık istikrar!",
-      "link": "https://www.haberturk.com/spor/super-lig-in-ilk-bolumunde-42-futbolcu-16-macin-tamaminda-forma-giydi-3937745",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:16:04Z"
-    },
-    {
-      "title": "5 kişinin öldüğü gürültü katliamında akıl sağlığı saptandı",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-5-kisinin-oldugu-gurultu-katliaminda-akil-sagligi-saptandi-ankara-haberleri-3937686",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:15:54Z"
-    },
-    {
-      "title": "Kan donduran husumet... 16 yaşında öldürüldü!",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haber-kan-donduran-husumet-16-yasinda-olduruldu-mersin-haberleri-3937692",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:15:19Z"
-    },
-    {
-      "title": "Film gibi operasyon! Dolandırıldığını anlamadan 73 bin doları kurtarıldı",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haber-film-gibi-operasyon-dolandirildigini-anlamadan-73-bin-dolari-kurtarildi-3937700",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:14:42Z"
-    },
-    {
-      "title": "Yeni bir aşk mı?",
-      "link": "https://www.haberturk.com/magazin/foto/biran-damla-yilmaz-in-eski-sevgilisi-abdurrahman-aydin-ala-tokel-ile-goruntulendi-3937708",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:14:12Z"
-    },
-    {
-      "title": "8 ilde 140 kişi yakalandı",
-      "link": "https://www.haberturk.com/gundem/mali-suclara-yonelik-8-ildeki-operasyonlarda-140-kisi-yakalandi-3937744",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:11:32Z"
-    },
-    {
-      "title": "Satranç'ın ustaları İstanbul'a geliyor",
-      "link": "https://www.haberturk.com/spor/dunya-hizli-ve-yildirim-satranc-sampiyonasi-istanbul-da-duzenlenecek-3937743",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:11:30Z"
-    },
-    {
-      "title": "Galatasaray'da ilk yarının vazgeçilmezi Uğurcan Çakır!",
-      "link": "https://www.haberturk.com/spor/galatasaray-da-ilk-yarinin-vazgecilmezi-ugurcan-cakir-3937741",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:10:58Z"
-    },
-    {
-      "title": "ABD'de M çiçeği alarmı!",
-      "link": "https://www.haberturk.com/saglik/abd-de-m-cicegi-virusunun-bir-turunun-yayginlastigina-dair-uyari-yayimlandi-3937732",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:10:51Z"
-    },
-    {
-      "title": "1 Ocak resmi tatil mi, 31 Aralık yarım gün mü?",
-      "link": "https://www.haberturk.com/bilgi/1-ocak-resmi-tatil-mi-31-aralik-2026-tatil-mi-hangi-gune-denk-geliyor-okullar-ve-kurumlar-acik-mi-3937742",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:08:24Z"
-    },
-    {
-      "title": "İkinci el araç satışında 6 ay 6 bin kilometre şartı değişti",
-      "link": "https://www.sozcu.com.tr/resmi-gazete-arac-satisi-yonetmeligi-25-aralik-2026-p393471",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T08:06:58Z"
-    },
-    {
-      "title": "Galatasaray'ın Endrick inadı! Kritik tarih 20 Ocak",
-      "link": "https://www.haberturk.com/spor/galatasaray-in-endrick-inadi-suruyor-kritik-tarih-20-ocak-3937737",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:05:20Z"
-    },
-    {
-      "title": "Tire'de çatlaklar oluşan mahalle yolu kapatıldı",
-      "link": "https://www.haberturk.com/gundem/tire-de-catlaklar-olusan-mahalle-yolu-ulasima-kapatildi-3937740",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:05:10Z"
-    },
-    {
-      "title": "Bakan Gürlek'ten 'ikinci diploma' çıkışı: 'Neyin karşılığında verdiler?'",
-      "link": "https://www.sozcu.com.tr/bakan-gurlek-imamoglu-nun-ikinci-diplomasi-icin-konustu-p393592",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T08:04:47Z"
-    },
-    {
-      "title": "SGK'nin geri ödeme listesine 66 ilaç daha eklendi",
-      "link": "https://www.haberturk.com/saglik/son-dakika-sgk-nin-geri-odeme-listesine-66-ilac-daha-eklendi-3937736",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:02:00Z"
-    },
-    {
-      "title": "Trump: Grönland'da 'tam kontrol' sağladık",
-      "link": "https://www.haberturk.com/dunya/abd-baskani-trump-gronland-da-tam-kontrol-sagladiklarini-savundu-3937739",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T08:01:23Z"
-    },
-    {
-      "title": "Yeni dizi rakiplerini geride bıraktı, Burak Özçivit'in dizisi düşüşe geçti",
-      "link": "https://www.sozcu.com.tr/yeni-dizi-rakiplerini-geride-birakti-burak-ozcivit-in-dizisi-dususe-gecti-p393591",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T08:01:03Z"
-    },
-    {
-      "title": "Bitcoin yeniden 50 bin dolara göz kırptı",
-      "link": "https://www.sozcu.com.tr/bitcoin-yeniden-50-bin-dolara-goz-kirpti-p393590",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T07:59:23Z"
-    },
-    {
-      "title": "Tapusu olanları ilgilendiriyor: 10 ilde yüz binlerce metrekare arazi kamulaştırılacak",
-      "link": "https://www.sozcu.com.tr/tapusu-olanlari-ilgilendiriyor-10-ilde-yuz-binlerce-metrekare-arazi-kamulastirilacak-p393588",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T07:59:13Z"
-    },
-    {
-      "title": "Bitcoin yeniden 50 bin dolar sınırına yaklaştı",
-      "link": "https://www.trthaber.com/haber/dunya/bitcoin-yeniden-50-bin-dolar-sinirina-yaklasti-967854.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-25T07:58:00Z"
-    },
-    {
-      "title": "Aşıklar yemekte",
-      "link": "https://www.haberturk.com/magazin/sumeyye-aydogan-sevgilisiyle-yemekte-3937730",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T07:45:04Z"
-    },
-    {
-      "title": "E-Ruhsat ve iskan dönemi başlıyor",
-      "link": "https://www.haberturk.com/ekonomi/e-ruhsat-ve-iskan-donemi-basliyor-3937727",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T07:44:23Z"
-    },
-    {
-      "title": "Öğretmen maaşı ne kadar, kaç TL olacak?",
-      "link": "https://www.haberturk.com/bilgi/foto/ogretmen-maasi-ne-kadar-kac-tl-olacak-2027-ocak-ta-ogretmen-memur-maasi-hesaplama-tablosu-3936907",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T07:43:45Z"
-    },
-    {
-      "title": "Çayın lezzetini bozan 7 hata!",
-      "link": "https://www.haberturk.com/bilgi/cay-demlerken-yapilan-en-yaygin-hatalar-neler-3937604",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T07:43:08Z"
     }
   ]
 }
