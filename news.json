@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:39:07.380160Z",
+  "generated_at": "2026-12-25T22:44:12.329241Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Sivil Havacılık Genel Müdürlüğüne Cengiz Paşaoğlu getirildi",
+      "link": "https://www.sozcu.com.tr/sivil-havacilik-genel-mudurlugune-cengiz-pasaoglu-getirildi-p393749",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T22:38:15Z"
+    },
+    {
+      "title": "Nijerya'da difteri nedeniyle 118 kişi hayatını kaybetti",
+      "link": "https://www.trthaber.com/haber/dunya/nijeryada-difteri-nedeniyle-118-kisi-hayatini-kaybetti-967938.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T22:38:00Z"
+    },
     {
       "title": "4 kişilik aile, sobadan sızan gazdan öldü",
       "link": "https://www.sozcu.com.tr/4-kisilik-aile-sobadan-sizan-gazdan-oldu-p393730",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/gundem/sisli-de-tarihi-mezarligin-bitisigindeki-3-dukkan-yikildi-3937870",
       "source": "Habertürk",
       "published_at": "2026-12-25T14:52:40Z"
-    },
-    {
-      "title": "Inter'den Çalhanoğlu açıklaması!",
-      "link": "https://www.haberturk.com/spor/inter-baskani-giuseppe-marotta-dan-hakan-calhanoglu-aciklamasi-3937864",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T14:52:10Z"
-    },
-    {
-      "title": "Finlandiya, 23 Aralık'ta düşürülen cismin Rus seyir füzesi olduğunu açıkladı",
-      "link": "https://www.trthaber.com/haber/dunya/finlandiya-23-aralikta-dusurulen-cismin-rus-seyir-fuzesi-oldugunu-acikladi-967902.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-25T14:47:00Z"
     }
   ]
 }
