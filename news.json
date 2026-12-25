@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:59:24.903993Z",
+  "generated_at": "2026-12-25T23:09:30.949302Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -40,6 +40,12 @@
       "link": "https://www.haberturk.com/gundem/ankara-merkezli-suc-orgutu-operasyonu-24-tutuklama-3937921",
       "source": "Habertürk",
       "published_at": "2026-12-25T22:54:16Z"
+    },
+    {
+      "title": "Uyuşturucu operasyonlarında yakalanan 15 kişi tutuklandı",
+      "link": "https://www.trthaber.com/haber/turkiye/uyusturucu-operasyonlarinda-yakalanan-15-kisi-tutuklandi-967939.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T22:45:00Z"
     },
     {
       "title": "Diyarbakır'da yangın: 7 kişi dumandan etkilendi",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/turk-dunyasi/kursad-zorlu-kaan-turk-milletinin-aklinin-gok-kubbedeki-zaferi-olmustur-967904.html",
       "source": "TRT Haber",
       "published_at": "2026-12-25T14:57:00Z"
-    },
-    {
-      "title": "Sahte Altın, İmitasyon Altın bitti! Şimdi sırada 'Baskı Altın' alarmı",
-      "link": "https://www.sozcu.com.tr/sahte-altin-imitasyon-altin-bitti-simdi-sirada-baski-altin-alarmi-p393712",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T14:56:13Z"
     }
   ]
 }
