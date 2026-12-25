@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:23:51.016578Z",
+  "generated_at": "2026-12-25T02:56:47.943690Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,94 @@
   ],
   "items": [
     {
+      "title": "İzmir açıklarında 40 düzensiz göçmen yakalandı",
+      "link": "https://www.trthaber.com/haber/turkiye/izmir-aciklarinda-40-duzensiz-gocmen-yakalandi-967823.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T02:42:00Z"
+    },
+    {
+      "title": "İkinci el araç satışında 6 ay 6 bin kilometre şartı değişti",
+      "link": "https://www.sozcu.com.tr/resmi-gazete-arac-satisi-yonetmeligi-25-aralik-2026-p393471",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T02:27:49Z"
+    },
+    {
+      "title": "Süper Lig'de 449 futbolcu sahne aldı: Yaş farkı 22'yi aştı",
+      "link": "https://www.sozcu.com.tr/super-lig-de-449-futbolcu-sahne-aldi-yas-farki-22-yi-asti-p393488",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T02:21:52Z"
+    },
+    {
+      "title": "İletişim Başkanı Duran'dan Pakistan'daki terör saldırısında hayatını kaybedenler için taziye",
+      "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-pakistandaki-teror-saldirisinda-hayatini-kaybedenler-icin-taziye-967822.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T01:55:00Z"
+    },
+    {
+      "title": "Şehit Eren Bülbül ve annesine hakaret içerikli paylaşım yapan kişi yakalandı",
+      "link": "https://www.trthaber.com/haber/turkiye/sehit-eren-bulbul-ve-annesine-hakaret-icerikli-paylasim-yapan-kisi-yakalandi-967821.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T01:45:00Z"
+    },
+    {
+      "title": "İskeleden denize düşen kişi kurtarıldı",
+      "link": "https://www.trthaber.com/haber/turkiye/iskeleden-denize-dusen-kisi-kurtarildi-967820.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T01:41:00Z"
+    },
+    {
+      "title": "Sultanbeyli'de 4 katlı binada çıkan yangın söndürüldü",
+      "link": "https://www.sozcu.com.tr/sultanbeyli-de-4-katli-binada-cikan-yangin-sonduruldu-p393487",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T00:55:10Z"
+    },
+    {
+      "title": "Şehit Eren Bülbül'e ve annesine hakarete gözaltı",
+      "link": "https://www.haberturk.com/gundem/sehit-eren-bulbul-e-ve-annesine-hakarete-gozalti-3937679",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T00:51:19Z"
+    },
+    {
+      "title": "Papa 14. Leo, Vatikan'da geleneksel Noel ayinini yönetti",
+      "link": "https://www.sozcu.com.tr/papa-14-leo-vatikan-da-geleneksel-noel-ayinini-yonetti-p393486",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T00:42:44Z"
+    },
+    {
+      "title": "İstanbul'da 4 katlı binada yangın",
+      "link": "https://www.trthaber.com/haber/turkiye/istanbulda-4-katli-binada-yangin-967819.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T00:42:00Z"
+    },
+    {
+      "title": ": \"İlerleyen zamanda Küba'ya ne olacağını göreceğiz\"",
+      "link": "https://www.haberturk.com/dunya/abd-baskani-trump-ilerleyen-zamanda-kuba-ya-ne-olacagini-gorecegiz-3937678",
+      "source": "Habertürk",
+      "published_at": "2026-12-25T00:18:50Z"
+    },
+    {
+      "title": "4 üniversiteye 92 öğretim üyesi alınacak!",
+      "link": "https://www.sozcu.com.tr/4-universiteye-92-ogretim-uyesi-alinacak-p393485",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T00:02:48Z"
+    },
+    {
+      "title": "Asgari Ücret Tespit Komisyonu kararı Resmi Gazete'de",
+      "link": "https://www.trthaber.com/haber/gundem/asgari-ucret-tespit-komisyonu-karari-resmi-gazetede-967818.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-25T00:00:00Z"
+    },
+    {
       "title": "Elektrik ve doğal gaz yatırımlarına ilişkin genelge Resmi Gazete’de",
       "link": "https://www.haberturk.com/gundem/elektrik-ve-dogal-gaz-yatirimlarina-iliskin-genelge-resmi-gazete-de-3937677",
       "source": "Habertürk",
       "published_at": "2026-12-24T23:12:19Z"
+    },
+    {
+      "title": "Mülki idare amirleri ataması yapıldı",
+      "link": "https://www.trthaber.com/haber/gundem/mulki-idare-amirleri-atamasi-yapildi-967816.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-24T23:11:00Z"
     },
     {
       "title": "Reuters: S-400'lerin Endonezya'ya nakli başlatılacak",
@@ -100,12 +184,6 @@
       "link": "https://www.sozcu.com.tr/elektrigi-ucuzken-depolayip-pahaliyken-satacaklar-koye-dev-batarya-tesisi-kuracaklar-p393477",
       "source": "Sözcü",
       "published_at": "2026-12-24T22:04:29Z"
-    },
-    {
-      "title": "İkinci el araç satışında 6 ay 6 bin kilometre şartı değişti",
-      "link": "https://www.sozcu.com.tr/resmi-gazete-arac-satisi-yonetmeligi-25-aralik-2026-p393471",
-      "source": "Sözcü",
-      "published_at": "2026-12-24T22:04:02Z"
     },
     {
       "title": "AFAD'da üst düzey görevden alma ve atamalar",
@@ -676,84 +754,6 @@
       "link": "https://www.haberturk.com/gundem/zonguldak-ta-iki-otizmli-ogrenciyi-yaralayan-cocuk-gelisimcisine-para-cezasi-3937623",
       "source": "Habertürk",
       "published_at": "2026-12-24T16:33:52Z"
-    },
-    {
-      "title": "Beşiktaş'ın 11'i belli oldu!",
-      "link": "https://www.haberturk.com/spor/besiktas-eskisehirspor-maci-ne-zaman-saat-kacta-hangi-kanalda-canli-yayinlanacak-ziraat-turkiye-kupasi-3937419",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T16:28:57Z"
-    },
-    {
-      "title": "Türkiye'nin 'Made in EU' yol haritası",
-      "link": "https://www.haberturk.com/ekonomi/bakan-kacir-turkiye-nin-otomotiv-sektorunun-made-in-eu-ya-hazir-oldugunu-bildirdi-3937599",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T16:27:36Z"
-    },
-    {
-      "title": "138 yıllık gümrük binasını lüks otele dönüştürdüler",
-      "link": "https://www.sozcu.com.tr/138-yillik-gumruk-binasini-luks-otele-donusturduler-p393426",
-      "source": "Sözcü",
-      "published_at": "2026-12-24T16:26:58Z"
-    },
-    {
-      "title": "\"Her türlü saldırıya karşılık vereceğiz\"",
-      "link": "https://www.haberturk.com/dunya/iran-her-turlu-saldiriya-karsilik-verecegiz-3937622",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T16:18:30Z"
-    },
-    {
-      "title": "19 yıllık kayıp dosyasında cinayet kararı! Eski öğrencisine 18 yıl hapis",
-      "link": "https://www.sozcu.com.tr/19-yillik-kayip-dosyasinda-cinayet-karari-eski-ogrencisine-18-yil-hapis-p393418",
-      "source": "Sözcü",
-      "published_at": "2026-12-24T16:10:36Z"
-    },
-    {
-      "title": "Antalya'da dereye düşen 10 yaşındaki Murat'tan acı haber",
-      "link": "https://www.trthaber.com/haber/turkiye/antalyada-dereye-dusen-10-yasindaki-murattan-aci-haber-967795.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-24T16:09:00Z"
-    },
-    {
-      "title": "Fenerbahçe'de istifa KAP'a bildirildi",
-      "link": "https://www.sozcu.com.tr/fenerbahce-de-istifa-kap-a-bildirildi-p393419",
-      "source": "Sözcü",
-      "published_at": "2026-12-24T15:53:39Z"
-    },
-    {
-      "title": "Katil İsrail'in yakıt girişini engellediği Gazze'deki Rantisi Hastanesi'nde 12 çocuk ölüm riskiyle karşı karşıya",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israilin-yakit-girisini-engelledigi-gazzedeki-rantisi-hastanesinde-12-cocuk-olum-riskiyle-karsi-karsiya-967794.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-24T15:47:00Z"
-    },
-    {
-      "title": "İstanbul'da trafik kilitlendi! Yoğunluk yüzde 87'ye ulaştı",
-      "link": "https://www.sozcu.com.tr/istanbul-trafik-yogunlugu-24-aralik-2026-p393417",
-      "source": "Sözcü",
-      "published_at": "2026-12-24T15:45:47Z"
-    },
-    {
-      "title": "Kralların sıra dışı koleksiyonları ortaya çıktı: Köpeğe bile zırh yaptırmışlar",
-      "link": "https://www.sozcu.com.tr/krallarin-sira-disi-koleksiyonlari-ortaya-cikti-kopege-bile-zirh-yaptirmislar-p393416",
-      "source": "Sözcü",
-      "published_at": "2026-12-24T15:42:14Z"
-    },
-    {
-      "title": "Muradiye’de hasarlı minare vinçle yıkıldı",
-      "link": "https://www.haberturk.com/gundem/muradiye-de-depremde-hasar-goren-minare-vincle-yikildi-3937621",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T15:38:58Z"
-    },
-    {
-      "title": "Yakıt deposunda ele geçirildi: 4 gözaltı",
-      "link": "https://www.haberturk.com/gundem/yakit-deposunda-sivi-metamfetamin-ele-gecirildi-4-gozalti-3937620",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T15:35:08Z"
-    },
-    {
-      "title": "Edremit'te muhtar, zeytinlikte ölü bulundu",
-      "link": "https://www.haberturk.com/gundem/edremit-te-muhtar-zeytinlikte-basindan-vurulmus-halde-bulundu-3937619",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T15:30:17Z"
     }
   ]
 }
