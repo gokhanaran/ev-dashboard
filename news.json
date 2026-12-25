@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:09:30.949302Z",
+  "generated_at": "2026-12-25T23:34:47.299739Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "18 yaşındaki Sıla kamyonetin çarpmasıyla hayatını kaybetti",
+      "link": "https://www.sozcu.com.tr/18-yasindaki-sila-kamyonetin-carpmasiyla-hayatini-kaybetti-p393736",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T23:32:07Z"
+    },
     {
       "title": "11 ilde suç örgütü operasyonu: 24 tutuklama",
       "link": "https://www.haberturk.com/gundem/ankara-merkezli-suc-orgutu-operasyonu-24-tutuklama-3937921",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/bahcelievler-de-100-cocuga-daha-bisiklet-hediye-edildi-3937871",
       "source": "Habertürk",
       "published_at": "2026-12-25T14:57:05Z"
-    },
-    {
-      "title": "Kürşad Zorlu: KAAN Türk milletinin aklının gök kubbedeki zaferi olmuştur",
-      "link": "https://www.trthaber.com/haber/turk-dunyasi/kursad-zorlu-kaan-turk-milletinin-aklinin-gok-kubbedeki-zaferi-olmustur-967904.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-25T14:57:00Z"
     }
   ]
 }
