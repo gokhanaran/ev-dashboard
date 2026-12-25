@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T10:09:07.175201Z",
+  "generated_at": "2026-12-25T10:14:09.700648Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "İmamoğlu'nun diploma davası 29 Ocak'a ertelendi",
+      "link": "https://www.sozcu.com.tr/imamoglu-nun-diploma-davasi-29-ocak-a-ertelendi-p393640",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T10:10:18Z"
+    },
     {
       "title": "Taylor tartışmalı pozisyonları açıkladı",
       "link": "https://www.haberturk.com/spor/anthony-taylor-super-lig-in-16-haftasindaki-tartismali-pozisyonlari-tek-tek-acikladi-besiktas-fenerbahce-ve-galatasaray-3937783",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/bilgi/cay-demlerken-yapilan-en-yaygin-hatalar-neler-3937604",
       "source": "Habertürk",
       "published_at": "2026-12-25T07:43:08Z"
-    },
-    {
-      "title": "Covid geri mi geldi? DSÖ'den vaka artışı açıklaması",
-      "link": "https://www.haberturk.com/bilgi/foto/covid-geri-mi-geldi-koronavirus-salgini-mi-basliyor-dso-den-vaka-artisi-ve-yeni-varyant-aciklamasi-3937457",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T07:42:56Z"
     }
   ]
 }
