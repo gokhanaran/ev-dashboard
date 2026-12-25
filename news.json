@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:56:47.943690Z",
+  "generated_at": "2026-12-25T03:11:58.930311Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Altın ve gümüşte 30 Aralık'a dikkat!",
+      "link": "https://www.sozcu.com.tr/altin-ve-gumuste-30-aralik-a-dikkat-p393490",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T03:09:00Z"
+    },
     {
       "title": "İzmir açıklarında 40 düzensiz göçmen yakalandı",
       "link": "https://www.trthaber.com/haber/turkiye/izmir-aciklarinda-40-duzensiz-gocmen-yakalandi-967823.html",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-made-in-eu-konusunda-ortak-calismalarimizi-surduruyoruz-967796.html",
       "source": "TRT Haber",
       "published_at": "2026-12-24T16:41:00Z"
-    },
-    {
-      "title": "İki öğrenciyi yaraladı, para cezası aldı",
-      "link": "https://www.haberturk.com/gundem/zonguldak-ta-iki-otizmli-ogrenciyi-yaralayan-cocuk-gelisimcisine-para-cezasi-3937623",
-      "source": "Habertürk",
-      "published_at": "2026-12-24T16:33:52Z"
     }
   ]
 }
