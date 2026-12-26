@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:47:25.600529Z",
+  "generated_at": "2026-12-26T20:52:28.390466Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Beşiktaş'tan Politano hamlesi!",
+      "link": "https://www.haberturk.com/spor/foto/besiktas-tan-matteo-politano-hamlesi-3938099",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T20:47:51Z"
+    },
+    {
+      "title": "ABD'de apartman dairesinde korkunç olay: Çocuklar hayatını kaybetti",
+      "link": "https://www.sozcu.com.tr/abd-de-apartman-dairesinde-korkunc-olay-cocuklar-hayatini-kaybetti-p393928",
+      "source": "Sözcü",
+      "published_at": "2026-12-26T20:46:30Z"
+    },
     {
       "title": "Bebeğin suda çırpındığını gördü, canını hiçe sayarak denize atlayıp kurtardı",
       "link": "https://www.sozcu.com.tr/bebegin-suda-cirpindigini-gordu-canini-hice-sayarak-denize-atlayip-kurtardi-p393927",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/gundem/son-dakika-haberi-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-3937988",
       "source": "Habertürk",
       "published_at": "2026-12-26T12:13:17Z"
-    },
-    {
-      "title": "Ankara'da yarın bazı yollar trafiğe kapatılacak",
-      "link": "https://www.trthaber.com/haber/turkiye/ankarada-yarin-bazi-yollar-trafige-kapatilacak-967981.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-26T12:13:00Z"
-    },
-    {
-      "title": "Nijerya'da difteri salgını: 118 kişi öldü",
-      "link": "https://www.haberturk.com/saglik/nijerya-nin-kano-eyaletinde-difteri-nedeniyle-118-kisi-hayatini-kaybetti-3938026",
-      "source": "Habertürk",
-      "published_at": "2026-12-26T12:07:56Z"
     }
   ]
 }
