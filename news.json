@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:23:13.321777Z",
+  "generated_at": "2026-12-26T16:28:16.663737Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Türkiye'den Çad'a dayanışma mesajı",
+      "link": "https://www.haberturk.com/dunya/disisleri-bakanligi-cad-da-cok-sayida-askerin-oldugu-teror-saldirisini-kinadi-3938062",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T16:23:46Z"
+    },
+    {
+      "title": "Covid geri mi geldi? DSÖ'den vaka artışı açıklaması",
+      "link": "https://www.haberturk.com/bilgi/foto/covid-geri-mi-geldi-koronavirus-salgini-mi-basliyor-dso-den-vaka-artisi-ve-yeni-varyant-aciklamasi-3937457",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T16:23:00Z"
+    },
     {
       "title": "Van'da depremin hasar bilançosu",
       "link": "https://www.haberturk.com/ekonomi/van-da-1308-bagimsiz-bolumun-agir-hasarli-ve-yikik-oldugu-belirlendi-3938058",
@@ -740,18 +752,6 @@
     {
       "title": "Telesiyejde mahsur kalan 64 kişi kurtarıldı",
       "link": "https://www.trthaber.com/haber/turkiye/telesiyejde-mahsur-kalan-64-kisi-kurtarildi-967974.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-26T09:53:00Z"
-    },
-    {
-      "title": "Gazze'de katil İsrail saldırılarında hayatını kaybedenlerin sayısı 74 bin 982'ye yükseldi",
-      "link": "https://www.trthaber.com/haber/dunya/gazzede-katil-israil-saldirilarinda-hayatini-kaybedenlerin-sayisi-74-bin-982ye-yukseldi-967973.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-26T09:53:00Z"
-    },
-    {
-      "title": "Uludağda telesiyej arızası: 72 kişi mahsur kaldı",
-      "link": "https://www.trthaber.com/haber/turkiye/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-967974.html",
       "source": "TRT Haber",
       "published_at": "2026-12-26T09:53:00Z"
     }
