@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T23:34:47.299739Z",
+  "generated_at": "2026-12-26T02:49:57.224446Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 10
+      "items": 12
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
+      "link": "https://www.sozcu.com.tr/hurmuz-de-sicak-saatler-4-tankerde-patlama-p393747",
+      "source": "Sözcü",
+      "published_at": "2026-12-26T00:57:22Z"
+    },
+    {
+      "title": "Kahramanmaraş'ta iki otomobil çarpıştı: 7 yaralı",
+      "link": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-iki-otomobil-carpisti-7-yarali-967942.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-26T00:54:00Z"
+    },
+    {
+      "title": "Endonezya 5,5 büyüklüğünde depremle sarsıldı",
+      "link": "https://www.sozcu.com.tr/endonezya-5-5-buyuklugunde-depremle-sarsildi-p393752",
+      "source": "Sözcü",
+      "published_at": "2026-12-26T00:53:32Z"
+    },
+    {
+      "title": "Endonezya'da 5,5 büyüklüğünde deprem",
+      "link": "https://www.haberturk.com/dunya/endonezya-da-5-5-buyuklugunde-deprem-3937925",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T00:33:04Z"
+    },
+    {
+      "title": "Taşıdığı otomobil yola düştü",
+      "link": "https://www.haberturk.com/gundem/kurtaricidaki-otomobil-yola-dustu-fark-etmeyen-surucu-yoluna-devam-etti-3937922",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T00:10:27Z"
+    },
+    {
+      "title": "Bu kez difteri hortladı: 118 kişi hayatını kaybetti",
+      "link": "https://www.sozcu.com.tr/bu-kez-difteri-hortladi-118-kisi-hayatini-kaybetti-p393751",
+      "source": "Sözcü",
+      "published_at": "2026-12-25T23:40:35Z"
+    },
     {
       "title": "18 yaşındaki Sıla kamyonetin çarpmasıyla hayatını kaybetti",
       "link": "https://www.sozcu.com.tr/18-yasindaki-sila-kamyonetin-carpmasiyla-hayatini-kaybetti-p393736",
@@ -82,12 +118,6 @@
       "link": "https://www.sozcu.com.tr/ak-partili-nazim-elmas-trafik-kazasi-gecirdi-p393748",
       "source": "Sözcü",
       "published_at": "2026-12-25T22:29:10Z"
-    },
-    {
-      "title": "Hürmüz'de sıcak saatler: 4 tankerde patlama",
-      "link": "https://www.sozcu.com.tr/hurmuz-de-sicak-saatler-4-tankerde-patlama-p393747",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T22:25:00Z"
     },
     {
       "title": "Soba faciası: 4 kişilik aile ölü bulundu",
@@ -724,36 +754,6 @@
       "link": "https://www.haberturk.com/yasam/yasam-savasi-veren-civcivi-isitip-suni-teneffusle-sagligina-kavusturdu-3937858",
       "source": "Habertürk",
       "published_at": "2026-12-25T15:07:01Z"
-    },
-    {
-      "title": "Televizyon izlemede 4 yılın rekoru",
-      "link": "https://www.haberturk.com/gundem/televizyon-izleme-surelerinde-kasim-ayinda-son-dort-yilin-zirvesi-goruldu-3937873",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T15:05:58Z"
-    },
-    {
-      "title": "Samsun'da eski fuar alanındaki salonlar kaldırılacak",
-      "link": "https://www.haberturk.com/gundem/samsun-da-eski-fuar-alanindaki-dugun-salonlari-kaldirilacak-3937872",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T15:01:00Z"
-    },
-    {
-      "title": "\"Anne-kız günü yaptık\"",
-      "link": "https://www.haberturk.com/magazin/ebru-salli-anne-kiz-gunu-yaptik-3937863",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T15:00:34Z"
-    },
-    {
-      "title": "Galatasaray'ın yıldızı babasıyla davalık oldu: Peş peşe açıklamalar",
-      "link": "https://www.sozcu.com.tr/galatasaray-in-yildizi-babasiyla-davalik-oldu-pes-pese-aciklamalar-p393713",
-      "source": "Sözcü",
-      "published_at": "2026-12-25T15:00:07Z"
-    },
-    {
-      "title": "Bahçelievler'de 100 çocuğa daha bisiklet",
-      "link": "https://www.haberturk.com/gundem/bahcelievler-de-100-cocuga-daha-bisiklet-hediye-edildi-3937871",
-      "source": "Habertürk",
-      "published_at": "2026-12-25T14:57:05Z"
     }
   ]
 }
