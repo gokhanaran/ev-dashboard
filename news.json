@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:47:16.080382Z",
+  "generated_at": "2026-12-26T09:52:20.087437Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 15
+      "items": 16
     },
     {
       "source": "Sözcü",
@@ -36,10 +36,46 @@
   ],
   "items": [
     {
+      "title": "Başhekim görevden alındı: Lokma dağıtıp kutlama yaptılar",
+      "link": "https://www.sozcu.com.tr/bashekim-gorevden-alindi-lokma-dagitip-kutlama-yaptilar-p393821",
+      "source": "Sözcü",
+      "published_at": "2026-12-26T09:50:18Z"
+    },
+    {
+      "title": "Kadroda düşünülmüyordu: Galatasaray’a piyango vurdu",
+      "link": "https://www.sozcu.com.tr/kadroda-dusunulmuyordu-galatasaray-a-piyango-vurdu-p393835",
+      "source": "Sözcü",
+      "published_at": "2026-12-26T09:49:43Z"
+    },
+    {
+      "title": "Son dakika... Uludağ'da 72 kişi telesiyejde mahsur kaldı",
+      "link": "https://www.sozcu.com.tr/son-dakika-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-p393834",
+      "source": "Sözcü",
+      "published_at": "2026-12-26T09:49:41Z"
+    },
+    {
       "title": "16 maçta 15 gol: Fenerbahçe, Portekizli yıldız için devlerle yarışıyor",
       "link": "https://www.sozcu.com.tr/16-macta-15-gol-fenerbahce-portekizli-yildiz-icin-devlerle-yarisiyor-p393833",
       "source": "Sözcü",
       "published_at": "2026-12-26T09:46:25Z"
+    },
+    {
+      "title": "Uludağ'da 72 kişi telesiyejde mahsur kaldı",
+      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-3937988",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T09:45:36Z"
+    },
+    {
+      "title": "Milli hızlı tren testleri geçti",
+      "link": "https://www.haberturk.com/ekonomi/saatte-225-kilometre-hiz-yapacak-milli-hizli-tren-testleri-gecti-3937985",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T09:45:01Z"
+    },
+    {
+      "title": "Tarım sayımı sonuçlarının 29 Aralık'ta açıklanması bekleniyor",
+      "link": "https://www.haberturk.com/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclarinin-29-aralik-ta-aciklanmasi-bekleniyor-3937986",
+      "source": "Habertürk",
+      "published_at": "2026-12-26T09:44:37Z"
     },
     {
       "title": "İstanbul Havalimanı'nda yılda 110120 bin eşya unutuluyor",
@@ -718,42 +754,6 @@
       "link": "https://www.sozcu.com.tr/564-okul-kapatildi-milyonlarca-vaka-bildirildi-yeni-pandemi-mi-geliyor-turkiye-de-son-durum-p393770",
       "source": "Sözcü",
       "published_at": "2026-12-26T05:58:31Z"
-    },
-    {
-      "title": "Patili dostuna veda etti",
-      "link": "https://www.haberturk.com/magazin/pinar-altug-patili-dostu-mini-ye-veda-etti-3937909",
-      "source": "Habertürk",
-      "published_at": "2026-12-26T05:53:08Z"
-    },
-    {
-      "title": "Apartmanda oturanların çoğu bilmiyor: Her ay yatırılan bu paralar faiziyle geri ödenecek",
-      "link": "https://www.sozcu.com.tr/apartmanda-oturanlarin-cogu-bilmiyor-her-ay-yatirilan-bu-paralar-faiziyle-geri-odenecek-p393765",
-      "source": "Sözcü",
-      "published_at": "2026-12-26T05:50:04Z"
-    },
-    {
-      "title": "İstanbul'da denizin sürpriz misafiri! Balıkçılar görünce şaşkına döndü",
-      "link": "https://www.sozcu.com.tr/istanbul-da-denizin-surpriz-misafiri-balikcilar-gorunce-saskina-dondu-p393764",
-      "source": "Sözcü",
-      "published_at": "2026-12-26T05:39:33Z"
-    },
-    {
-      "title": "Güney Kıbrıs'ta Türkçe krizi! Bir selam yetti, ortalık karıştı",
-      "link": "https://www.sozcu.com.tr/guney-kibris-ta-turkce-krizi-bir-selam-yetti-ortalik-karisti-p393762",
-      "source": "Sözcü",
-      "published_at": "2026-12-26T05:35:20Z"
-    },
-    {
-      "title": "Ekvador'da heyelan: 17 kişi hayatını kaybetti",
-      "link": "https://www.trthaber.com/haber/dunya/ekvadorda-heyelan-17-kisi-hayatini-kaybetti-967947.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-26T05:15:00Z"
-    },
-    {
-      "title": "Ankara'da 'sanal tetik' operasyonlarında 11 kişi gözaltına alındı",
-      "link": "https://www.trthaber.com/haber/turkiye/ankarada-sanal-tetik-operasyonlarinda-11-kisi-gozaltina-alindi-967946.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-26T05:01:00Z"
     }
   ]
 }
