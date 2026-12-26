@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:52:28.390466Z",
+  "generated_at": "2026-12-26T21:02:32.551186Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 16
+      "items": 7
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Jakirovic bir anda kulübeyi terk etti! Hull City maçında korkutan olay",
+      "link": "https://www.sozcu.com.tr/jakirovic-bir-anda-kulubeyi-terk-etti-hull-city-macinda-korkutan-olay-p393929",
+      "source": "Sözcü",
+      "published_at": "2026-12-26T20:58:17Z"
+    },
     {
       "title": "Beşiktaş'tan Politano hamlesi!",
       "link": "https://www.haberturk.com/spor/foto/besiktas-tan-matteo-politano-hamlesi-3938099",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/galatasaray-maciyla-ilki-yasayacak-iste-feyenoord-un-yeni-teknik-direktoru-p393865",
       "source": "Sözcü",
       "published_at": "2026-12-26T12:14:04Z"
-    },
-    {
-      "title": "Uludağ'da telesiyejde mahsur kalan 64 kişi kurtarıldı",
-      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-uludag-da-72-kisi-telesiyejde-mahsur-kaldi-3937988",
-      "source": "Habertürk",
-      "published_at": "2026-12-26T12:13:17Z"
     }
   ]
 }
