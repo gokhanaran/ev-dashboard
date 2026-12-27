@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:46:42.009030Z",
+  "generated_at": "2026-12-27T23:51:46.289507Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Trafikte aracın önünü kesip tehditler savurmuştu! Sahte polis tutuklandı",
+      "link": "https://www.haberturk.com/gundem/yol-verme-tartismasinda-kendine-polis-susu-veren-sahis-tutuklandi-3938257",
+      "source": "Habertürk",
+      "published_at": "2026-12-27T23:43:50Z"
+    },
     {
       "title": "DiazCanel: ABD'nin Küba'ya yönelik olası saldırısının hiçbir haklı gerekçesi olamaz",
       "link": "https://www.trthaber.com/haber/dunya/diaz-canel-abdnin-kubaya-yonelik-olasi-saldirisinin-hicbir-hakli-gerekcesi-olamaz-968065.html",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/galatasaray-dan-ayrilmadan-yeni-takimi-belli-oldu-yildiz-futbolcunun-defteri-kapandi-p394122",
       "source": "Sözcü",
       "published_at": "2026-12-27T14:28:47Z"
-    },
-    {
-      "title": "Oxford'dan mezun oldu",
-      "link": "https://www.haberturk.com/magazin/emma-watson-oxford-universitesi-nden-yuksek-lisans-derecesi-yapti-3938193",
-      "source": "Habertürk",
-      "published_at": "2026-12-27T14:28:32Z"
     }
   ]
 }
