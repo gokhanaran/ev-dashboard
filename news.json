@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:06:28.131179Z",
+  "generated_at": "2026-12-27T20:11:32.083060Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "İran: Hürmüz Boğazı'nın doğusunda bugüne kadar 112'den fazla gemi hasar gördü",
+      "link": "https://www.trthaber.com/haber/dunya/iran-hurmuz-bogazinin-dogusunda-bugune-kadar-112den-fazla-gemi-hasar-gordu-968058.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-27T20:06:00Z"
+    },
     {
       "title": "Yunanistan'da grip ve Covid-19 alarmı! Bir haftada 33 can kaybı",
       "link": "https://www.sozcu.com.tr/yunanistan-grip-ve-covid-19-alarmi-p394168",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/dunya/gazzedeki-aksa-sehitleri-hastanesinin-ana-jeneratoru-devre-disi-kaldi-968040.html",
       "source": "TRT Haber",
       "published_at": "2026-12-27T11:30:00Z"
-    },
-    {
-      "title": "İran, nükleer çalışmalarını eskisinden daha güçlü sürdürme mesajı verdi",
-      "link": "https://www.trthaber.com/haber/dunya/iran-nukleer-calismalarini-eskisinden-daha-guclu-surdurme-mesaji-verdi-968039.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-27T11:28:00Z"
     }
   ]
 }
