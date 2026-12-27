@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:28:00.740576Z",
+  "generated_at": "2026-12-27T00:33:04.514639Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Polonya, Rusya'ya ait İHA buldu",
+      "link": "https://www.haberturk.com/dunya/polonya-rusya-ya-ait-iha-buldu-3938106",
+      "source": "Habertürk",
+      "published_at": "2026-12-27T00:21:59Z"
+    },
     {
       "title": "İsrail'de hükümet karşıtları sokakta",
       "link": "https://www.haberturk.com/dunya/israil-de-hukumet-karsitlari-sokakta-3938105",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/spor/foto/fenerbahce-nin-yuri-alberto-icin-yaptigi-teklifin-belgesi-ortaya-cikti-3938033",
       "source": "Habertürk",
       "published_at": "2026-12-26T13:15:27Z"
-    },
-    {
-      "title": "Annesi öldü, 'Tospik' yapay kuluçka ile hayata tutundu",
-      "link": "https://www.haberturk.com/yasam/minik-tospik-kendisini-hayata-baglayan-veterinerin-en-yakin-arkadasi-oldu-3938007",
-      "source": "Habertürk",
-      "published_at": "2026-12-26T13:14:47Z"
     }
   ]
 }
