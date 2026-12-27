@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:33:04.514639Z",
+  "generated_at": "2026-12-27T00:53:16.248105Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Coinbase'de siber saldırı: Nakit varlıklar ele geçirildi",
+      "link": "https://www.sozcu.com.tr/coinbase-de-siber-saldiri-nakit-varliklar-ele-gecirildi-p393939",
+      "source": "Sözcü",
+      "published_at": "2026-12-27T00:47:08Z"
+    },
     {
       "title": "Polonya, Rusya'ya ait İHA buldu",
       "link": "https://www.haberturk.com/dunya/polonya-rusya-ya-ait-iha-buldu-3938106",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/kar-temizlemekle-gorevlendirilen-robot-pes-edip-gitti-p393868",
       "source": "Sözcü",
       "published_at": "2026-12-26T13:15:29Z"
-    },
-    {
-      "title": "F.Bahçe'nin teklifinin belgesi ortaya çıktı!",
-      "link": "https://www.haberturk.com/spor/foto/fenerbahce-nin-yuri-alberto-icin-yaptigi-teklifin-belgesi-ortaya-cikti-3938033",
-      "source": "Habertürk",
-      "published_at": "2026-12-26T13:15:27Z"
     }
   ]
 }
