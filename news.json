@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:10:26.950345Z",
+  "generated_at": "2026-12-27T15:15:31.021639Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Cumhurbaşkanı Erdoğan, milli şair Mehmet Akif Ersoy'u andı",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi-968048.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-27T15:07:00Z"
+    },
     {
       "title": "Trabzonspor'a Salah ve Fabinho müjdesi",
       "link": "https://www.sozcu.com.tr/trabzonspor-a-salah-ve-fabinho-mujdesi-p394128",
@@ -748,12 +754,6 @@
       "link": "https://www.sozcu.com.tr/uc-buyuklerin-kart-raporu-cikti-en-hircini-belli-oldu-p394034",
       "source": "Sözcü",
       "published_at": "2026-12-27T08:37:24Z"
-    },
-    {
-      "title": "44 düzensiz göçmen yakalandı",
-      "link": "https://www.haberturk.com/gundem/izmir-de-44-duzensiz-gocmen-yakalandi-3938143",
-      "source": "Habertürk",
-      "published_at": "2026-12-27T08:37:17Z"
     }
   ]
 }
