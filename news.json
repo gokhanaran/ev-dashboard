@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:27:03.064582Z",
+  "generated_at": "2026-12-28T06:32:06.787929Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,40 @@
   ],
   "items": [
     {
+      "title": "Şehirleri su baskınlarından kurtaracak dev proje için 20 hektarlık alan kazılıyor",
+      "link": "https://www.sozcu.com.tr/sehirleri-su-baskinlarindan-kurtaracak-dev-proje-icin-20-hektarlik-alan-kaziliyor-p394246",
+      "source": "Sözcü",
+      "published_at": "2026-12-28T06:29:01Z"
+    },
+    {
+      "title": "Son dakika... Van'ın Muradiye ilçesi yine sallandı!",
+      "link": "https://www.sozcu.com.tr/son-dakika-van-in-muradiye-ilcesi-yine-sallandi-p394235",
+      "source": "Sözcü",
+      "published_at": "2026-12-28T06:26:18Z"
+    },
+    {
       "title": "70 yaşındaki iş insanı karısının son isteğine dayanamadı... 32 yıllık yuvayı yıkan talep",
       "link": "https://www.sozcu.com.tr/70-yasindaki-is-insani-karisinin-son-istegine-dayanamadi-32-yillik-yuvayi-yikan-talep-p394244",
       "source": "Sözcü",
       "published_at": "2026-12-28T06:25:24Z"
+    },
+    {
+      "title": "Züber, Delly'yi satın aldı",
+      "link": "https://www.haberturk.com/ekonomi/zuber-delly-yi-satin-aldi-3938291",
+      "source": "Habertürk",
+      "published_at": "2026-12-28T06:25:07Z"
+    },
+    {
+      "title": "Küresel keyfin yeni normali",
+      "link": "https://www.haberturk.com/kesfet/2-aile-arasinda-ilk-200-e-girdi-3937819",
+      "source": "Habertürk",
+      "published_at": "2026-12-28T06:24:50Z"
+    },
+    {
+      "title": "\"Ayıp bir şey!\"",
+      "link": "https://www.haberturk.com/magazin/foto/gulsim-ali-den-hakan-mericliler-e-tepki-ayip-bir-sey-3938283",
+      "source": "Habertürk",
+      "published_at": "2026-12-28T06:23:14Z"
     },
     {
       "title": "Bakanlık genelge gönderdi: AVM'lerde cuma namazı kararı",
@@ -54,10 +84,10 @@
       "published_at": "2026-12-28T06:19:44Z"
     },
     {
-      "title": "Züber, Delly'yi satın aldı",
-      "link": "https://www.haberturk.com/ekonomi/zuber-delly-yi-satin-aldi-3938291",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T06:17:15Z"
+      "title": "ASELSAN ile TUSAŞ arasında 549 milyon dolarlık imza",
+      "link": "https://www.trthaber.com/haber/savunma/aselsan-ile-tusas-arasinda-549-milyon-dolarlik-imza-968084.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-28T06:19:00Z"
     },
     {
       "title": "Hülya Avşar ve Oktay Kaynarca'dan aşk iddialarına yanıt: “Hoşuma gitmedi değil”",
@@ -70,12 +100,6 @@
       "link": "https://www.haberturk.com/gundem/havaya-ates-acma-diyen-komsusunu-oldurdu-3938279",
       "source": "Habertürk",
       "published_at": "2026-12-28T06:15:57Z"
-    },
-    {
-      "title": "Son dakika... Van'ın Muradiye ilçesi yine sallandı!",
-      "link": "https://www.sozcu.com.tr/son-dakika-van-in-muradiye-ilcesi-yine-sallandi-p394235",
-      "source": "Sözcü",
-      "published_at": "2026-12-28T06:14:27Z"
     },
     {
       "title": "2028 seçimleri için tarih verdi! Abdulkadir Selvi kulis bilgisini açıkladı",
@@ -730,30 +754,6 @@
       "link": "https://www.trthaber.com/haber/turkiye/muglada-yaylada-mahsur-kalan-10-kisi-kurtarildi-968061.html",
       "source": "TRT Haber",
       "published_at": "2026-12-27T23:04:00Z"
-    },
-    {
-      "title": "Ege Denizi'nde peş peşe depremler!",
-      "link": "https://www.haberturk.com/gundem/ege-denizi-nde-pes-pese-depremler-3938247",
-      "source": "Habertürk",
-      "published_at": "2026-12-27T22:57:55Z"
-    },
-    {
-      "title": "Bakan Tekin'den 'ara tatil' açıklaması",
-      "link": "https://www.haberturk.com/gundem/milli-egitim-bakani-tekin-den-ara-tatil-aciklamasi-3938251",
-      "source": "Habertürk",
-      "published_at": "2026-12-27T22:35:02Z"
-    },
-    {
-      "title": "Eğitime kar engeli: 5 ilçede okullar tatil",
-      "link": "https://www.sozcu.com.tr/egitime-kar-engeli-5-ilcede-okullar-tatil-p394179",
-      "source": "Sözcü",
-      "published_at": "2026-12-27T22:22:32Z"
-    },
-    {
-      "title": "Isparta ve Konya'nın bazı ilçelerinde eğitime kar molası",
-      "link": "https://www.haberturk.com/gundem/isparta-ve-konya-nin-bazi-ilcelerinde-egitime-kar-molasi-3938222",
-      "source": "Habertürk",
-      "published_at": "2026-12-27T22:22:17Z"
     }
   ]
 }
