@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:17:03.253041Z",
+  "generated_at": "2026-12-28T00:22:07.097198Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Google'dan Gemini'ye siber güvenlik freni",
+      "link": "https://www.sozcu.com.tr/google-dan-gemini-ye-siber-guvenlik-freni-p394188",
+      "source": "Sözcü",
+      "published_at": "2026-12-28T00:20:58Z"
+    },
     {
       "title": "Muğla'da kar nedeniyle yaylada mahsur kalan 10 kişi kurtarıldı",
       "link": "https://www.sozcu.com.tr/mugla-da-kar-nedeniyle-yaylada-mahsur-kalan-10-kisi-kurtarildi-p394185",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/antalya-da-siddetli-saganak-selaleyi-andirdi-3938159",
       "source": "Habertürk",
       "published_at": "2026-12-27T14:41:44Z"
-    },
-    {
-      "title": "Ukrayna: Rusya'da balistik ve hipersonik füzeler için bileşenler üreten tesise saldırı düzenledik",
-      "link": "https://www.trthaber.com/haber/dunya/ukrayna-rusyada-balistik-ve-hipersonik-fuzeler-icin-bilesenler-ureten-tesise-saldiri-duzenledik-968047.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-27T14:34:00Z"
     }
   ]
 }
