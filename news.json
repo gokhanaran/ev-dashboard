@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:45:51.866815Z",
+  "generated_at": "2026-12-28T16:50:55.845977Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 8
+      "items": 9
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,36 @@
     }
   ],
   "items": [
+    {
+      "title": "Kendi imkanlarıyla ürettikleri denizaltı ilk kez derin sulara indi",
+      "link": "https://www.sozcu.com.tr/kendi-imkanlariyla-urettikleri-denizalti-ilk-kez-derin-sulara-indi-p394427",
+      "source": "Sözcü",
+      "published_at": "2026-12-28T16:48:07Z"
+    },
+    {
+      "title": "Dışişleri Bakanlığı'ndan Küba açıklaması",
+      "link": "https://www.sozcu.com.tr/disisleri-bakanligi-kuba-aciklamasi-p394428",
+      "source": "Sözcü",
+      "published_at": "2026-12-28T16:47:26Z"
+    },
+    {
+      "title": "AK Parti Sözcüsü Çelik: \"Savaş pandemisi sona ermeli\"",
+      "link": "https://www.haberturk.com/gundem/ak-parti-sozcusu-celik-ten-aciklamalar-3938431",
+      "source": "Habertürk",
+      "published_at": "2026-12-28T16:43:39Z"
+    },
+    {
+      "title": "\"Sahne anksiyetem var\"",
+      "link": "https://www.haberturk.com/magazin/foto/gonca-vuslateri-sahne-anksiyetem-var-3938473",
+      "source": "Habertürk",
+      "published_at": "2026-12-28T16:42:15Z"
+    },
+    {
+      "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
+      "link": "https://www.haberturk.com/dunya/abd-nin-kuba-ya-saldirisina-dunyadan-gelen-tepkiler-neler-3938411",
+      "source": "Habertürk",
+      "published_at": "2026-12-28T16:41:20Z"
+    },
     {
       "title": "Ankara'dan Küba saldırısına tepkiler",
       "link": "https://www.haberturk.com/dunya/disisleri-bakanligi-ve-tbmm-baskani-numan-kurtulmus-tan-kuba-saldirisiyla-ilgili-aciklamalar-3938472",
@@ -330,12 +360,6 @@
       "published_at": "2026-12-28T14:20:59Z"
     },
     {
-      "title": "AK Parti Sözcüsü Çelik: \"Savaş pandemisi sona ermeli\"",
-      "link": "https://www.haberturk.com/gundem/ak-parti-sozcusu-celik-ten-aciklamalar-3938431",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T14:20:22Z"
-    },
-    {
       "title": "Küba, ABD ile diplomatik ilişkilerini kestiğini duyurdu",
       "link": "https://www.trthaber.com/haber/dunya/kuba-abd-ile-diplomatik-iliskilerini-kestigini-duyurdu-968157.html",
       "source": "TRT Haber",
@@ -576,12 +600,6 @@
       "published_at": "2026-12-28T12:53:19Z"
     },
     {
-      "title": "ABD'nin Küba'ya saldırısına dünya ne tepki verdi?",
-      "link": "https://www.haberturk.com/dunya/abd-nin-kuba-ya-saldirisina-dunyadan-gelen-tepkiler-neler-3938411",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T12:51:34Z"
-    },
-    {
       "title": "21 aylık bebeği oyuncak top öldürdü",
       "link": "https://www.haberturk.com/gundem/21-aylik-bebegi-oyuncak-top-oldurdu-3938426",
       "source": "Habertürk",
@@ -736,24 +754,6 @@
       "link": "https://www.haberturk.com/gundem/sanliurfa-da-gocmen-kacakciligi-operasyonu-36-tutuklama-3938409",
       "source": "Habertürk",
       "published_at": "2026-12-28T11:57:40Z"
-    },
-    {
-      "title": "Masterchef ikinci yarı finalist kim oldu?",
-      "link": "https://www.haberturk.com/bilgi/foto/masterchef-ikinci-yari-finalist-kim-oldu-27-aralik-masterchef-te-yari-finale-yukselen-isim-aciklandi-mi-3938232",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T11:56:53Z"
-    },
-    {
-      "title": "Babaya üniformalı veda",
-      "link": "https://www.haberturk.com/gundem/bitlis-te-baskomiserin-cocuklari-uniformayla-veda-etti-3938408",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T11:52:17Z"
-    },
-    {
-      "title": "Anma töreninde miras yüzünden kavga çıktı",
-      "link": "https://www.haberturk.com/magazin/foto/brigitte-bardot-nun-anma-toreninde-miras-yuzunden-kavga-cikti-3938305",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T11:48:28Z"
     }
   ]
 }
