@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:00:19.875019Z",
+  "generated_at": "2026-12-29T01:20:28.855050Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Sağlık turizmi yönetmeliğinde değişiklik yapıldı",
+      "link": "https://www.sozcu.com.tr/saglik-turizmi-yonetmeliginde-degisiklik-yapildi-p394475",
+      "source": "Sözcü",
+      "published_at": "2026-12-29T01:15:21Z"
+    },
+    {
+      "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+      "link": "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309",
+      "source": "Habertürk",
+      "published_at": "2026-12-29T01:08:38Z"
+    },
     {
       "title": "Mehmet Uçum’dan Nabi Yağcı için başsağlığı mesajı",
       "link": "https://www.haberturk.com/gundem/mehmet-ucum-dan-nabi-yagci-icin-bassagligi-mesaji-3938520",
@@ -76,12 +88,6 @@
       "link": "https://www.sozcu.com.tr/konya-da-kamyonet-ile-minibus-carpisti-bir-olu-11-yarali-p394474",
       "source": "Sözcü",
       "published_at": "2026-12-28T23:54:01Z"
-    },
-    {
-      "title": "Trump: Küba'ya saldırı gerçekleştirdik",
-      "link": "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T23:52:38Z"
     },
     {
       "title": "İsrail ordusundan yapay zeka ve robotik hamlesi",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/magazin/demet-sagiroglu-ndan-yeni-yil-mesaji-3938465",
       "source": "Habertürk",
       "published_at": "2026-12-28T15:53:16Z"
-    },
-    {
-      "title": "Trump: Küba özgür olacak",
-      "link": "https://www.haberturk.com/dunya/son-dakika-abd-baskani-donald-trump-tan-kuba-aciklamalari-3938440",
-      "source": "Habertürk",
-      "published_at": "2026-12-28T15:46:32Z"
     }
   ]
 }
