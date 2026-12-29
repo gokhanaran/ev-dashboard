@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:53:18.370526Z",
+  "generated_at": "2026-12-29T22:58:23.265482Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,16 @@
   ],
   "items": [
     {
+      "title": "Hasta Hakları Yönetmeliğinde değişiklik",
+      "link": "https://www.haberturk.com/saglik/hasta-haklari-yonetmeliginde-degisiklik-resmi-gazete-de-3938816",
+      "source": "Habertürk",
+      "published_at": "2026-12-29T22:51:19Z"
+    },
+    {
       "title": "Johnson & Johnson'dan 5,5 milyar dolarlık dev uzlaşma",
       "link": "https://www.haberturk.com/ekonomi/johnson-johnson-in-talk-davalarinda-5-5-milyar-dolarlik-uzlasma-sureci-ilerliyor-3938815",
       "source": "Habertürk",
-      "published_at": "2026-12-29T22:43:07Z"
+      "published_at": "2026-12-29T22:45:57Z"
     },
     {
       "title": "SPK: 131 fondan 97'sinin tasfiyesi tamamlandı",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/tokat-ta-recep-yazicioglu-yonetim-modeli-reyam-tanitildi-3938747",
       "source": "Habertürk",
       "published_at": "2026-12-29T15:01:14Z"
-    },
-    {
-      "title": "AsyaPasifik ülkelerinden ABD'nin Küba'ya yönelik saldırısına tepki",
-      "link": "https://www.trthaber.com/haber/dunya/asya-pasifik-ulkelerinden-abdnin-kubaya-yonelik-saldirisina-tepki-968319.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-29T14:53:00Z"
     }
   ]
 }
