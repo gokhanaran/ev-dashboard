@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:22:01.502674Z",
+  "generated_at": "2026-12-31T01:37:11.751342Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Akaryakıtta yılın son gününde tabelalar değişti",
+      "link": "https://www.sozcu.com.tr/akaryakitta-yilin-son-gununde-tabelalar-degisti-p395058",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T01:33:05Z"
+    },
     {
       "title": "Tütün ürünlerinde ÖTV düzenlemesi: Yeni tutarlar belirlendi",
       "link": "https://www.sozcu.com.tr/tutun-urunlerinde-otv-duzenlemesi-yeni-tutarlar-belirlendi-p395057",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html",
       "source": "TRT Haber",
       "published_at": "2026-12-30T16:23:00Z"
-    },
-    {
-      "title": "14 şehirde 2 milyon metrekareden fazla alan fidanla buluşturuldu",
-      "link": "https://www.trthaber.com/haber/gundem/14-sehirde-2-milyon-metrekareden-fazla-alan-fidanla-bulusturuldu-968498.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-30T16:12:00Z"
     }
   ]
 }
