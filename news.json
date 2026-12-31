@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:26:51.993453Z",
+  "generated_at": "2026-12-31T01:11:54.392106Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "TÜBİTAK BiGG Yatırım Programı'nda 103 girişimci 'Mükemmeliyet Mührü' aldı",
+      "link": "https://www.trthaber.com/haber/bilim-teknoloji/tubitak-bigg-yatirim-programinda-103-girisimci-mukemmeliyet-muhru-aldi-968523.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T00:57:00Z"
+    },
     {
       "title": "Şirketlerin vergi istisnası sıfırlandı, stopaj süresi uzatıldı",
       "link": "https://www.sozcu.com.tr/sirketlerin-vergi-istisnasi-sifirlandi-stopaj-suresi-uzatildi-p395055",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/dunya/son-dakika-trump-ile-putinden-kritik-gorusme-3939029",
       "source": "Habertürk",
       "published_at": "2026-12-30T16:09:59Z"
-    },
-    {
-      "title": "Süper Kupa sözleri ve Trabzonspor itirafı!",
-      "link": "https://www.haberturk.com/spor/fenerbahce-de-matteo-guendouzi-den-super-kupa-sozleri-ve-trabzonspor-itirafi-3939037",
-      "source": "Habertürk",
-      "published_at": "2026-12-30T15:56:42Z"
     }
   ]
 }
