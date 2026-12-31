@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:05:46.879024Z",
+  "generated_at": "2026-12-31T22:32:28.064951Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 17
+      "items": 6
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,582 @@
     }
   ],
   "items": [
+    {
+      "title": "Türkiye 2027 yılına 'merhaba' dedi",
+      "link": "https://www.haberturk.com/gundem/turkiye-2027-yilina-merhaba-dedi-3939304",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:25:00Z"
+    },
+    {
+      "title": "150 bin TL ikramiye kazanan numaralar belli oldu",
+      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-150-bin-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-150-bin-tl-hangi-numaraya-hangi-bilete-cikti-3937996",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:12:49Z"
+    },
+    {
+      "title": "Milli Piyango 1,5 milyon TL kazanan numaralar açıklandı",
+      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-1-5-milyon-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-1-5-milyon-tl-hangi-numaraya-hangi-bilete-cikti-3937984",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:12:34Z"
+    },
+    {
+      "title": "2,5 milyon TL hangi numaraya çıktı?",
+      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-2-5-milyon-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-2-5-milyon-tl-hangi-numaraya-hangi-bilete-cikti-3937983",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:12:22Z"
+    },
+    {
+      "title": "Teselli ikramiyesi kaç bilene çıktı?",
+      "link": "https://www.haberturk.com/bilgi/foto/teselli-ikramiyesi-kac-bilene-cikar-milli-piyango-2027-yilbasi-cekilisi-bilinen-rakama-gore-teselli-ikramiyesi-3938206",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:10:57Z"
+    },
+    {
+      "title": "Milli Piyango sonuçları",
+      "link": "https://www.haberturk.com/bilgi/milli-piyango-sonuclari-2027-aciklaniyor-yilbasi-bilet-sorgulama-ekrani-haberturk-te-buyuk-ikramiye-kime-cikti-amorti-teselli-ikramiyesi-ve-tum-kazanan-numaralar-ile-sirali-tam-liste-3939278",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:10:45Z"
+    },
+    {
+      "title": "Büyük ikramiye hangi ile gitti? Sonuçlar açıklandı!",
+      "link": "https://www.haberturk.com/bilgi/foto/yilbasi-buyuk-ikramiyesi-hangi-ile-gitti-milli-piyango-2027-buyuk-ikramiye-hangi-ile-cikti-kazanan-numara-belli-oldu-mu-3937950",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:10:32Z"
+    },
+    {
+      "title": "Son 6 rakamına göre 15 bin TL ikramiye kazandıran numaralar açıklandı",
+      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-sonuclarina-gore-son-6-rakamina-gore-15-bin-tl-ikramiye-kazanan-numaralar-belli-aciklandi-mi-3939067",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:04:40Z"
+    },
+    {
+      "title": "Avrupa ülkesinde tarihi yasak: Saatler sonra başlıyor",
+      "link": "https://www.sozcu.com.tr/avrupa-ulkesinde-tarihi-yasak-saatler-sonra-basliyor-p395310",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T22:00:53Z"
+    },
+    {
+      "title": "Otoyol ve köprü geçiş ücretlerine yeni yıl düzenlemesi",
+      "link": "https://www.sozcu.com.tr/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-p395320",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T21:59:43Z"
+    },
+    {
+      "title": "11 il için kritik uyarı: Sağanak ve kar geliyor",
+      "link": "https://www.sozcu.com.tr/11-il-icin-kritik-uyarisi-saganak-ve-kar-geliyor-p395284",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T21:58:26Z"
+    },
+    {
+      "title": "Ankara'da bugün toplu taşıma ücretsiz mi?",
+      "link": "https://www.haberturk.com/bilgi/foto/ankara-da-yarin-toplu-tasima-ucretsiz-mi-1-ocak-ta-ego-otobusleri-ve-metro-bedava-mi-3938978",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:36:26Z"
+    },
+    {
+      "title": "1 Ocak bugün Migros ve Migros Jet açık mı, kaça kadar açık?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-migros-ve-migros-jet-acik-mi-kaca-kadar-acik-yilbasinda-migros-ve-migros-jet-calisiyor-mu-3938252",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:30:30Z"
+    },
+    {
+      "title": "1 Ocak eczaneler açık mı?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-eczaneler-acik-mi-yilbasinda-eczaneler-calisiyor-mu-nobetci-eczaneler-acik-mi-3938375",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:26:27Z"
+    },
+    {
+      "title": "20 yıl önce buldukları petrolü bu ay çıkarmaya başlayacaklar",
+      "link": "https://www.sozcu.com.tr/20-yil-once-bulduklari-petrolu-bu-ay-cikarmaya-baslayacaklar-p395319",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T21:23:30Z"
+    },
+    {
+      "title": "1 Ocak kargolar açık mı, kargo teslimi ve dağıtımı yapılacak mı?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-3938226",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:21:37Z"
+    },
+    {
+      "title": "Adalet Bakanı Gürlek'ten videolu yeni yıl paylaşımı",
+      "link": "https://www.haberturk.com/gundem/adalet-bakani-gurlek-ten-videolu-yeni-yil-paylasimi-3939305",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:21:28Z"
+    },
+    {
+      "title": "Türkiye 2027’ye ‘merhaba’ dedi",
+      "link": "https://www.sozcu.com.tr/turkiye-2027-ye-merhaba-dedi-p395318",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T21:21:26Z"
+    },
+    {
+      "title": "Bugün okullar açık mı?",
+      "link": "https://www.haberturk.com/bilgi/foto/bugun-okullar-acik-mi-kapali-mi-1-ocak-2027-cuma-gunu-okullar-tatil-mi-ders-var-mi-yok-mu-ve-yarim-gun-mu-3937915",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:18:38Z"
+    },
+    {
+      "title": "1 Ocak resmi tatil mi?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-resmi-tatil-mi-yilbasinda-devlet-daireleri-bankalar-ve-okullar-acik-mi-3938292",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:17:41Z"
+    },
+    {
+      "title": "En güzel yılbaşı mesajlarını sevdiklerinizle paylaşın!",
+      "link": "https://www.haberturk.com/bilgi/foto/yilbasi-mesajlari-2027-sevgiliye-ese-arkadasa-ve-dosta-gonderilecek-en-guzel-anlamli-kisa-ve-uzun-yeni-yil-mesajlari-3938036",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:15:47Z"
+    },
+    {
+      "title": "Milli Piyango'nun son 10 yıllık çekiliş karnesi",
+      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-da-en-cok-cikan-rakamlar-hangi-rakamlar-daha-sik-cikti-buyuk-ikramiye-hangi-numaralara-isabet-etti-3938215",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:14:30Z"
+    },
+    {
+      "title": "\"Güzelliklerinle gel 2027\"",
+      "link": "https://www.haberturk.com/magazin/foto/unlulerin-2027-mesajlari-3939236",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:14:25Z"
+    },
+    {
+      "title": "Soykırımcı İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
+      "link": "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T21:13:00Z"
+    },
+    {
+      "title": "Teselli ikramiyesi kaç bilene veriliyor?",
+      "link": "https://www.haberturk.com/bilgi/foto/teselli-ikramiyesi-kac-bilene-veriliyor-milli-piyango-2027-yilbasi-cekilisi-kurallari-belli-oldu-iste-teselli-ikramiyesi-kurallari-3937837",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T21:11:04Z"
+    },
+    {
+      "title": "Doğuya yapılan uçuşlar uyku düzenini iki haftaya kadar bozabiliyor",
+      "link": "https://www.trthaber.com/haber/dunya/doguya-yapilan-ucuslar-uyku-duzenini-iki-haftaya-kadar-bozabiliyor-968703.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T21:09:00Z"
+    },
+    {
+      "title": "Googlea çocukların verilerini izinsiz topladığı gerekçesiyle 1 milyar dolarlık ceza",
+      "link": "https://www.trthaber.com/haber/dunya/googlea-cocuklarin-verilerini-izinsiz-topladigi-gerekcesiyle-1-milyar-dolarlik-ceza-968702.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T21:06:00Z"
+    },
+    {
+      "title": "23 kişinin öldüğü otobüs kazasının sürücüsü tedavisinin ardından gözaltına alınacak",
+      "link": "https://www.trthaber.com/haber/gundem/23-kisinin-oldugu-otobus-kazasinin-surucusu-tedavisinin-ardindan-gozaltina-alinacak-968701.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:55:00Z"
+    },
+    {
+      "title": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
+      "link": "https://www.trthaber.com/haber/ekonomi/patent-basvurularinda-2027de-gecerli-olacak-ucretler-belirlendi-968700.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:50:00Z"
+    },
+    {
+      "title": "Bakan Kacır: COP31'de ülke sanayii için yeni kazanımların önünü açtık",
+      "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-cop31de-ulke-sanayii-icin-yeni-kazanimlarin-onunu-actik-968699.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:48:00Z"
+    },
+    {
+      "title": "BDDK, Kapital Faktoringin faaliyet iznini iptal etti",
+      "link": "https://www.trthaber.com/haber/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-968698.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:47:00Z"
+    },
+    {
+      "title": "Duran'dan '2026 faaliyetleri' paylaşımı",
+      "link": "https://www.haberturk.com/gundem/iletisim-baskani-duran-dan-2026-faaliyetleri-paylasimi-3939302",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T20:41:33Z"
+    },
+    {
+      "title": "Emekli maaşlarına ek zam için kritik takvim belli oldu",
+      "link": "https://www.trthaber.com/haber/gundem/emekli-maaslarina-ek-zam-icin-kritik-takvim-belli-oldu-968697.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:39:00Z"
+    },
+    {
+      "title": "Yollara çıkan Togg sayısı 150 bini aştı",
+      "link": "https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:38:00Z"
+    },
+    {
+      "title": "Asfaltı kırmızıya boyamaya başladılar: Sürücüler farkında olmadan yavaşlayacak",
+      "link": "https://www.sozcu.com.tr/asfalti-kirmiziya-boyamaya-basladilar-suruculer-farkinda-olmadan-yavaslayacak-p395315",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T20:37:39Z"
+    },
+    {
+      "title": "Bakan Göktaş Darülaceze'yi ziyaret etti",
+      "link": "https://www.haberturk.com/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-darulaceze-yi-ziyaret-etti-3939301",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T20:36:24Z"
+    },
+    {
+      "title": "2027 Milli Piyango yılbaşı çekiliş sonuçları belli oldu: İşte 1 milyar TL'lik büyük ikramiyeyi kazanan numara!",
+      "link": "https://www.sozcu.com.tr/milli-piyango-buyuk-ikramiyesi-hangi-ile-cikti-veya-2027-mpi-yilbasi-cekilis-sonuclari-ile-buyuk-p395229",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T20:36:17Z"
+    },
+    {
+      "title": "Milli Piyango bilet sorgulama 2027: Büyük ikramiye ve amorti numaraları belli oldu",
+      "link": "https://www.sozcu.com.tr/milli-piyango-bilet-sorgulama-2027-yilbasi-cekilisi-sonuclari-ve-kazanan-numaralar-p395291",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T20:33:12Z"
+    },
+    {
+      "title": "Katil İsrail keskin nişancıları Gazze'de 6 yaşındaki İmad'ı hedef alarak öldürdü",
+      "link": "https://www.trthaber.com/haber/dunya/katil-israil-keskin-nisancilari-gazzede-6-yasindaki-imadi-hedef-alarak-oldurdu-968694.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:24:00Z"
+    },
+    {
+      "title": "Ceylanpınar'da feci kaza: 3 kişi hayatını kaybetti, çocukların da bulunduğu 6 kişi yaralandı",
+      "link": "https://www.trthaber.com/haber/turkiye/ceylanpinarda-feci-kaza-3-kisi-hayatini-kaybetti-cocuklarin-da-bulundugu-6-kisi-yaralandi-968695.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:19:00Z"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan'ın 2026 yılı mesaisi: 9 ülkeye 11 ziyaret, 90 ikili görüşme",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdoganin-2026-yili-mesaisi-9-ulkeye-11-ziyaret-90-ikili-gorusme-968693.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:13:00Z"
+    },
+    {
+      "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
+      "link": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T20:07:00Z"
+    },
+    {
+      "title": "Erciyes'te yeni yıl öncesi 'gece kayağı'",
+      "link": "https://www.sozcu.com.tr/erciyes-te-yeni-yil-oncesi-gece-kayagi-p395313",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T20:06:24Z"
+    },
+    {
+      "title": "\"Gerçek bir aşktı\"",
+      "link": "https://www.haberturk.com/magazin/foto/emel-sayin-gercek-bir-askti-3939298",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T20:06:14Z"
+    },
+    {
+      "title": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan'dan yeni yıl mesajı",
+      "link": "https://www.sozcu.com.tr/trabzonspor-kulubu-baskani-ertugrul-dogan-dan-yeni-yil-mesaji-p395312",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T19:48:47Z"
+    },
+    {
+      "title": "Bakan Kacır: 2027 Türkiye’nin Milli Teknoloji Hamlesi’nde hızlandığı bir yıl olacak",
+      "link": "https://www.haberturk.com/ekonomi/bakan-kacir-2027-turkiye-nin-milli-teknoloji-hamlesi-nde-hizlandigi-bir-yil-olacak-3939300",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T19:47:10Z"
+    },
+    {
+      "title": "2027'de havalanıp 2026'da inecekler: 37 uçak 'zamanda geriye' gidiyor",
+      "link": "https://www.sozcu.com.tr/2027-de-havalanip-2026-da-inecekler-37-ucak-zamanda-geriye-gidiyor-p395311",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T19:46:00Z"
+    },
+    {
+      "title": "İthalat rejimi değişiklikleri Resmi Gazete'de",
+      "link": "https://www.haberturk.com/ekonomi/ithalat-rejimi-degisiklikleri-resmi-gazete-de-yayimlandi-3939297",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T19:44:04Z"
+    },
+    {
+      "title": "Ulaştırma ve altyapıda 2026 yılında 584,3 milyar liralık 148 proje tamamlandı",
+      "link": "https://www.trthaber.com/haber/gundem/ulastirma-ve-altyapida-2026-yilinda-5843-milyar-liralik-148-proje-tamamlandi-968691.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T19:41:00Z"
+    },
+    {
+      "title": "Emekli zammı için tarih belli oldu",
+      "link": "https://www.haberturk.com/ekonomi/emekli-zammi-teklifi-pazartesi-veya-sali-gunu-meclis-e-sunulacak-3939295",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T19:34:27Z"
+    },
+    {
+      "title": "İletişim Başkanı Duran: Türkiye markasını daha ileriye taşımayı sürdüreceğiz",
+      "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-markasini-daha-ileriye-tasimayi-surdurecegiz-968690.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T19:31:00Z"
+    },
+    {
+      "title": "18 yılda tamamlandı, deniz yutmaya başladı: Kralın adını taşıyan dev rota metre metre geri çekiliyor",
+      "link": "https://www.sozcu.com.tr/18-yilda-tamamlandi-deniz-yutmaya-basladi-kralin-adini-tasiyan-dev-rota-metre-metre-geri-cekiliyor-p395309",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T19:20:17Z"
+    },
+    {
+      "title": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
+      "link": "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi-968689.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T19:20:00Z"
+    },
+    {
+      "title": "Emekli maaş düzenlemesi için tarih belli oldu: Kademeli emekliliğe kapı kapandı",
+      "link": "https://www.sozcu.com.tr/emekli-maas-duzenlemesi-icin-tarih-belli-oldu-kademeli-emeklilige-kapi-kapandi-p395308",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T19:10:03Z"
+    },
+    {
+      "title": "Vicdanın sesi yarın sabah Galata Köprüsü'nden yükselecek",
+      "link": "https://www.trthaber.com/haber/gundem/vicdanin-sesi-yarin-sabah-galata-koprusunden-yukselecek-968688.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T19:09:00Z"
+    },
+    {
+      "title": "Siber saldırı alarmı: ABD’nin bir eyaletinde olağanüstü hal ilan edildi",
+      "link": "https://www.sozcu.com.tr/siber-saldiri-alarmi-abd-nin-bir-eyaletinde-olaganustu-hal-ilan-edildi-p395306",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T19:08:20Z"
+    },
+    {
+      "title": "Yılbaşı tatili kaç gün sürecek?",
+      "link": "https://www.haberturk.com/bilgi/foto/yilbasi-tatili-kac-gun-surecek-2027-yilbasi-tatili-3-gun-mu-31-aralik-yarim-gun-mu-3939294",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T19:02:14Z"
+    },
+    {
+      "title": "Fenerbahçe'den sürpriz hamle! Sarı-lacivertli yönetim rotasını İtalya'ya çevirdi",
+      "link": "https://www.sozcu.com.tr/fenerbahce-den-surpriz-hamle-sari-lacivertli-yonetim-rotasini-italya-ya-cevirdi-p395307",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T19:01:42Z"
+    },
+    {
+      "title": "Avrupa kapıyı kapattı, Rusya rotasını kuzeye çevirdi: Buzlu sularda kritik sevkiyat başladı",
+      "link": "https://www.sozcu.com.tr/avrupa-kapiyi-kapatti-rusya-rotasini-kuzeye-cevirdi-buzlu-sularda-kritik-sevkiyat-basladi-p395304",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T18:52:46Z"
+    },
+    {
+      "title": "Amerika'nın Nostradamus'u”ndan 2027 kehaneti",
+      "link": "https://www.sozcu.com.tr/amerika-nin-nostradamus-u-ndan-2027-kehaneti-p395305",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T18:50:26Z"
+    },
+    {
+      "title": "ABD'nin Virginia eyaletinde olağanüstü hal ilan edildi",
+      "link": "https://www.haberturk.com/dunya/abd-nin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-3939291",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:49:56Z"
+    },
+    {
+      "title": "Milli Piyango satılmayan bilete çıkarsa ne olur?",
+      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-satilmayan-bilete-cikarsa-ne-olur-buyuk-ikramiye-devreder-mi-yeniden-cekilis-yapilir-mi-3939290",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:49:53Z"
+    },
+    {
+      "title": "Bakan Kurum: Milat gibi adımları bir yıla sığdırdık",
+      "link": "https://www.trthaber.com/haber/gundem/bakan-kurum-milat-gibi-adimlari-bir-yila-sigdirdik-968687.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T18:47:00Z"
+    },
+    {
+      "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
+      "link": "https://www.trthaber.com/haber/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-968686.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T18:46:00Z"
+    },
+    {
+      "title": "Küba liderinden Washington'a dikkat çeken sözler",
+      "link": "https://www.sozcu.com.tr/kuba-liderinden-washington-a-dikkat-ceken-sozler-p395303",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T18:32:58Z"
+    },
+    {
+      "title": "Burak Sevinç kimdir?",
+      "link": "https://www.haberturk.com/bilgi/foto/burak-sevinc-kimdir-o-ses-turkiye-konugu-burak-sevinc-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939258",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:28:13Z"
+    },
+    {
+      "title": "Halka arzda yeni dönem",
+      "link": "https://www.trthaber.com/haber/ekonomi/halka-arzda-yeni-donem-968685.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T18:28:00Z"
+    },
+    {
+      "title": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
+      "link": "https://www.haberturk.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-3939289",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:27:33Z"
+    },
+    {
+      "title": "Pelin Akil kimdir?",
+      "link": "https://www.haberturk.com/bilgi/foto/pelin-akil-kimdir-o-ses-turkiye-konugu-pelin-akil-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939252",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:27:02Z"
+    },
+    {
+      "title": "O Ses Türkiye konuğu Mert Fırat kimdir?",
+      "link": "https://www.haberturk.com/bilgi/foto/mert-firat-kimdir-o-ses-turkiye-konugu-mert-firat-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939231",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:26:15Z"
+    },
+    {
+      "title": "Türkiye ile Ukrayna arasında imzalanan STA mevzuata yansıtıldı",
+      "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-arasinda-imzalanan-sta-mevzuata-yansitildi-968684.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T18:26:00Z"
+    },
+    {
+      "title": "O Ses Türkiye konuğu Toygan Avanoğlu kimdir?",
+      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-toygan-avanoglu-kimdir-toygan-avanoglu-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939222",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:25:55Z"
+    },
+    {
+      "title": "İki otomobil şarampole yuvarlandı: 2 can kaybı",
+      "link": "https://www.haberturk.com/gundem/ceylanpinar-da-uc-otomobilin-carpistigi-kazada-2-kisi-oldu-7-kisi-yaralandi-3939288",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:25:06Z"
+    },
+    {
+      "title": "O Ses Türkiye konuğu Büşra Develi kimdir?",
+      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-busra-develi-kimdir-busra-develi-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939196",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:25:01Z"
+    },
+    {
+      "title": "O Ses Türkiye konuğu Ekin Koç kimdir?",
+      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-ekin-koc-kimdir-ekin-koc-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939163",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:24:15Z"
+    },
+    {
+      "title": "O Ses Türkiye konuğu Devrim Özkan kimdir?",
+      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-devrim-ozkan-kimdir-devrim-ozkan-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939155",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T18:23:21Z"
+    },
+    {
+      "title": "Serdal Adalı: '2027'de Beşiktaşlıları güzel günler bekliyor'",
+      "link": "https://www.sozcu.com.tr/serdal-adali-2027-de-besiktaslilari-guzel-gunler-bekliyor-p395301",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T18:21:55Z"
+    },
+    {
+      "title": "Engellilerin yararlandığı vergi indirimleri artırıldı",
+      "link": "https://www.trthaber.com/haber/ekonomi/engellilerin-yararlandigi-vergi-indirimleri-artirildi-968683.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T18:21:00Z"
+    },
+    {
+      "title": "2027'nin gelir vergisi dilimleri belli oldu",
+      "link": "https://www.trthaber.com/haber/ekonomi/2027nin-gelir-vergisi-dilimleri-belli-oldu-968682.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T18:17:00Z"
+    },
+    {
+      "title": "Trump'tan dikkat çeken Doğu Akdeniz hamlesi",
+      "link": "https://www.sozcu.com.tr/trump-tan-dikkat-ceken-dogu-akdeniz-hamlesi-p395299",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T18:10:28Z"
+    },
+    {
+      "title": "Eski yılı böyle yakıyorlar",
+      "link": "https://www.haberturk.com/dunya/yuz-yili-askin-monigotes-geleneginde-dev-figurler-gece-yarisi-yakiliyor-3939284",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T17:56:56Z"
+    },
+    {
+      "title": "Bütçe Kanunu Resmi Gazete'de",
+      "link": "https://www.haberturk.com/ekonomi/butce-kanunu-resmi-gazete-de-yayimlandi-3939285",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T17:50:44Z"
+    },
+    {
+      "title": "Baba Vanga'nın 2027 kehanetinde 4 burcun yüzü gülecek, 1 burç için zor bir yıl başlayacak",
+      "link": "https://www.sozcu.com.tr/baba-vanga-nin-2027-kehanetinde-4-burcun-yuzu-gulecek-1-burc-icin-zor-bir-yil-baslayacak-p395259",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T17:49:46Z"
+    },
+    {
+      "title": "Bakan Bayraktar: Gabar’da üretim rekor seviyeye çıktı",
+      "link": "https://www.sozcu.com.tr/bakan-bayraktar-gabar-da-uretim-rekor-seviyeye-cikti-p395297",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T17:46:06Z"
+    },
+    {
+      "title": "Küba lideri DiazCanel tehditler ve tehlikelerin sona ermediği uyarısında bulundu",
+      "link": "https://www.trthaber.com/haber/dunya/kuba-lideri-diaz-canel-tehditler-ve-tehlikelerin-sona-ermedigi-uyarisinda-bulundu-968681.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T17:44:00Z"
+    },
+    {
+      "title": "Uraz Kaygılaroğlu'ndan 'Kurtlar Vadisi' açıklaması: \"Hayallerim gerçekleşti\"",
+      "link": "https://www.sozcu.com.tr/uraz-kaygilaroglu-ndan-kurtlar-vadisi-aciklamasi-hayallerim-gerceklesti-p395296",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T17:43:45Z"
+    },
+    {
+      "title": "Doğaya bırakılan 36 yaban kedisi 100 yıl sonra bir ilki başardı",
+      "link": "https://www.sozcu.com.tr/dogaya-birakilan-36-yaban-kedisi-100-yil-sonra-bir-ilki-basardi-p395295",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T17:43:25Z"
+    },
+    {
+      "title": "İran Devrim Muhafızları: Hürmüz Boğazı'nda gün içinde 4 petrol tankerinde patlama meydana geldi",
+      "link": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-hurmuz-bogazinda-gun-icinde-4-petrol-tankerinde-patlama-meydana-geldi-968680.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T17:42:00Z"
+    },
+    {
+      "title": "KDV uygulamalarında düzenleme",
+      "link": "https://www.haberturk.com/ekonomi/genel-kdv-uygulamalarinda-duzenleme-resmi-gazete-de-3939283",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T17:41:29Z"
+    },
+    {
+      "title": "\"2026 çok zordun, çok yordun\"",
+      "link": "https://www.haberturk.com/magazin/serap-pakoz-2026-cok-zordun-cok-yordun-3939272",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T17:38:35Z"
+    },
+    {
+      "title": "EPDK'den akıllı sayaç alımlarına ilişkin düzenleme",
+      "link": "https://www.haberturk.com/ekonomi/epdk-den-akilli-sayac-alimlarina-iliskin-duzenleme-3939282",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T17:31:00Z"
+    },
+    {
+      "title": "TFF Başkanı İbrahim Hacıosmanoğlu'ndan yeni yıl mesajı",
+      "link": "https://www.sozcu.com.tr/tff-baskani-ibrahim-haciosmanoglu-ndan-yeni-yil-mesaji-p395293",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T17:22:27Z"
+    },
+    {
+      "title": "BM: Filistin topraklarını gasbeden İsrailliler, Batı Şeria'da 2026'da 2 bin 650 saldırı gerçekleştirdi",
+      "link": "https://www.trthaber.com/haber/dunya/bm-filistin-topraklarini-gasbeden-israilliler-bati-seriada-2026da-2-bin-650-saldiri-gerceklestirdi-968679.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-31T17:22:00Z"
+    },
+    {
+      "title": "Komik yeni yıl mesajları 2027",
+      "link": "https://www.haberturk.com/bilgi/foto/komik-yeni-yil-mesajlari-2027-arkadasa-sevgiliye-ve-dosta-etkileyici-gulduren-en-komik-yilbasi-tebrik-iyi-dilek-sozleri-3939279",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T17:19:28Z"
+    },
+    {
+      "title": "2026'nın en çok kazandıran yatırım aracı belli oldu",
+      "link": "https://www.sozcu.com.tr/2026-nin-en-cok-kazandiran-yatirim-araci-belli-oldu-p395292",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T17:18:22Z"
+    },
+    {
+      "title": "Resmi Gazete'de yayınlandı: Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisine yeni zam",
+      "link": "https://www.sozcu.com.tr/yurtdisi-cikis-harcina-zam-geldi-p395287",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T17:07:21Z"
+    },
     {
       "title": "ABD, 2026'da İran'la bağlantılı 475 milyon dolarlık dijital varlığa el koydu",
       "link": "https://www.trthaber.com/haber/dunya/abd-2026da-iranla-baglantili-475-milyon-dolarlik-dijital-varliga-el-koydu-968678.html",
@@ -109,7 +685,7 @@
     },
     {
       "title": "Milli sporculardan 2026'da 7027 madalya",
-      "link": "https://www.trthaber.com/haber/turkiye/milli-sporculardan-2026da-7027-madalya-968672.html",
+      "link": "https://www.trthaber.com/haber/gundem/milli-sporculardan-2026da-7027-madalya-968672.html",
       "source": "TRT Haber",
       "published_at": "2026-12-31T16:41:00Z"
     },
@@ -138,12 +714,6 @@
       "published_at": "2026-12-31T16:36:00Z"
     },
     {
-      "title": "Resmi Gazete'de yayınlandı: Yurt dışı çıkış harcı, imei kayıt ücreti, Özel İletişim Vergisine yeni zam",
-      "link": "https://www.sozcu.com.tr/yurtdisi-cikis-harcina-zam-geldi-p395287",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T16:35:20Z"
-    },
-    {
       "title": "Trump, Güney Afrika ve Ruanda'yı gümrüksüz ticaret programından çıkardı",
       "link": "https://www.trthaber.com/haber/dunya/trump-guney-afrika-ve-ruandayi-gumruksuz-ticaret-programindan-cikardi-968669.html",
       "source": "TRT Haber",
@@ -154,12 +724,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/yurt-disina-cikis-harci-ve-imei-kayit-ucretinde-yeni-tutarlar-belirlendi-968668.html",
       "source": "TRT Haber",
       "published_at": "2026-12-31T16:31:00Z"
-    },
-    {
-      "title": "\"2026 çok zordun, çok yordun\"",
-      "link": "https://www.haberturk.com/magazin/serap-pakoz-2026-cok-zordun-cok-yordun-3939272",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:30:59Z"
     },
     {
       "title": "Arap Koalisyonu: Husiler, Kızıldeniz'in güneyine serseri deniz mayını bırakmaya başladı",
@@ -190,570 +754,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/ciftcilere-286-milyon-liralik-tarimsal-destekleme-odemesi-yapilacak-968662.html",
       "source": "TRT Haber",
       "published_at": "2026-12-31T16:21:00Z"
-    },
-    {
-      "title": "Yurtdışı çıkış harcına zam geldi",
-      "link": "https://www.sozcu.com.tr/yurtdisi-cikis-harcina-zam-geldi-p395287",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T16:20:47Z"
-    },
-    {
-      "title": "Ünlü çift Rize tatilinde",
-      "link": "https://www.haberturk.com/magazin/foto/pinar-deniz-ve-kaan-yildirim-rize-tatilinde-3939260",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:20:10Z"
-    },
-    {
-      "title": "Gazze'de İsrail soykırımında 2 bin 700'den fazla Filistinli aile tamamen yok oldu, 63 bin çocuk yetim kaldı",
-      "link": "https://www.trthaber.com/haber/dunya/gazzede-israil-soykiriminda-2-bin-700den-fazla-filistinli-aile-tamamen-yok-oldu-63-bin-cocuk-yetim-kaldi-968663.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T16:20:00Z"
-    },
-    {
-      "title": "Sahibi almaya gelmeyince harekete geçtiler: Dev tankeri kaldırıp faturayı gönderecekler",
-      "link": "https://www.sozcu.com.tr/sahibi-almaya-gelmeyince-harekete-gectiler-dev-tankeri-kaldirip-faturayi-gonderecekler-p395286",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T16:19:39Z"
-    },
-    {
-      "title": "Kahramanmaraş'ta toptancılar halinde depo yangını",
-      "link": "https://www.trthaber.com/haber/turkiye/kahramanmarasta-toptancilar-halinde-depo-yangini-968660.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T16:17:00Z"
-    },
-    {
-      "title": "Katil İsrail güçlerinin Kuneytra kırsalında çobanlara ateş açması sonucu 10 koyun telef oldu",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israil-guclerinin-kuneytra-kirsalinda-cobanlara-ates-acmasi-sonucu-10-koyun-telef-oldu-968661.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T16:16:00Z"
-    },
-    {
-      "title": "Alperen Şengün’e büyük onur! NBA’de 2026 yılının en iyisi seçildi",
-      "link": "https://www.sozcu.com.tr/alperen-sengun-e-buyuk-onur-nba-de-2026-yilinin-en-iyisi-secildi-p395285",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T16:15:11Z"
-    },
-    {
-      "title": "Sevgiliye yeni yıl mesajları 2027",
-      "link": "https://www.haberturk.com/bilgi/foto/sevgiliye-yeni-yil-mesajlari-2027-romantik-yilbasi-mesaji-kiz-arkadasa-eski-ayrilan-yeni-ve-kus-sevgiliye-nisanliya-ve-sozluye-resimli-duygusal-mutlu-yillar-sozleri-3939270",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:13:53Z"
-    },
-    {
-      "title": "Ankara'da yarın toplu taşıma ücretsiz mi?",
-      "link": "https://www.haberturk.com/bilgi/foto/ankara-da-yarin-toplu-tasima-ucretsiz-mi-1-ocak-ta-ego-otobusleri-ve-metro-bedava-mi-3938978",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:13:47Z"
-    },
-    {
-      "title": "1 Ocak yarın Migros ve Migros Jet açık mı, kaça kadar açık?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-migros-ve-migros-jet-acik-mi-kaca-kadar-acik-yilbasinda-migros-ve-migros-jet-calisiyor-mu-3938252",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:12:52Z"
-    },
-    {
-      "title": "1 Ocak yarın eczaneler açık mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-eczaneler-acik-mi-yilbasinda-eczaneler-calisiyor-mu-nobetci-eczaneler-acik-mi-3938375",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:11:54Z"
-    },
-    {
-      "title": "1 Ocak yarın kargolar açık mı, kargo teslimi ve dağıtımı yapılacak mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-3938226",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:10:50Z"
-    },
-    {
-      "title": "Yarın okullar açık mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/yarin-okullar-acik-mi-kapali-mi-1-ocak-cuma-gunu-ders-var-mi-yok-mu-3937915",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:10:02Z"
-    },
-    {
-      "title": "1 Ocak yarın resmi tatil mi?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-yarin-resmi-tatil-mi-yilbasinda-devlet-daireleri-bankalar-ve-okullar-acik-mi-3938292",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:09:29Z"
-    },
-    {
-      "title": "En güzel yılbaşı mesajlarını sevdiklerinizle paylaşın!",
-      "link": "https://www.haberturk.com/bilgi/foto/yilbasi-mesajlari-2027-sevgiliye-ese-arkadasa-ve-dosta-gonderilecek-en-guzel-anlamli-kisa-ve-uzun-yeni-yil-mesajlari-3938036",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:08:14Z"
-    },
-    {
-      "title": "Emekli ve memur maaşında 60-30-10 formülü! Refah Payı ve Ek Zamla Maaşlar Kaç TL'ye Çıkacak?",
-      "link": "https://www.sozcu.com.tr/emekli-ve-memur-maasinda-60-30-10-formulu-refah-payi-ve-ek-zamla-maaslar-kac-tl-ye-cikacak-p395283",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T16:08:13Z"
-    },
-    {
-      "title": "Milli Piyango'nun son 10 yıllık çekiliş karnesi",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-da-en-cok-cikan-rakamlar-hangi-rakamlar-daha-sik-cikti-buyuk-ikramiye-hangi-numaralara-isabet-etti-3938215",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:06:55Z"
-    },
-    {
-      "title": "11 il için kritik uyarısı: Sağanak ve kar geliyor",
-      "link": "https://www.sozcu.com.tr/11-il-icin-kritik-uyarisi-saganak-ve-kar-geliyor-p395284",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T16:06:29Z"
-    },
-    {
-      "title": "Çelik Kubbe'ye SİPER 1 takviyesi",
-      "link": "https://www.haberturk.com/ekonomi/savunma-sanayii-baskani-gorgun-siper-1-i-envantere-kazandirdik-3939271",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T16:05:05Z"
-    },
-    {
-      "title": "Son 6 rakamına göre 15 bin TL ikramiye kazandıran numaralar",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-sonuclarina-gore-son-6-rakamina-gore-15-bin-tl-ikramiye-kazanan-numaralar-belli-aciklandi-mi-3939067",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:59:32Z"
-    },
-    {
-      "title": "150 bin TL ikramiye kazanan numaralar",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-150-bin-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-150-bin-tl-hangi-numaraya-hangi-bilete-cikti-3937996",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:56:09Z"
-    },
-    {
-      "title": "En güzel yeni yıl mesajları 2027",
-      "link": "https://www.haberturk.com/bilgi/foto/yeni-yil-mesajlari-2027-yilbasi-mesaji-en-guzel-etkileyici-duygusal-kisa-uzun-ve-resimli-mutlu-yillar-kutlama-ve-tebrik-sozleri-3939268",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:48:56Z"
-    },
-    {
-      "title": "Dünya 2027'yi karşılıyor: Yeni yıl coşkusu başladı",
-      "link": "https://www.sozcu.com.tr/dunya-2027-yi-karsiliyor-yeni-yil-coskusu-basladi-p395282",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:48:10Z"
-    },
-    {
-      "title": "Teselli ikramiyesi kaç bilene çıkar?",
-      "link": "https://www.haberturk.com/bilgi/foto/teselli-ikramiyesi-kac-bilene-cikar-milli-piyango-2027-yilbasi-cekilisi-bilinen-rakama-gore-teselli-ikramiyesi-3938206",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:45:23Z"
-    },
-    {
-      "title": "Milli Piyango büyük ikramiyesi hangi ile çıktı? | 2027 MPİ yılbaşı çekiliş sonuçları ile büyük ikramiye çıkan il ve ilçe",
-      "link": "https://www.sozcu.com.tr/milli-piyango-buyuk-ikramiyesi-hangi-ile-cikti-veya-2027-mpi-yilbasi-cekilis-sonuclari-ile-buyuk-p395229",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:42:55Z"
-    },
-    {
-      "title": "Büyük ikramiye hangi ile gitti? Sonuç saatler sonra belli olacak!",
-      "link": "https://www.haberturk.com/bilgi/foto/yilbasi-buyuk-ikramiyesi-hangi-ile-gitti-milli-piyango-2027-buyuk-ikramiye-hangi-ile-cikti-kazanan-numara-belli-oldu-mu-3937950",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:42:40Z"
-    },
-    {
-      "title": "Bitlis'te 8 yeni ambulans hizmete alındı",
-      "link": "https://www.haberturk.com/gundem/bitlis-te-8-yeni-ambulans-hizmete-alindi-3939269",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:42:39Z"
-    },
-    {
-      "title": "İstanbul yılbaşında 15 bin kamerayla izleniyor",
-      "link": "https://www.haberturk.com/gundem/istanbul-yilbasinda-15-bini-askin-kamerayla-izleniyor-3939266",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:40:16Z"
-    },
-    {
-      "title": "İletişim Başkanlığı Türkiye markasını dünyaya tanıttı",
-      "link": "https://www.trthaber.com/haber/gundem/iletisim-baskanligi-turkiye-markasini-dunyaya-tanitti-968659.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:39:00Z"
-    },
-    {
-      "title": "Iğdır'da horoz dövüşü: 7 gözaltı",
-      "link": "https://www.haberturk.com/gundem/igdir-da-horoz-dovusune-jandarma-baskini-7-gozalti-3939267",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:36:27Z"
-    },
-    {
-      "title": "Bilim insanları evlerin gizli sakinlerini saydı: 2 binden fazla tür bulundu",
-      "link": "https://www.sozcu.com.tr/bilim-insanlari-evlerin-gizli-sakinlerini-saydi-2-binden-fazla-tur-bulundu-p395281",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:35:05Z"
-    },
-    {
-      "title": "Elektrikli araçtan oyuncağa 2027 yılı ithalat denetim kuralları belirlendi",
-      "link": "https://www.trthaber.com/haber/ekonomi/elektrikli-aractan-oyuncaga-2027-yili-ithalat-denetim-kurallari-belirlendi-968658.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:34:00Z"
-    },
-    {
-      "title": "Milli Piyango 2027 Yılbaşı Çekilişi canlı izleme ekranı",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-2027-yilbasi-cekilisi-canli-izle-milli-piyango-mpi-2027-cekilisi-ne-zaman-saat-kacta-hangi-kanalda-mpi-yilbasi-ozel-cekilisi-online-izle-3937779",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:28:15Z"
-    },
-    {
-      "title": "\"Aramızda büyük bir kimya var\"",
-      "link": "https://www.haberturk.com/magazin/foto/meryem-uzerli-aramizda-buyuk-bir-kimya-var-3939263",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:27:38Z"
-    },
-    {
-      "title": "Son dakika... Dışişleri Bakanlığından İsrail’in Suriye’ye yönelik saldırılarına kınama",
-      "link": "https://www.sozcu.com.tr/son-dakika-disisleri-bakanligindan-israil-in-suriye-ye-yonelik-saldirilarina-kinama-p395279",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:25:42Z"
-    },
-    {
-      "title": "Bakan Çiftçi, yılbaşında görevli personele telsizden seslendi",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-ciftci-yilbasinda-gorevli-personele-telsizden-seslendi-968656.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:25:00Z"
-    },
-    {
-      "title": "Öğretmene saldırıda 18 yıl hapis istemi",
-      "link": "https://www.haberturk.com/gundem/konya-da-ogretmeni-darbeden-sanik-hakkinda-18-yila-kadar-hapis-istendi-3939245",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:24:22Z"
-    },
-    {
-      "title": "Rusya ve Ukrayna arasında esir takası",
-      "link": "https://www.sozcu.com.tr/rusya-ve-ukrayna-arasinda-esir-takasi-p395280",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:23:46Z"
-    },
-    {
-      "title": "Batman'da çocuk ve gençler için proje",
-      "link": "https://www.haberturk.com/gundem/batman-da-cocuk-ve-gencler-icin-hayata-gecirilen-projeler-tanitildi-3939264",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:20:16Z"
-    },
-    {
-      "title": "Galatasaray, Süper Kupa hazırlıklarını sürdürdü",
-      "link": "https://www.sozcu.com.tr/galatasaray-super-kupa-hazirliklarini-surdurdu-p395278",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:17:54Z"
-    },
-    {
-      "title": "Türkiye'nin ham çelik üretimi 11 ayda 36,3 milyon tona çıktı",
-      "link": "https://www.trthaber.com/haber/ekonomi/turkiyenin-ham-celik-uretimi-11-ayda-363-milyon-tona-cikti-968654.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:16:00Z"
-    },
-    {
-      "title": "Bankacılık sektörünün mevduatı arttı",
-      "link": "https://www.trthaber.com/haber/ekonomi/bankacilik-sektorunun-mevduati-artti-968653.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:15:00Z"
-    },
-    {
-      "title": "Eyüpsultan'da 220 litre etil alkol ele geçirildi",
-      "link": "https://www.trthaber.com/haber/turkiye/eyupsultanda-220-litre-etil-alkol-ele-gecirildi-968652.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:15:00Z"
-    },
-    {
-      "title": "Günün karikatürü",
-      "link": "https://www.haberturk.com/can-baytak-karikaturleri-aralik-2026-3931539",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:13:14Z"
-    },
-    {
-      "title": "Türkiye'den İsrail'in Suriye'nin güneyindeki saldırılarına tepki",
-      "link": "https://www.trthaber.com/haber/gundem/turkiyeden-israilin-suriyenin-guneyindeki-saldirilarina-tepki-968651.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:12:00Z"
-    },
-    {
-      "title": "Trabzonspor'da ayrılık açıklandı!",
-      "link": "https://www.haberturk.com/spor/trabzonspor-umut-nayir-in-genclerbirligi-ne-transfer-oldugunu-acikladi-3939262",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:10:28Z"
-    },
-    {
-      "title": "Hayatını kaybetti",
-      "link": "https://www.haberturk.com/magazin/kenan-kavut-hayatini-kaybetti-magazin-haberleri-3799384",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:09:14Z"
-    },
-    {
-      "title": "Şehrin en yüksek binalarına doğan yuvaları kuracaklar: Nedeni güvercinler",
-      "link": "https://www.sozcu.com.tr/sehrin-en-yuksek-binalarina-dogan-yuvalari-kuracaklar-nedeni-guvercinler-p395275",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:08:47Z"
-    },
-    {
-      "title": "Rojin Kabaiş soruşturmasında 502 kişiden DNA örneği alındı",
-      "link": "https://www.sozcu.com.tr/rojin-kabais-sorusturmasinda-502-kisiden-dna-ornegi-alindi-p395276",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T15:08:35Z"
-    },
-    {
-      "title": "Birçok ürünün ithalatında gözetim düzenlemesi",
-      "link": "https://www.trthaber.com/haber/ekonomi/bircok-urunun-ithalatinda-gozetim-duzenlemesi-968650.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T15:08:00Z"
-    },
-    {
-      "title": "Bursaspor'da 3 ayrılık birden!",
-      "link": "https://www.haberturk.com/bursaspor-da-3-ayrilik-birden-3799383-spor",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:07:16Z"
-    },
-    {
-      "title": "Osman Sungur, yeniden Gençlerbirliği başkanı!",
-      "link": "https://www.haberturk.com/osman-sungur-yeniden-genclerbirligi-baskani-secildi-3799382-spor",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:06:01Z"
-    },
-    {
-      "title": "Beştepe'de güvenlik zirvesi",
-      "link": "https://www.haberturk.com/son-dakika-bestepe-de-guvenlik-zirvesi-3799381",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:03:45Z"
-    },
-    {
-      "title": "\"Cezaevine gireceği günü bekliyorum\"",
-      "link": "https://www.haberturk.com/magazin/deniz-bulutsuz-dan-ozan-guven-e-cezaevine-girecegi-gunu-bekliyorum-magazin-haberleri-3799380",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T15:01:38Z"
-    },
-    {
-      "title": "Süper Lig’de harcama limitleri açıklandı!",
-      "link": "https://www.haberturk.com/spor/tff-super-ligde-devre-arasi-harcama-limitlerini-acikladi-3939261",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:59:22Z"
-    },
-    {
-      "title": "\"İsrail’e bilgi aktarıldığı\" iddiasına yalanlama",
-      "link": "https://www.haberturk.com/israile-bilgi-aktarildigi-iddiasina-yalanlama-3799379",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:59:15Z"
-    },
-    {
-      "title": "Çelik Kubbeye SİPER takviyesi",
-      "link": "https://www.trthaber.com/haber/savunma/celik-kubbeye-siper-takviyesi-968649.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T14:58:00Z"
-    },
-    {
-      "title": "Sanat eserinin üzerine oturdu!",
-      "link": "https://www.haberturk.com/video/haber/izle/sanat-eserinin-uzerine-oturdu/884857",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:57:23Z"
-    },
-    {
-      "title": "Bodrum'da 63 çocuk aynı anda tiyatro oynadı",
-      "link": "https://www.haberturk.com/kultur-sanat/bodrum-da-63-cocuk-ayni-anda-tiyatro-oynadi-3799377",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:56:16Z"
-    },
-    {
-      "title": "Sezonu Fethiye'de açtı",
-      "link": "https://www.haberturk.com/magazin/demet-sener-sezonu-fethiye-de-acti-magazin-haberleri-3799376",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:54:48Z"
-    },
-    {
-      "title": "Burak Sevinç kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/burak-sevinc-kimdir-o-ses-turkiye-konugu-burak-sevinc-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939258",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:53:33Z"
-    },
-    {
-      "title": "MSÜ tercih sonuçları ne zaman açıklanacak?",
-      "link": "https://www.haberturk.com/msu-tercih-sonuc-tarihi-2025-msu-tercih-sonuclari-aciklandi-mi-ne-zaman-aciklanacak-3800097",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:52:36Z"
-    },
-    {
-      "title": "Trump ile Putin Orta Doğu'yu görüştü",
-      "link": "https://www.haberturk.com/son-dakika-trump-ile-putin-ortadoguyu-gorustu-3799374",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:52:14Z"
-    },
-    {
-      "title": "Trabzonspor transferi resmen duyurdu! Umut Nayir'in yeni takımı belli oldu",
-      "link": "https://www.sozcu.com.tr/trabzonspor-transferi-resmen-duyurdu-umut-nayir-in-yeni-takimi-belli-oldu-p395273",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T14:52:13Z"
-    },
-    {
-      "title": "Çorum'da 10 yeni otobüsü hizmete alındı",
-      "link": "https://www.haberturk.com/gundem/corum-belediyesi-nin-10-yeni-otobusu-hizmete-alindi-3939259",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:49:34Z"
-    },
-    {
-      "title": "2027'ye ilk merhaba",
-      "link": "https://www.haberturk.com/dunya/dunyada-yilbasi-coskusu-basladi-yeni-zelanda-2027-ye-merhaba-dedi-3939205",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:48:38Z"
-    },
-    {
-      "title": "YKS sınav giriş belgesi nasıl alınır?",
-      "link": "https://www.haberturk.com/yks-sinav-yerleri-giris-belgesi-sorgulama-ekrani-yks-sinav-giris-belgesi-nasil-nereden-alinir-3799373",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:47:24Z"
-    },
-    {
-      "title": "G.Saray'dan Bernardo Silva açıklaması!",
-      "link": "https://www.haberturk.com/galatasaray-dan-bernardo-silva-aciklamasi-3799372-spor",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:45:37Z"
-    },
-    {
-      "title": "Tatil pozlarıyla dikkat çekti",
-      "link": "https://www.haberturk.com/magazin/ipek-filiz-yazici-tatil-pozlariyla-dikkat-cekti-magazin-haberleri-3799371",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:43:48Z"
-    },
-    {
-      "title": "Süper Lig’de harcama limitleri açıklandı! Galatasaray en yakın rakibine fark attı",
-      "link": "https://www.sozcu.com.tr/super-lig-de-harcama-limitleri-aciklandi-galatasaray-en-yakin-rakibine-fark-atti-p395272",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T14:43:12Z"
-    },
-    {
-      "title": "İstanbul'da sular ne zaman gelecek?",
-      "link": "https://www.haberturk.com/istanbul-su-kesintisi-sorgulama-ekrani-15-haziran-2025-pazar-istanbul-da-sular-ne-zaman-gelecek-3799369",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:41:51Z"
-    },
-    {
-      "title": "Vali Gül, Darülaceze'yi ziyaret etti",
-      "link": "https://www.haberturk.com/gundem/istanbul-valisi-gul-darulaceze-sosyal-yasam-sehri-ni-ziyaret-etti-3939255",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:40:53Z"
-    },
-    {
-      "title": "Rusya-Ukrayna arasında esir takası",
-      "link": "https://www.haberturk.com/rusya-ile-ukrayna-arasinda-yeni-esir-takasi-gerceklesti-3799370",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:40:23Z"
-    },
-    {
-      "title": "Dilucu'nda 20 kilometrelik tır kuyruğu",
-      "link": "https://www.haberturk.com/gundem/dilucu-sinir-kapisi-nda-20-kilometrelik-tir-kuyrugu-olustu-3939257",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:39:23Z"
-    },
-    {
-      "title": "Hindistan'da çığ felaketi",
-      "link": "https://www.haberturk.com/dunya/hindistan-da-cig-felaketi-can-kaybinin-artmasindan-endise-ediliyor-3939190",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:37:37Z"
-    },
-    {
-      "title": "\"Milli formayı gururla giymek istiyorum\"",
-      "link": "https://www.haberturk.com/hidir-aytekin-milli-formayi-gururla-giymek-istiyorum-3799367-spor",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:36:17Z"
-    },
-    {
-      "title": "\"Çok para kaybettim\"",
-      "link": "https://www.haberturk.com/magazin/foto/ata-demirer-cok-para-kaybettim-3939250",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:36:13Z"
-    },
-    {
-      "title": "Trump'tan yeni yıl öncesi 168 yasaya imza",
-      "link": "https://www.haberturk.com/dunya/abd-baskani-trump-yeni-yila-girmeden-bir-dizi-yasayi-onayladi-3939256",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:35:39Z"
-    },
-    {
-      "title": "Evlerimizi 2 binden fazla canlı türüyle paylaşıyoruz",
-      "link": "https://www.trthaber.com/haber/dunya/evlerimizi-2-binden-fazla-canli-turuyle-paylasiyoruz-968648.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T14:35:00Z"
-    },
-    {
-      "title": "BEDAŞ ve AYEDAŞ açıkladı!",
-      "link": "https://www.haberturk.com/15-haziran-pazar-elektrikler-ne-zaman-gelecek-bedas-ayedas-ile-istanbul-elektrik-kesintisi-sorgulama-3799366",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:34:30Z"
-    },
-    {
-      "title": "İsrail'den Fordo nükleer tesisi vurgusu",
-      "link": "https://www.haberturk.com/israilli-diplomattan-fordo-nukleer-tesisi-vurgusu-3799362",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:31:50Z"
-    },
-    {
-      "title": "LÖSEV'den yeni yıl çağrısı",
-      "link": "https://www.haberturk.com/saglik/losev-den-yeni-yil-cagrisi-hicbir-cocugun-hayali-yarim-kalmasin-3939254",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:29:31Z"
-    },
-    {
-      "title": "Oğlunun düğünü iptal edildi",
-      "link": "https://www.haberturk.com/netanyahu-nun-oglunun-dugunu-iptal-edildi-3799361",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:28:27Z"
-    },
-    {
-      "title": "TeamSec Finance'den bono ihracı",
-      "link": "https://www.haberturk.com/ekonomi/arac-hasarlarinda-tazminat-ve-pert-satisina-duzenleme-3934108",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:28:11Z"
-    },
-    {
-      "title": "Bacacı Yatırım'da önemli atama",
-      "link": "https://www.haberturk.com/ekonomi/bacaci-yatirim-holding-de-finans-yonetimini-sektorun-deneyimli-ismi-murat-akbudak-ustlendi-3939249",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:27:08Z"
-    },
-    {
-      "title": "Pelin Akil kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/pelin-akil-kimdir-o-ses-turkiye-konugu-pelin-akil-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939252",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:27:07Z"
-    },
-    {
-      "title": "Cemil İpekçi taburcu oldu",
-      "link": "https://www.haberturk.com/magazin/cemil-ipekci-taburcu-oldu-3939248",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:25:10Z"
-    },
-    {
-      "title": "Netanyahu hükümeti: Doha saldırısının başarısızlığından ABD sorumlu",
-      "link": "https://www.trthaber.com/haber/dunya/netanyahu-hukumeti-doha-saldirisinin-basarisizligindan-abd-sorumlu-968646.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T14:25:00Z"
-    },
-    {
-      "title": "Arsenal'den 17'lik oyuncuya dev kontrat!",
-      "link": "https://www.haberturk.com/spor/arsenal-den-17-yasina-giren-max-dowman-ile-uzun-sureli-sozlesme-3939251",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:24:05Z"
-    },
-    {
-      "title": "Mehmetçiğin yeni yılını kutladı",
-      "link": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-mehmetcigin-yeni-yilini-kutladi-3939241",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:23:03Z"
-    },
-    {
-      "title": "TMO, ocakta hububat satışlarının kapsamını genişletecek",
-      "link": "https://www.trthaber.com/haber/ekonomi/tmo-ocakta-hububat-satislarinin-kapsamini-genisletecek-968645.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T14:20:00Z"
-    },
-    {
-      "title": "Fotoğrafları kaldırdı diye 12 çocuğunun annesini öldürdü iddiası!",
-      "link": "https://www.haberturk.com/gundem/fotograflari-kaldirdi-diye-12-cocugunun-annesini-oldurdu-iddiasi-3939247",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T14:19:42Z"
-    },
-    {
-      "title": "Trabzonspor Richarlison’a kavuşuyor! Türkiye’ye geliş tarihi belli oldu",
-      "link": "https://www.sozcu.com.tr/trabzonspor-richarlison-a-kavusuyor-turkiye-ye-gelis-tarihi-belli-oldu-p395271",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T14:18:15Z"
-    },
-    {
-      "title": "Filistin Devlet Başkanı Abbas: Önceliğimiz Gazze'deki acıların sona erdirilmesi",
-      "link": "https://www.trthaber.com/haber/dunya/filistin-devlet-baskani-abbas-onceligimiz-gazzedeki-acilarin-sona-erdirilmesi-968647.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T14:16:00Z"
     }
   ]
 }
