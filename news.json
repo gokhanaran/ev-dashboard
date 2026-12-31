@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:37:11.751342Z",
+  "generated_at": "2026-12-31T01:52:22.121093Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Akaryakıtta ÖTV artışına 6 aylık fren!",
+      "link": "https://www.sozcu.com.tr/akaryakitta-otv-artisina-6-aylik-fren-p395059",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T01:47:11Z"
+    },
     {
       "title": "Akaryakıtta yılın son gününde tabelalar değişti",
       "link": "https://www.sozcu.com.tr/akaryakitta-yilin-son-gununde-tabelalar-degisti-p395058",
@@ -88,6 +94,12 @@
       "link": "https://www.sozcu.com.tr/egitime-kar-engeli-tatil-kararlari-pes-pese-geldi-p395050",
       "source": "Sözcü",
       "published_at": "2026-12-30T23:23:31Z"
+    },
+    {
+      "title": "Kars'ta otomobil şarampole yuvarlandı: 3 ölü, 3 yaralı",
+      "link": "https://www.trthaber.com/haber/turkiye/karsta-otomobil-sarampole-yuvarlandi-3-olu-3-yarali-968521.html",
+      "source": "TRT Haber",
+      "published_at": "2026-12-30T23:19:00Z"
     },
     {
       "title": "Kars'ta otomobil uçuruma yuvarlandı: 3 ölü, 3 yaralı",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/dunya/arap-koalisyonu-husilerin-muhimmati-suudi-arabistan-a-dustu-3939042",
       "source": "Habertürk",
       "published_at": "2026-12-30T16:30:44Z"
-    },
-    {
-      "title": "2 milyon metrekare alan fidanla buluştu",
-      "link": "https://www.haberturk.com/gundem/bakan-kurum-acikladi-2-milyon-metrekare-alan-fidanla-bulustu-3939039",
-      "source": "Habertürk",
-      "published_at": "2026-12-30T16:27:03Z"
-    },
-    {
-      "title": "Ediz Gürel, Dünya Satranç Şampiyonası'nda ikinci oldu",
-      "link": "https://www.trthaber.com/haber/gundem/ediz-gurel-dunya-satranc-sampiyonasinda-ikinci-oldu-968499.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-30T16:23:00Z"
     }
   ]
 }
