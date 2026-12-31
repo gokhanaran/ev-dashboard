@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:42:35.210758Z",
+  "generated_at": "2026-12-31T22:47:39.192044Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "2027'ye ilk merhaba",
+      "link": "https://www.haberturk.com/dunya/dunyada-yilbasi-coskusu-basladi-yeni-zelanda-2027-ye-merhaba-dedi-3939205",
+      "source": "Habertürk",
+      "published_at": "2026-12-31T22:43:29Z"
+    },
     {
       "title": "Milli Piyango sonuçları",
       "link": "https://www.haberturk.com/bilgi/milli-piyango-sonuclari-2027-aciklaniyor-yilbasi-bilet-sorgulama-ekrani-haberturk-te-buyuk-ikramiye-kime-cikti-amorti-teselli-ikramiyesi-ve-tum-kazanan-numaralar-ile-sirali-tam-liste-3939278",
@@ -748,12 +754,6 @@
       "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-durandan-israilin-suriyedeki-saldirilarina-tepki-968664.html",
       "source": "TRT Haber",
       "published_at": "2026-12-31T16:25:00Z"
-    },
-    {
-      "title": "Çiftçilere 286 milyon liralık tarımsal destekleme ödemesi yapılacak",
-      "link": "https://www.trthaber.com/haber/ekonomi/ciftcilere-286-milyon-liralik-tarimsal-destekleme-odemesi-yapilacak-968662.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T16:21:00Z"
     }
   ]
 }
