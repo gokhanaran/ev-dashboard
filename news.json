@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:11:40.705612Z",
+  "generated_at": "2026-12-31T00:21:48.037230Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Şirketlerin vergi istisnası sıfırlandı, stopaj süresi uzatıldı",
+      "link": "https://www.sozcu.com.tr/sirketlerin-vergi-istisnasi-sifirlandi-stopaj-suresi-uzatildi-p395055",
+      "source": "Sözcü",
+      "published_at": "2026-12-31T00:17:08Z"
+    },
     {
       "title": "Adalet Bakanlığı bin hakim ve savcı yardımcısı alacak",
       "link": "https://www.haberturk.com/gundem/adalet-bakani-akin-gurlek-ten-1000-hakim-ve-savci-yardimcisi-alimina-iliskin-paylasim-3939090",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/haramidere-yasam-vadisi-nin-ikinci-etabi-hizmete-acildi-3939035",
       "source": "Habertürk",
       "published_at": "2026-12-30T15:46:12Z"
-    },
-    {
-      "title": "Bakan Fidan, Nebil Fehmi ile görüştü",
-      "link": "https://www.haberturk.com/dunya/bakan-fidan-arap-birligi-genel-sekreteri-fehmi-ile-gorustu-3939036",
-      "source": "Habertürk",
-      "published_at": "2026-12-30T15:45:25Z"
     }
   ]
 }
