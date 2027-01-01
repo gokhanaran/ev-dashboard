@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:29:31.377813Z",
+  "generated_at": "2027-01-01T21:34:34.257414Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,28 @@
   ],
   "items": [
     {
+      "title": "Rusya Ukrayna arasındaki ateşkes sona erdi",
+      "link": "https://www.sozcu.com.tr/rusya-ukrayna-arasindaki-ateskes-sona-erdi-p395556",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T21:30:52Z"
+    },
+    {
+      "title": "Resmi Gazete 29 Aralık 2026",
+      "link": "https://www.haberturk.com/bilgi/resmi-gazete-29-aralik-2026-bugunku-resmi-gazete-kararlari-nelerdir-3938514",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T21:25:01Z"
+    },
+    {
       "title": "Trabzonspor'un yeni transferi Richarlison ilk idmanına çıktı",
       "link": "https://www.sozcu.com.tr/trabzonspor-un-yeni-transferi-richarlison-ilk-idmanina-cikti-p395555",
       "source": "Sözcü",
       "published_at": "2027-01-01T21:23:56Z"
+    },
+    {
+      "title": "Ticari işlemlerde geç ödeme faizi belirlendi",
+      "link": "https://www.haberturk.com/ekonomi/tcmb-ticari-islemlerde-gec-odeme-faizini-belirledi-3939522",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T21:21:44Z"
     },
     {
       "title": "F.Bahçe'de Trabzonspor maçı mesaisi!",
@@ -736,24 +754,6 @@
       "link": "https://www.sozcu.com.tr/abd-saldirisi-sonrasi-cin-den-kuba-karari-abd-yi-rahatsiz-edecek-gelisme-p395511",
       "source": "Sözcü",
       "published_at": "2027-01-01T14:11:05Z"
-    },
-    {
-      "title": "\"Süper Kupa’yı kazanmak istiyoruz!\"",
-      "link": "https://www.haberturk.com/spor/kojo-oppong-super-kupayi-kazanmak-istiyoruz-3939453",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T14:09:23Z"
-    },
-    {
-      "title": "Filistinli alimlerden Galata Köprüsü'ndeki dayanışmaya övgü",
-      "link": "https://www.trthaber.com/haber/turkiye/filistinli-alimlerden-galata-koprusundeki-dayanismaya-ovgu-968798.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T14:02:00Z"
-    },
-    {
-      "title": "UNIFIL: Lübnan'dan kademeli çekilmeye başladık, süreci 2027 sonuna kadar tamamlayacağız",
-      "link": "https://www.trthaber.com/haber/dunya/unifil-lubnandan-kademeli-cekilmeye-basladik-sureci-2027-sonuna-kadar-tamamlayacagiz-968797.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T14:00:00Z"
     }
   ]
 }
