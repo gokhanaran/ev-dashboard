@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:44:06.303607Z",
+  "generated_at": "2027-01-01T20:54:11.092755Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -35,6 +35,12 @@
     }
   ],
   "items": [
+    {
+      "title": "Sürpriz düet",
+      "link": "https://www.haberturk.com/magazin/ata-demirer-ve-selin-gecit-ten-surpriz-duet-3939518",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T20:45:20Z"
+    },
     {
       "title": "Şoförün duyarlılığı hayat kurtardı",
       "link": "https://www.sozcu.com.tr/soforun-duyarliligi-hayat-kurtardi-p395550",
@@ -748,12 +754,6 @@
       "link": "https://www.haberturk.com/gundem/istanbul-da-silah-kacakciligi-operasyonu-145-ruhsatsiz-tabanca-ele-gecirildi-3939450",
       "source": "Habertürk",
       "published_at": "2027-01-01T13:50:24Z"
-    },
-    {
-      "title": "Katil İsrail saldırısında ailesiyle ölen Filistinli sağlıkçıdan geriye acı bir hikaye kaldı",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israil-saldirisinda-ailesiyle-olen-filistinli-saglikcidan-geriye-aci-bir-hikaye-kaldi-968795.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T13:46:00Z"
     }
   ]
 }
