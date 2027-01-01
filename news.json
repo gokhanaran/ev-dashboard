@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:29:11.333276Z",
+  "generated_at": "2027-01-01T04:34:15.254651Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,10 +36,22 @@
   ],
   "items": [
     {
+      "title": "Oğlunu kurtarmak için canını verdi",
+      "link": "https://www.haberturk.com/gundem/oglunu-kurtarmak-icin-canini-verdi-3939311",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T04:30:45Z"
+    },
+    {
       "title": "Gazze için Türkiye tek yürek! Vatandaşlar Galata Köprüsü'ne akın ediyor",
       "link": "https://www.sozcu.com.tr/gazze-icin-turkiye-tek-yurek-vatandaslar-galata-koprusu-ne-akin-ediyor-p395331",
       "source": "Sözcü",
-      "published_at": "2027-01-01T04:28:47Z"
+      "published_at": "2027-01-01T04:30:11Z"
+    },
+    {
+      "title": "Meteoroloji'den açıklama! Yağmur, lodos ve don var",
+      "link": "https://www.haberturk.com/gundem/meteoroloji-den-aciklama-yagmur-lodos-ve-don-var-3939313",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T04:27:13Z"
     },
     {
       "title": "Macron'dan veda konuşması: 10 yıllık görev süremi tarih yargılayacak",
@@ -742,18 +754,6 @@
       "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-devrim-ozkan-kimdir-devrim-ozkan-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939155",
       "source": "Habertürk",
       "published_at": "2026-12-31T18:23:21Z"
-    },
-    {
-      "title": "Serdal Adalı: '2027'de Beşiktaşlıları güzel günler bekliyor'",
-      "link": "https://www.sozcu.com.tr/serdal-adali-2027-de-besiktaslilari-guzel-gunler-bekliyor-p395301",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T18:21:55Z"
-    },
-    {
-      "title": "Engellilerin yararlandığı vergi indirimleri artırıldı",
-      "link": "https://www.trthaber.com/haber/ekonomi/engellilerin-yararlandigi-vergi-indirimleri-artirildi-968683.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T18:21:00Z"
     }
   ]
 }
