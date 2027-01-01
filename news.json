@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:34:15.254651Z",
+  "generated_at": "2027-01-01T12:24:19.314143Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 6
+      "items": 8
     },
     {
       "source": "Sözcü",
@@ -36,724 +36,724 @@
   ],
   "items": [
     {
-      "title": "Oğlunu kurtarmak için canını verdi",
-      "link": "https://www.haberturk.com/gundem/oglunu-kurtarmak-icin-canini-verdi-3939311",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T04:30:45Z"
+      "title": "Acun Ilıcalı'nın ekibinden bir ayrılık daha: 13 yıl sonra TV8'e veda etti",
+      "link": "https://www.sozcu.com.tr/acun-ilicali-nin-ekibinden-bir-ayrilik-daha-13-yil-sonra-tv8-e-veda-etti-p395480",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T12:19:19Z"
     },
     {
-      "title": "Gazze için Türkiye tek yürek! Vatandaşlar Galata Köprüsü'ne akın ediyor",
+      "title": "Gümüşte 45 yıl sonra bir ilk",
+      "link": "https://www.haberturk.com/ekonomi/gumus-yatirimcisina-kotu-haber-son-45-yilin-en-sert-kaybi-3939424",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T12:17:45Z"
+    },
+    {
+      "title": "Çeşme'de 2,85 milyonluk yılbaşı bilançosu",
+      "link": "https://www.haberturk.com/gundem/cesme-de-yilbasi-denetimlerinde-2-milyon-850-bin-tl-ceza-kesildi-3939426",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T12:16:00Z"
+    },
+    {
+      "title": "Görüntüler dehşet verici, çok sayıda ölü var: Cuma namazı kılan cemaati bombaladılar",
+      "link": "https://www.sozcu.com.tr/goruntuler-dehset-verici-cok-sayida-olu-var-cuma-namazi-kilan-cemaati-bombaladilar-p395474",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T12:15:52Z"
+    },
+    {
+      "title": "\"Kime ne yakışıyorsa onu giymeli\"",
+      "link": "https://www.haberturk.com/magazin/gulsen-kime-ne-yakisiyorsa-onu-giymeli-3939428",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T12:15:09Z"
+    },
+    {
+      "title": "Tur faciası gözyaşını sele çevirdi! Cenazeler uğurlanıyor",
+      "link": "https://www.haberturk.com/gundem/tur-faciasi-gozyasini-sele-cevirdi-cenazeler-ugurlaniyor-3939358",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T12:14:29Z"
+    },
+    {
+      "title": "Otobüs faciasında acı veda: 6 aylık evli güven çifti ayrı şehirlerde defnedildi",
+      "link": "https://www.sozcu.com.tr/erzurum-daki-faciada-hayatini-kaybeden-cift-diyarbakir-da-yan-yana-topraga-verildi-p395389",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T12:14:13Z"
+    },
+    {
+      "title": "Acun Ilıcalı'nın takımında kriz: Haber vermeden şehri terk etti",
+      "link": "https://www.sozcu.com.tr/acun-ilicali-nin-takiminda-kriz-haber-vermeden-sehri-terk-etti-p395472",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T12:12:43Z"
+    },
+    {
+      "title": "Gazze için Türkiye tek yürek! Binlerce vatandaş Galata Köprüsü'nde...",
       "link": "https://www.sozcu.com.tr/gazze-icin-turkiye-tek-yurek-vatandaslar-galata-koprusu-ne-akin-ediyor-p395331",
       "source": "Sözcü",
-      "published_at": "2027-01-01T04:30:11Z"
+      "published_at": "2027-01-01T12:11:33Z"
     },
     {
-      "title": "Meteoroloji'den açıklama! Yağmur, lodos ve don var",
-      "link": "https://www.haberturk.com/gundem/meteoroloji-den-aciklama-yagmur-lodos-ve-don-var-3939313",
+      "title": "AFAD, 2026'da izlediği deprem sayısını açıkladı",
+      "link": "https://www.haberturk.com/gundem/afad-2026-da-izledigi-deprem-sayisini-acikladi-3939423",
       "source": "Habertürk",
-      "published_at": "2027-01-01T04:27:13Z"
+      "published_at": "2027-01-01T12:11:14Z"
     },
     {
-      "title": "Macron'dan veda konuşması: 10 yıllık görev süremi tarih yargılayacak",
-      "link": "https://www.trthaber.com/haber/dunya/macrondan-veda-konusmasi-10-yillik-gorev-suremi-tarih-yargilayacak-968726.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T04:19:00Z"
-    },
-    {
-      "title": "Trump'ın saldırı emrinden günler sonra Küba ordusu Havana'daki varlığını artırdı",
-      "link": "https://www.trthaber.com/haber/dunya/trumpin-saldiri-emrinden-gunler-sonra-kuba-ordusu-havanadaki-varligini-artirdi-968725.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T04:16:00Z"
-    },
-    {
-      "title": "Galatasaray ve Fenerbahçe çok istiyordu: Yıldız futbolcunun ayağı kırıldı",
-      "link": "https://www.sozcu.com.tr/galatasaray-ve-fenerbahce-cok-istiyordu-yildiz-futbolcunun-ayagi-kirildi-p395330",
+      "title": "Emel Sayın'dan Tarık Akan itirafı: Son telefon konuşmasını anlatırken duygulandı",
+      "link": "https://www.sozcu.com.tr/emel-sayin-dan-tarik-akan-itirafi-son-telefon-konusmasini-anlatirken-duygulandi-p395477",
       "source": "Sözcü",
-      "published_at": "2027-01-01T04:14:29Z"
+      "published_at": "2027-01-01T12:10:57Z"
     },
     {
-      "title": "Anthropic'in yeni yıl kararı: Bilgisayar korsanlarını durdurmak için gerekirse yapay zeka yavaşlatılacak",
-      "link": "https://www.trthaber.com/haber/dunya/anthropicin-yeni-yil-karari-bilgisayar-korsanlarini-durdurmak-icin-gerekirse-yapay-zeka-yavaslatilacak-968724.html",
+      "title": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+      "link": "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html",
       "source": "TRT Haber",
-      "published_at": "2027-01-01T04:07:00Z"
+      "published_at": "2027-01-01T12:07:00Z"
     },
     {
-      "title": "2027'nin ilk bebekleri",
-      "link": "https://www.sozcu.com.tr/2027-nin-ilk-bebekleri-p395322",
+      "title": "Ata Demirer büyük maddi kayıp yaşadı: Nedenini açıkladı",
+      "link": "https://www.sozcu.com.tr/ata-demirer-buyuk-maddi-kayip-yasadi-nedenini-acikladi-p395473",
       "source": "Sözcü",
-      "published_at": "2027-01-01T03:57:45Z"
+      "published_at": "2027-01-01T11:59:38Z"
     },
     {
-      "title": "2,5 milyon TL hangi numaraya çıktı?",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-2-5-milyon-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-2-5-milyon-tl-hangi-numaraya-hangi-bilete-cikti-3937983",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:49:31Z"
-    },
-    {
-      "title": "Milli Piyango 1,5 milyon TL kazanan numaralar açıklandı",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-1-5-milyon-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-1-5-milyon-tl-hangi-numaraya-hangi-bilete-cikti-3937984",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:49:21Z"
-    },
-    {
-      "title": "150 bin TL ikramiye kazanan numaralar belli oldu",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-150-bin-tl-kazanan-numaralar-2027-yilbasi-cekilisinde-150-bin-tl-hangi-numaraya-hangi-bilete-cikti-3937996",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:46:14Z"
-    },
-    {
-      "title": "Son 6 rakamına göre 15 bin TL ikramiye kazandıran numaralar açıklandı",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-sonuclarina-gore-son-6-rakamina-gore-15-bin-tl-ikramiye-kazanan-numaralar-belli-aciklandi-mi-3939067",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:45:36Z"
-    },
-    {
-      "title": "Galata Köprüsü'nde düzenlenecek yürüyüşe katılacak olanlar toplanmaya başladı",
-      "link": "https://www.trthaber.com/haber/gundem/galata-koprusunde-duzenlenecek-yuruyuse-katilacak-olanlar-toplanmaya-basladi-968723.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:44:00Z"
-    },
-    {
-      "title": "Filistin için Galata Köprüsü'nde yürüyüş yapılacak",
-      "link": "https://www.haberturk.com/gundem/filistin-icin-galata-koprusu-nde-yuruyus-yapilacak-3939310",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:43:49Z"
-    },
-    {
-      "title": "En güzel yeni yıl mesajları 2027",
-      "link": "https://www.haberturk.com/bilgi/foto/yeni-yil-mesajlari-2027-yilbasi-mesaji-en-guzel-etkileyici-duygusal-kisa-uzun-ve-resimli-mutlu-yillar-kutlama-ve-tebrik-sozleri-3939268",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:43:37Z"
-    },
-    {
-      "title": "Sebzeler 60 yıl öncesine göre yarı yarıya daha az besleyici: Uzmanlar nedenini buldu",
-      "link": "https://www.trthaber.com/haber/dunya/sebzeler-60-yil-oncesine-gore-yari-yariya-daha-az-besleyici-uzmanlar-nedenini-buldu-968722.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:43:00Z"
-    },
-    {
-      "title": "Sevgiliye yeni yıl mesajları 2027",
-      "link": "https://www.haberturk.com/bilgi/foto/sevgiliye-yeni-yil-mesajlari-2027-romantik-yilbasi-mesaji-kiz-arkadasa-eski-ayrilan-yeni-ve-kus-sevgiliye-nisanliya-ve-sozluye-resimli-duygusal-mutlu-yillar-sozleri-3939270",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:42:51Z"
-    },
-    {
-      "title": "Komik yeni yıl mesajları 2027",
-      "link": "https://www.haberturk.com/bilgi/foto/komik-yeni-yil-mesajlari-2027-arkadasa-sevgiliye-ve-dosta-etkileyici-gulduren-en-komik-yilbasi-tebrik-iyi-dilek-sozleri-3939279",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:42:25Z"
-    },
-    {
-      "title": "Aşağılayıcı tuvalet molası kuralına maruz kalan çalışana 12 bin dolar tazminat",
-      "link": "https://www.trthaber.com/haber/dunya/asagilayici-tuvalet-molasi-kuralina-maruz-kalan-calisana-12-bin-dolar-tazminat-968721.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:39:00Z"
-    },
-    {
-      "title": "Ankara'da bugün toplu taşıma ücretsiz mi?",
-      "link": "https://www.haberturk.com/bilgi/foto/ankara-da-bugun-toplu-tasima-ucretsiz-mi-1-ocak-yilbasinda-ego-otobusleri-metro-ve-ankaray-bedava-mi-3938985",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:35:03Z"
-    },
-    {
-      "title": "1 milyar sterlinlik Kraliyet Donanması savaş gemisi su almaya başladı",
-      "link": "https://www.trthaber.com/haber/dunya/1-milyar-sterlinlik-kraliyet-donanmasi-savas-gemisi-su-almaya-basladi-968720.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:35:00Z"
-    },
-    {
-      "title": "1 Ocak bugün resmi tatil mi?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-resmi-tatil-mi-devlet-daireleri-acik-mi-yilbasinda-kamu-kurumlari-calisiyor-mu-3938296",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:32:43Z"
-    },
-    {
-      "title": "\"Komünist Kontrol Yasası\"nı imzaladı",
-      "link": "https://www.haberturk.com/dunya/trump-komunist-kontrol-yasasi-nin-kararnamesini-imzaladi-3939309",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:32:26Z"
-    },
-    {
-      "title": "Milli Piyango Sonuçları",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-sonuclari-belli-oldu-milli-piyango-sorgulama-ekrani-tam-ve-sirali-liste-icin-tiklayin-iste-amorti-ve-buyuk-ikramiye-cikan-numaralar-3939299",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:30:03Z"
-    },
-    {
-      "title": "İngiltere'de 18 yaş altı için ömür boyu sigara yasağı başladı",
-      "link": "https://www.trthaber.com/haber/dunya/ingilterede-18-yas-alti-icin-omur-boyu-sigara-yasagi-basladi-968719.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:30:00Z"
-    },
-    {
-      "title": "BİM 1 Ocak 2027 aktüel ürünler kataloğu: Kahve fincanları geliyor!",
-      "link": "https://www.haberturk.com/bilgi/bim-1-ocak-2027-aktuel-urunler-katalogu-kahve-fincanlari-geliyor-bim-aktuel-katalogunda-bu-hafta-neler-var-3937847",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:28:08Z"
-    },
-    {
-      "title": "Büyük ikramiye hangi ile gitti? Sonuçlar açıklandı!",
-      "link": "https://www.haberturk.com/bilgi/foto/yilbasi-buyuk-ikramiyesi-hangi-ile-gitti-milli-piyango-2027-buyuk-ikramiye-hangi-ile-cikti-kazanan-numara-belli-oldu-mu-3937950",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:27:30Z"
-    },
-    {
-      "title": "ABD ile Kanada arasındaki ticaret savaşında yeni kriz",
-      "link": "https://www.trthaber.com/haber/dunya/abd-ile-kanada-arasindaki-ticaret-savasinda-yeni-kriz-968718.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:27:00Z"
-    },
-    {
-      "title": "1 Ocak bugün Migros ve Migros Jet açık mı, kaça kadar açık?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-migros-ve-migros-jet-acik-mi-kaca-kadar-acik-1-ocak-2027-yilbasinda-migros-ve-migros-calisiyor-mu-3938253",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:23:06Z"
-    },
-    {
-      "title": "Zelenski, Ukrayna'nın 2026'da bin 200 kilometrekarelik alanda yeniden kontrolü sağladığını belirtti",
-      "link": "https://www.trthaber.com/haber/dunya/zelenski-ukraynanin-2026da-bin-200-kilometrekarelik-alanda-yeniden-kontrolu-sagladigini-belirtti-968716.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:23:00Z"
-    },
-    {
-      "title": "1 Ocak bugün eczaneler açık mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-eczaneler-acik-mi-kapali-mi-yilbasinda-eczaneler-calisiyor-mu-nobetci-eczaneler-acik-mi-3938376",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:21:33Z"
-    },
-    {
-      "title": "Trump, Soğuk Savaş döneminden kalma Komünist Kontrol Yasasının uygulanması için kararname imzaladı",
-      "link": "https://www.trthaber.com/haber/dunya/trump-soguk-savas-doneminden-kalma-komunist-kontrol-yasasinin-uygulanmasi-icin-kararname-imzaladi-968715.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:21:00Z"
-    },
-    {
-      "title": "1 Ocak bugün kargolar açık mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-3938230",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T03:20:28Z"
-    },
-    {
-      "title": "Sıcaklıklar yükseliyor, Ege'de yağış bekleniyor: Hafta sonu hava nasıl olacak?",
-      "link": "https://www.trthaber.com/haber/turkiye/sicakliklar-yukseliyor-egede-yagis-bekleniyor-hafta-sonu-hava-nasil-olacak-968717.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:17:00Z"
-    },
-    {
-      "title": "Taşınmaz satışlarında Güvenli Ödeme Sistemi başladı",
-      "link": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-basladi-968714.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T03:10:00Z"
-    },
-    {
-      "title": "Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatıldı",
-      "link": "https://www.sozcu.com.tr/gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatildi-p395329",
+      "title": "Fenerbahçe'nin yıldızı takımdan ayrılıyor: Yapılan teklifi hiç düşünmeden kabul etti",
+      "link": "https://www.sozcu.com.tr/fenerbahce-nin-yildizi-takimdan-ayriliyor-yapilan-teklifi-hic-dusunmeden-kabul-etti-p395471",
       "source": "Sözcü",
-      "published_at": "2027-01-01T02:51:23Z"
+      "published_at": "2027-01-01T11:55:13Z"
     },
     {
-      "title": "İstanbul'da Gazze yürüyüşü nedeniyle bazı yollar trafiğe kapatılacak",
-      "link": "https://www.trthaber.com/haber/turkiye/istanbulda-gazze-yuruyusu-nedeniyle-bazi-yollar-trafige-kapatilacak-968713.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T02:47:00Z"
-    },
-    {
-      "title": "Biyolojik çeşitliliği tahrip edenlere yönelik cezalar artırıldı",
-      "link": "https://www.trthaber.com/haber/cevre/biyolojik-cesitliligi-tahrip-edenlere-yonelik-cezalar-artirildi-968712.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T02:19:00Z"
-    },
-    {
-      "title": "ASELSAN 2026'da ilklere imza attı",
-      "link": "https://www.trthaber.com/haber/savunma/aselsan-2026da-ilklere-imza-atti-968711.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T02:12:00Z"
-    },
-    {
-      "title": "KOOPBİS yükümlülüklerine uymayan yöneticilere verilecek cezalar yeniden belirlendi",
-      "link": "https://www.trthaber.com/haber/ekonomi/koopbis-yukumluluklerine-uymayan-yoneticilere-verilecek-cezalar-yeniden-belirlendi-968710.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T02:09:00Z"
-    },
-    {
-      "title": "İşgalci İsrail'in kısıtlamaları Gazze'de binlerce çocuğun tedavi için yurt dışına çıkışını engelliyor",
-      "link": "https://www.trthaber.com/haber/dunya/isgalci-israilin-kisitlamalari-gazzede-binlerce-cocugun-tedavi-icin-yurt-disina-cikisini-engelliyor-968709.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T01:57:00Z"
-    },
-    {
-      "title": "En güzel yılbaşı mesajlarını sevdiklerinizle paylaşın!",
-      "link": "https://www.haberturk.com/bilgi/foto/yilbasi-mesajlari-2027-sevgiliye-ese-arkadasa-ve-dosta-gonderilecek-en-guzel-anlamli-kisa-ve-uzun-yeni-yil-mesajlari-3938036",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T01:23:23Z"
-    },
-    {
-      "title": "Milli Piyango'nun son 10 yıllık çekiliş karnesi",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-da-en-cok-cikan-rakamlar-hangi-rakamlar-daha-sik-cikti-buyuk-ikramiye-hangi-numaralara-isabet-etti-3938215",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T01:22:28Z"
-    },
-    {
-      "title": "Teselli ikramiyesi kaç bilene çıktı?",
-      "link": "https://www.haberturk.com/bilgi/foto/teselli-ikramiyesi-kac-bilene-cikar-milli-piyango-2027-yilbasi-cekilisi-bilinen-rakama-gore-teselli-ikramiyesi-3938206",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T01:14:00Z"
-    },
-    {
-      "title": "Teselli ikramiyesi kaç bilene veriliyor?",
-      "link": "https://www.haberturk.com/bilgi/foto/teselli-ikramiyesi-kac-bilene-veriliyor-milli-piyango-2027-yilbasi-cekilisi-kurallari-belli-oldu-iste-teselli-ikramiyesi-kurallari-3937837",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T01:09:11Z"
-    },
-    {
-      "title": "2027'de havalanıp 2026'da inecekler: 37 uçak 'zamanda geriye' gidiyor",
-      "link": "https://www.sozcu.com.tr/2027-de-havalanip-2026-da-inecekler-37-ucak-zamanda-geriye-gidiyor-p395311",
+      "title": "Bu köyde herkes milyoner ama kimse parasına dokunamıyor",
+      "link": "https://www.sozcu.com.tr/bu-koyde-herkes-milyoner-ama-kimse-parasina-dokunamiyor-p395469",
       "source": "Sözcü",
-      "published_at": "2027-01-01T01:01:42Z"
+      "published_at": "2027-01-01T11:53:16Z"
     },
     {
-      "title": "Avrupa ülkesinde tarihi yasak başladı",
-      "link": "https://www.sozcu.com.tr/avrupa-ulkesinde-tarihi-yasak-p395310",
+      "title": "Çocuklara sosyal medya yasağı dalgası büyüyor: İlk uygulayan AB ülkesi belli oldu",
+      "link": "https://www.sozcu.com.tr/ulkeler-pes-pese-harekete-gecti-yas-siniri-16-ya-cikti-p395402",
       "source": "Sözcü",
-      "published_at": "2027-01-01T00:56:13Z"
+      "published_at": "2027-01-01T11:52:22Z"
     },
     {
-      "title": "Köprü ve otoyol geçiş ücretlerine yeni yıl tarifesi",
-      "link": "https://www.haberturk.com/ekonomi/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-3939308",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T00:54:41Z"
-    },
-    {
-      "title": "Hudut kartalları yeni yılı eksi 25 derecede görev başında karşıladı",
-      "link": "https://www.trthaber.com/haber/gundem/hudut-kartallari-yeni-yili-eksi-25-derecede-gorev-basinda-karsiladi-968708.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-01T00:53:00Z"
-    },
-    {
-      "title": "Motorlu bisikletlere zorunlu trafik sigortası dönemi başladı",
-      "link": "https://www.sozcu.com.tr/motorlu-bisikletlere-zorunlu-trafik-sigortasi-donemi-basladi-p395325",
+      "title": "BBC'nin bilim listesinde Türkiye'den Kekova sürprizi: İlk sıraya yerleşti",
+      "link": "https://www.sozcu.com.tr/bbc-nin-bilim-listesinde-turkiye-den-kekova-surprizi-ilk-siraya-yerlesti-p395460",
       "source": "Sözcü",
-      "published_at": "2027-01-01T00:36:36Z"
+      "published_at": "2027-01-01T11:50:47Z"
     },
     {
-      "title": "Bakan Göktaş'tan Darülaceze'ye yeni yıl ziyareti",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-goktastan-darulacezeye-yeni-yil-ziyareti-968707.html",
+      "title": "AFAD, 2026'da 11 yeni deprem gözlem istasyonu kurdu",
+      "link": "https://www.trthaber.com/haber/turkiye/afad-2026da-11-yeni-deprem-gozlem-istasyonu-kurdu-968783.html",
       "source": "TRT Haber",
-      "published_at": "2027-01-01T00:31:00Z"
-    },
-    {
-      "title": "1 Ocak eczaneler açık mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-eczaneler-acik-mi-kapali-mi-yilbasinda-eczaneler-calisiyor-mu-nobetci-eczaneler-acik-mi-3938376",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T23:58:25Z"
-    },
-    {
-      "title": "1 Ocak kargolar açık mı, kargo teslimi ve dağıtımı yapılacak mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-3938230",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T23:57:48Z"
-    },
-    {
-      "title": "Bugün okullar açık mı?",
-      "link": "https://www.haberturk.com/bilgi/foto/bugun-okullar-acik-mi-kapali-mi-1-ocak-cuma-bugun-ders-yapilacak-mi-3937918",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T23:57:08Z"
-    },
-    {
-      "title": "1 Ocak resmi tatil mi?",
-      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-resmi-tatil-mi-devlet-daireleri-acik-mi-yilbasinda-kamu-kurumlari-calisiyor-mu-3938296",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T23:56:41Z"
-    },
-    {
-      "title": "2027 Milli Piyango yılbaşı çekiliş sonuçları belli oldu: İşte 1 milyar TL'lik büyük ikramiyeyi kazanan numara!",
-      "link": "https://www.sozcu.com.tr/milli-piyango-buyuk-ikramiyesi-hangi-ile-cikti-veya-2027-mpi-yilbasi-cekilis-sonuclari-ile-buyuk-p395229",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T23:55:21Z"
-    },
-    {
-      "title": "Sivas'ta 1325 litre kaçak etil alkol ele geçirildi",
-      "link": "https://www.sozcu.com.tr/sivas-ta-1325-litre-kacak-etil-alkol-ele-gecirildi-p395323",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T23:47:31Z"
-    },
-    {
-      "title": "Bakan Göktaş'tan yeni yılın ilk bebeklerine ziyaret",
-      "link": "https://www.haberturk.com/gundem/bakan-goktas-istanbul-da-yeni-yilin-ilk-bebeklerini-ziyaret-etti-3939306",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T23:46:07Z"
-    },
-    {
-      "title": "İstanbul'da yılbaşı tedbirleri aralıksız sürüyor",
-      "link": "https://www.trthaber.com/haber/turkiye/istanbulda-yilbasi-tedbirleri-araliksiz-suruyor-968706.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T23:12:00Z"
-    },
-    {
-      "title": "2027'ye ilk merhaba",
-      "link": "https://www.haberturk.com/dunya/dunyada-yilbasi-coskusu-basladi-yeni-zelanda-2027-ye-merhaba-dedi-3939205",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T22:43:29Z"
-    },
-    {
-      "title": "2027'nin ilk bebekleri dünyaya geldi",
-      "link": "https://www.trthaber.com/haber/turkiye/2027nin-ilk-bebekleri-dunyaya-geldi-968705.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T22:36:00Z"
-    },
-    {
-      "title": "Türkiye 2027 yılına 'merhaba' dedi",
-      "link": "https://www.haberturk.com/gundem/turkiye-2027-yilina-merhaba-dedi-3939304",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T22:25:00Z"
-    },
-    {
-      "title": "Antalya'da yeni yıla denizde girdiler",
-      "link": "https://www.sozcu.com.tr/antalya-da-yeni-yila-denizde-girdiler-p395321",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T22:18:41Z"
-    },
-    {
-      "title": "Avrupa ülkesinde tarihi yasak: Saatler sonra başlıyor",
-      "link": "https://www.sozcu.com.tr/avrupa-ulkesinde-tarihi-yasak-saatler-sonra-basliyor-p395310",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T22:00:53Z"
-    },
-    {
-      "title": "Otoyol ve köprü geçiş ücretlerine yeni yıl düzenlemesi",
-      "link": "https://www.sozcu.com.tr/otoyol-ve-kopru-gecis-ucretlerine-yeni-yil-duzenlemesi-p395320",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T21:59:43Z"
-    },
-    {
-      "title": "11 il için kritik uyarı: Sağanak ve kar geliyor",
-      "link": "https://www.sozcu.com.tr/11-il-icin-kritik-uyarisi-saganak-ve-kar-geliyor-p395284",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T21:58:26Z"
-    },
-    {
-      "title": "20 yıl önce buldukları petrolü bu ay çıkarmaya başlayacaklar",
-      "link": "https://www.sozcu.com.tr/20-yil-once-bulduklari-petrolu-bu-ay-cikarmaya-baslayacaklar-p395319",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T21:23:30Z"
-    },
-    {
-      "title": "Adalet Bakanı Gürlek'ten videolu yeni yıl paylaşımı",
-      "link": "https://www.haberturk.com/gundem/adalet-bakani-gurlek-ten-videolu-yeni-yil-paylasimi-3939305",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T21:21:28Z"
-    },
-    {
-      "title": "Türkiye 2027’ye ‘merhaba’ dedi",
-      "link": "https://www.sozcu.com.tr/turkiye-2027-ye-merhaba-dedi-p395318",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T21:21:26Z"
-    },
-    {
-      "title": "\"Güzelliklerinle gel 2027\"",
-      "link": "https://www.haberturk.com/magazin/foto/unlulerin-2027-mesajlari-3939236",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T21:14:25Z"
-    },
-    {
-      "title": "Soykırımcı İsrail, 2026'da Gazze ve Batı Şeria'da 1563 Filistinliyi öldürdü",
-      "link": "https://www.trthaber.com/haber/dunya/soykirimci-israil-2026da-gazze-ve-bati-seriada-1563-filistinliyi-oldurdu-968704.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T21:13:00Z"
-    },
-    {
-      "title": "Doğuya yapılan uçuşlar uyku düzenini iki haftaya kadar bozabiliyor",
-      "link": "https://www.trthaber.com/haber/dunya/doguya-yapilan-ucuslar-uyku-duzenini-iki-haftaya-kadar-bozabiliyor-968703.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T21:09:00Z"
-    },
-    {
-      "title": "Googlea çocukların verilerini izinsiz topladığı gerekçesiyle 1 milyar dolarlık ceza",
-      "link": "https://www.trthaber.com/haber/dunya/googlea-cocuklarin-verilerini-izinsiz-topladigi-gerekcesiyle-1-milyar-dolarlik-ceza-968702.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T21:06:00Z"
-    },
-    {
-      "title": "23 kişinin öldüğü otobüs kazasının sürücüsü tedavisinin ardından gözaltına alınacak",
-      "link": "https://www.trthaber.com/haber/gundem/23-kisinin-oldugu-otobus-kazasinin-surucusu-tedavisinin-ardindan-gozaltina-alinacak-968701.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:55:00Z"
-    },
-    {
-      "title": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
-      "link": "https://www.trthaber.com/haber/ekonomi/patent-basvurularinda-2027de-gecerli-olacak-ucretler-belirlendi-968700.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:50:00Z"
-    },
-    {
-      "title": "Bakan Kacır: COP31'de ülke sanayii için yeni kazanımların önünü açtık",
-      "link": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-cop31de-ulke-sanayii-icin-yeni-kazanimlarin-onunu-actik-968699.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:48:00Z"
-    },
-    {
-      "title": "BDDK, Kapital Faktoringin faaliyet iznini iptal etti",
-      "link": "https://www.trthaber.com/haber/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-968698.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:47:00Z"
-    },
-    {
-      "title": "Duran'dan '2026 faaliyetleri' paylaşımı",
-      "link": "https://www.haberturk.com/gundem/iletisim-baskani-duran-dan-2026-faaliyetleri-paylasimi-3939302",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T20:41:33Z"
-    },
-    {
-      "title": "Emekli maaşlarına ek zam için kritik takvim belli oldu",
-      "link": "https://www.trthaber.com/haber/gundem/emekli-maaslarina-ek-zam-icin-kritik-takvim-belli-oldu-968697.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:39:00Z"
-    },
-    {
-      "title": "Yollara çıkan Togg sayısı 150 bini aştı",
-      "link": "https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:38:00Z"
-    },
-    {
-      "title": "Asfaltı kırmızıya boyamaya başladılar: Sürücüler farkında olmadan yavaşlayacak",
-      "link": "https://www.sozcu.com.tr/asfalti-kirmiziya-boyamaya-basladilar-suruculer-farkinda-olmadan-yavaslayacak-p395315",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T20:37:39Z"
-    },
-    {
-      "title": "Bakan Göktaş Darülaceze'yi ziyaret etti",
-      "link": "https://www.haberturk.com/gundem/aile-ve-sosyal-hizmetler-bakani-goktas-darulaceze-yi-ziyaret-etti-3939301",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T20:36:24Z"
-    },
-    {
-      "title": "Milli Piyango bilet sorgulama 2027: Büyük ikramiye ve amorti numaraları belli oldu",
-      "link": "https://www.sozcu.com.tr/milli-piyango-bilet-sorgulama-2027-yilbasi-cekilisi-sonuclari-ve-kazanan-numaralar-p395291",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T20:33:12Z"
-    },
-    {
-      "title": "Katil İsrail keskin nişancıları Gazze'de 6 yaşındaki İmad'ı hedef alarak öldürdü",
-      "link": "https://www.trthaber.com/haber/dunya/katil-israil-keskin-nisancilari-gazzede-6-yasindaki-imadi-hedef-alarak-oldurdu-968694.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:24:00Z"
-    },
-    {
-      "title": "Ceylanpınar'da feci kaza: 3 kişi hayatını kaybetti, çocukların da bulunduğu 6 kişi yaralandı",
-      "link": "https://www.trthaber.com/haber/turkiye/ceylanpinarda-feci-kaza-3-kisi-hayatini-kaybetti-cocuklarin-da-bulundugu-6-kisi-yaralandi-968695.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:19:00Z"
-    },
-    {
-      "title": "Cumhurbaşkanı Erdoğan'ın 2026 yılı mesaisi: 9 ülkeye 11 ziyaret, 90 ikili görüşme",
-      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdoganin-2026-yili-mesaisi-9-ulkeye-11-ziyaret-90-ikili-gorusme-968693.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:13:00Z"
-    },
-    {
-      "title": "KAAN test uçuşunda ilk kez iniş takımlarını kapattı",
-      "link": "https://www.trthaber.com/haber/savunma/kaan-test-ucusunda-ilk-kez-inis-takimlarini-kapatti-968692.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T20:07:00Z"
-    },
-    {
-      "title": "Erciyes'te yeni yıl öncesi 'gece kayağı'",
-      "link": "https://www.sozcu.com.tr/erciyes-te-yeni-yil-oncesi-gece-kayagi-p395313",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T20:06:24Z"
-    },
-    {
-      "title": "\"Gerçek bir aşktı\"",
-      "link": "https://www.haberturk.com/magazin/foto/emel-sayin-gercek-bir-askti-3939298",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T20:06:14Z"
-    },
-    {
-      "title": "Trabzonspor Kulübü Başkanı Ertuğrul Doğan'dan yeni yıl mesajı",
-      "link": "https://www.sozcu.com.tr/trabzonspor-kulubu-baskani-ertugrul-dogan-dan-yeni-yil-mesaji-p395312",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T19:48:47Z"
-    },
-    {
-      "title": "Bakan Kacır: 2027 Türkiye’nin Milli Teknoloji Hamlesi’nde hızlandığı bir yıl olacak",
-      "link": "https://www.haberturk.com/ekonomi/bakan-kacir-2027-turkiye-nin-milli-teknoloji-hamlesi-nde-hizlandigi-bir-yil-olacak-3939300",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T19:47:10Z"
-    },
-    {
-      "title": "İthalat rejimi değişiklikleri Resmi Gazete'de",
-      "link": "https://www.haberturk.com/ekonomi/ithalat-rejimi-degisiklikleri-resmi-gazete-de-yayimlandi-3939297",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T19:44:04Z"
-    },
-    {
-      "title": "Ulaştırma ve altyapıda 2026 yılında 584,3 milyar liralık 148 proje tamamlandı",
-      "link": "https://www.trthaber.com/haber/gundem/ulastirma-ve-altyapida-2026-yilinda-5843-milyar-liralik-148-proje-tamamlandi-968691.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T19:41:00Z"
-    },
-    {
-      "title": "Emekli zammı için tarih belli oldu",
-      "link": "https://www.haberturk.com/ekonomi/emekli-zammi-teklifi-pazartesi-veya-sali-gunu-meclis-e-sunulacak-3939295",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T19:34:27Z"
-    },
-    {
-      "title": "İletişim Başkanı Duran: Türkiye markasını daha ileriye taşımayı sürdüreceğiz",
-      "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-turkiye-markasini-daha-ileriye-tasimayi-surdurecegiz-968690.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T19:31:00Z"
-    },
-    {
-      "title": "18 yılda tamamlandı, deniz yutmaya başladı: Kralın adını taşıyan dev rota metre metre geri çekiliyor",
-      "link": "https://www.sozcu.com.tr/18-yilda-tamamlandi-deniz-yutmaya-basladi-kralin-adini-tasiyan-dev-rota-metre-metre-geri-cekiliyor-p395309",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T19:20:17Z"
-    },
-    {
-      "title": "Fransa'da siber saldırı nedeniyle kimlik, pasaport ve ehliyet işlemlerinin yapıldığı site askıya alındı",
-      "link": "https://www.trthaber.com/haber/dunya/fransada-siber-saldiri-nedeniyle-kimlik-pasaport-ve-ehliyet-islemlerinin-yapildigi-site-askiya-alindi-968689.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T19:20:00Z"
-    },
-    {
-      "title": "Emekli maaş düzenlemesi için tarih belli oldu: Kademeli emekliliğe kapı kapandı",
-      "link": "https://www.sozcu.com.tr/emekli-maas-duzenlemesi-icin-tarih-belli-oldu-kademeli-emeklilige-kapi-kapandi-p395308",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T19:10:03Z"
-    },
-    {
-      "title": "Vicdanın sesi yarın sabah Galata Köprüsü'nden yükselecek",
-      "link": "https://www.trthaber.com/haber/gundem/vicdanin-sesi-yarin-sabah-galata-koprusunden-yukselecek-968688.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T19:09:00Z"
-    },
-    {
-      "title": "Siber saldırı alarmı: ABD’nin bir eyaletinde olağanüstü hal ilan edildi",
-      "link": "https://www.sozcu.com.tr/siber-saldiri-alarmi-abd-nin-bir-eyaletinde-olaganustu-hal-ilan-edildi-p395306",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T19:08:20Z"
+      "published_at": "2027-01-01T11:50:00Z"
     },
     {
       "title": "Yılbaşı tatili kaç gün sürecek?",
       "link": "https://www.haberturk.com/bilgi/foto/yilbasi-tatili-kac-gun-surecek-2027-yilbasi-tatili-3-gun-mu-31-aralik-yarim-gun-mu-3939294",
       "source": "Habertürk",
-      "published_at": "2026-12-31T19:02:14Z"
+      "published_at": "2027-01-01T11:47:38Z"
     },
     {
-      "title": "Fenerbahçe'den sürpriz hamle! Sarı-lacivertli yönetim rotasını İtalya'ya çevirdi",
-      "link": "https://www.sozcu.com.tr/fenerbahce-den-surpriz-hamle-sari-lacivertli-yonetim-rotasini-italya-ya-cevirdi-p395307",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T19:01:42Z"
-    },
-    {
-      "title": "Avrupa kapıyı kapattı, Rusya rotasını kuzeye çevirdi: Buzlu sularda kritik sevkiyat başladı",
-      "link": "https://www.sozcu.com.tr/avrupa-kapiyi-kapatti-rusya-rotasini-kuzeye-cevirdi-buzlu-sularda-kritik-sevkiyat-basladi-p395304",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T18:52:46Z"
-    },
-    {
-      "title": "Amerika'nın Nostradamus'u”ndan 2027 kehaneti",
-      "link": "https://www.sozcu.com.tr/amerika-nin-nostradamus-u-ndan-2027-kehaneti-p395305",
-      "source": "Sözcü",
-      "published_at": "2026-12-31T18:50:26Z"
-    },
-    {
-      "title": "ABD'nin Virginia eyaletinde olağanüstü hal ilan edildi",
-      "link": "https://www.haberturk.com/dunya/abd-nin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-3939291",
+      "title": "Komik yeni yıl mesajları 2027",
+      "link": "https://www.haberturk.com/bilgi/foto/komik-yeni-yil-mesajlari-2027-arkadasa-sevgiliye-ve-dosta-etkileyici-gulduren-en-komik-yilbasi-tebrik-iyi-dilek-sozleri-3939279",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:49:56Z"
+      "published_at": "2027-01-01T11:47:18Z"
     },
     {
-      "title": "Milli Piyango satılmayan bilete çıkarsa ne olur?",
-      "link": "https://www.haberturk.com/bilgi/foto/milli-piyango-satilmayan-bilete-cikarsa-ne-olur-buyuk-ikramiye-devreder-mi-yeniden-cekilis-yapilir-mi-3939290",
+      "title": "Sevgiliye yeni yıl mesajları 2027",
+      "link": "https://www.haberturk.com/bilgi/foto/sevgiliye-yeni-yil-mesajlari-2027-romantik-yilbasi-mesaji-kiz-arkadasa-eski-ayrilan-yeni-ve-kus-sevgiliye-nisanliya-ve-sozluye-resimli-duygusal-mutlu-yillar-sozleri-3939270",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:49:53Z"
+      "published_at": "2027-01-01T11:46:27Z"
     },
     {
-      "title": "Bakan Kurum: Milat gibi adımları bir yıla sığdırdık",
-      "link": "https://www.trthaber.com/haber/gundem/bakan-kurum-milat-gibi-adimlari-bir-yila-sigdirdik-968687.html",
+      "title": "Milli Piyango sonuçları",
+      "link": "https://www.haberturk.com/bilgi/milli-piyango-sonuclari-2027-aciklaniyor-yilbasi-bilet-sorgulama-ekrani-haberturk-te-buyuk-ikramiye-kime-cikti-amorti-teselli-ikramiyesi-ve-tum-kazanan-numaralar-ile-sirali-tam-liste-3939278",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:45:22Z"
+    },
+    {
+      "title": "Türkiye ve yakın çevresinde 2026'da 38 bin 156 deprem oldu",
+      "link": "https://www.trthaber.com/haber/turkiye/turkiye-ve-yakin-cevresinde-2026da-38-bin-156-deprem-oldu-968781.html",
       "source": "TRT Haber",
-      "published_at": "2026-12-31T18:47:00Z"
+      "published_at": "2027-01-01T11:44:00Z"
     },
     {
-      "title": "ABD'nin Virginia eyaletinde artan siber tehditler nedeniyle olağanüstü hal ilan edildi",
-      "link": "https://www.trthaber.com/haber/dunya/abdnin-virginia-eyaletinde-artan-siber-tehditler-nedeniyle-olaganustu-hal-ilan-edildi-968686.html",
-      "source": "TRT Haber",
-      "published_at": "2026-12-31T18:46:00Z"
+      "title": "Ankara'da bugün toplu taşıma ücretsiz mi?",
+      "link": "https://www.haberturk.com/bilgi/foto/ankara-da-bugun-toplu-tasima-ucretsiz-mi-1-ocak-yilbasinda-ego-otobusleri-metro-ve-ankaray-bedava-mi-3938985",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:43:37Z"
     },
     {
-      "title": "Küba liderinden Washington'a dikkat çeken sözler",
-      "link": "https://www.sozcu.com.tr/kuba-liderinden-washington-a-dikkat-ceken-sozler-p395303",
+      "title": "1 Ocak bugün Migros ve Migros Jet açık mı, kaça kadar açık?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-migros-ve-migros-jet-acik-mi-kaca-kadar-acik-1-ocak-2027-yilbasinda-migros-ve-migros-calisiyor-mu-3938253",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:43:02Z"
+    },
+    {
+      "title": "\"2026’dan kurtulduğumuz için mutluyum\"",
+      "link": "https://www.haberturk.com/magazin/foto/melek-mosso-2026-dan-kurtuldugumuz-icin-mutluyum-3939421",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:42:41Z"
+    },
+    {
+      "title": "Maden ocağında bir işçi göçük altında",
+      "link": "https://www.haberturk.com/gundem/zonguldak-ta-maden-ocaginda-bir-isci-gocuk-altinda-3939420",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:42:01Z"
+    },
+    {
+      "title": "1 Ocak bugün eczaneler açık mı?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-eczaneler-acik-mi-kapali-mi-yilbasinda-eczaneler-calisiyor-mu-nobetci-eczaneler-acik-mi-3938376",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:41:42Z"
+    },
+    {
+      "title": "Galatasaray'ın bir numaralı adayı teknik direktörü çıldırttı: Canlı yayında ağır sözler",
+      "link": "https://www.sozcu.com.tr/galatasaray-in-bir-numarali-adayi-teknik-direktoru-cildirtti-canli-yayinda-agir-sozler-p395468",
       "source": "Sözcü",
-      "published_at": "2026-12-31T18:32:58Z"
+      "published_at": "2027-01-01T11:41:08Z"
     },
     {
-      "title": "Burak Sevinç kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/burak-sevinc-kimdir-o-ses-turkiye-konugu-burak-sevinc-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939258",
-      "source": "Habertürk",
-      "published_at": "2026-12-31T18:28:13Z"
-    },
-    {
-      "title": "Halka arzda yeni dönem",
-      "link": "https://www.trthaber.com/haber/ekonomi/halka-arzda-yeni-donem-968685.html",
+      "title": "Kekova batığı BBC'nin 2026 bilimsel keşifler listesinde zirvede",
+      "link": "https://www.trthaber.com/haber/kultur-sanat/kekova-batigi-bbcnin-2026-bilimsel-kesifler-listesinde-zirvede-968782.html",
       "source": "TRT Haber",
-      "published_at": "2026-12-31T18:28:00Z"
+      "published_at": "2027-01-01T11:41:00Z"
     },
     {
-      "title": "SPK, yeniden değerlemeye tabi tutarlarda düzenlemeye gitti",
-      "link": "https://www.haberturk.com/ekonomi/spk-yeniden-degerlemeye-tabi-tutarlarda-duzenlemeye-gitti-3939289",
+      "title": "1 Ocak bugün kargolar açık mı?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-kargolar-acik-mi-kargo-teslimi-ve-dagitimi-yapilacak-mi-ptt-kargo-mng-yurtici-surat-aras-3938230",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:27:33Z"
+      "published_at": "2027-01-01T11:40:48Z"
     },
     {
-      "title": "Pelin Akil kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/pelin-akil-kimdir-o-ses-turkiye-konugu-pelin-akil-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939252",
+      "title": "1 Ocak bugün resmi tatil mi?",
+      "link": "https://www.haberturk.com/bilgi/foto/1-ocak-bugun-resmi-tatil-mi-devlet-daireleri-acik-mi-yilbasinda-kamu-kurumlari-calisiyor-mu-3938296",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:27:02Z"
+      "published_at": "2027-01-01T11:39:43Z"
     },
     {
-      "title": "O Ses Türkiye konuğu Mert Fırat kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/mert-firat-kimdir-o-ses-turkiye-konugu-mert-firat-kac-yasinda-nereli-ve-hangi-yapimlarda-rol-aldi-3939231",
+      "title": "Okulda kız öğrenciye kafa atan veliye ödül gibi ceza",
+      "link": "https://www.haberturk.com/gundem/okulda-kiz-ogrenciye-kafa-atan-veliye-odul-gibi-ceza-3939407",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:26:15Z"
+      "published_at": "2027-01-01T11:39:39Z"
     },
     {
-      "title": "Türkiye ile Ukrayna arasında imzalanan STA mevzuata yansıtıldı",
-      "link": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-ukrayna-arasinda-imzalanan-sta-mevzuata-yansitildi-968684.html",
+      "title": "Bir devir kapanıyor: 35 yıllık efsane araba üretimden kalkıyor",
+      "link": "https://www.sozcu.com.tr/bir-devir-kapaniyor-35-yillik-efsane-araba-uretimden-kalkiyor-p395467",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T11:38:57Z"
+    },
+    {
+      "title": "En güzel yeni yıl mesajları 2027",
+      "link": "https://www.haberturk.com/bilgi/foto/yeni-yil-mesajlari-2027-yilbasi-mesaji-en-guzel-etkileyici-duygusal-kisa-uzun-ve-resimli-mutlu-yillar-kutlama-ve-tebrik-sozleri-3939268",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:37:34Z"
+    },
+    {
+      "title": "İletişim Başkanı Duran: Gazze için bir araya gelen yüz binlerce katılımcı güçlü bir mesaj verdi",
+      "link": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-gazze-icin-bir-araya-gelen-yuz-binlerce-katilimci-guclu-bir-mesaj-verdi-968779.html",
       "source": "TRT Haber",
-      "published_at": "2026-12-31T18:26:00Z"
+      "published_at": "2027-01-01T11:36:00Z"
     },
     {
-      "title": "O Ses Türkiye konuğu Toygan Avanoğlu kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-toygan-avanoglu-kimdir-toygan-avanoglu-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939222",
+      "title": "Çocuk ölümlerine dikkat çektiler! İki kentte yeni yıla denizle merhaba",
+      "link": "https://www.haberturk.com/gundem/cocuk-olumlerine-dikkat-cektiler-iki-kentte-yeni-yila-denizle-merhaba-3939401",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:25:55Z"
+      "published_at": "2027-01-01T11:35:38Z"
     },
     {
-      "title": "İki otomobil şarampole yuvarlandı: 2 can kaybı",
-      "link": "https://www.haberturk.com/gundem/ceylanpinar-da-uc-otomobilin-carpistigi-kazada-2-kisi-oldu-7-kisi-yaralandi-3939288",
+      "title": "Cuma namazını Rize Sahil Camii'nde kıldı",
+      "link": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-cuma-namazini-rize-sahil-camii-nde-kildi-3939404",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:25:06Z"
+      "published_at": "2027-01-01T11:35:08Z"
     },
     {
-      "title": "O Ses Türkiye konuğu Büşra Develi kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-busra-develi-kimdir-busra-develi-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939196",
+      "title": "Oğlu artık 17 oldu",
+      "link": "https://www.haberturk.com/magazin/foto/sandra-bullock-oglunun-17-nci-yas-gununu-bebeklik-fotograflariyla-kutladi-3939413",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:25:01Z"
+      "published_at": "2027-01-01T11:33:54Z"
     },
     {
-      "title": "O Ses Türkiye konuğu Ekin Koç kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-konugu-ekin-koc-kimdir-ekin-koc-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939163",
+      "title": "Potada derbi heyecanı: F.Bahçe-G.Saray!",
+      "link": "https://www.haberturk.com/spor/potada-derbi-heyecani-fenerbahce-tarfin-galatasaray-mct-technic-3939417",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:24:15Z"
+      "published_at": "2027-01-01T11:31:01Z"
     },
     {
-      "title": "O Ses Türkiye konuğu Devrim Özkan kimdir?",
-      "link": "https://www.haberturk.com/bilgi/foto/o-ses-turkiye-devrim-ozkan-kimdir-devrim-ozkan-kac-yasinda-nereli-ve-hangi-dizilerde-rol-aldi-3939155",
+      "title": "Almanya'da yılbaşı kutlamalarında 2 kişi öldü",
+      "link": "https://www.haberturk.com/dunya/almanya-da-yilbasi-kutlamalarinda-2-kisi-oldu-cok-sayida-kisi-yaralandi-3939418",
       "source": "Habertürk",
-      "published_at": "2026-12-31T18:23:21Z"
+      "published_at": "2027-01-01T11:29:27Z"
+    },
+    {
+      "title": "Kuşadası'nda etil alkol ele geçirildi",
+      "link": "https://www.haberturk.com/gundem/kusadasi-nda-depoda-170-litre-etil-alkol-ele-gecirildi-3939416",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:21:37Z"
+    },
+    {
+      "title": "Edirne'deki orduevi alanı tescillendi",
+      "link": "https://www.haberturk.com/gundem/edirne-de-yikilan-orduevinin-bulundugu-alan-askeri-rustiye-mektebi-olarak-tescillendi-3939415",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:18:11Z"
+    },
+    {
+      "title": "2026'da 21 tünel ve 161 köprü tamamlandı",
+      "link": "https://www.trthaber.com/haber/ekonomi/2026da-21-tunel-ve-161-kopru-tamamlandi-968780.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T11:17:00Z"
+    },
+    {
+      "title": "BBC’nin 2026 yılının en önemli 7 bilimsel keşfi listesinde ilk sırada Türkiye var!",
+      "link": "https://www.haberturk.com/yasam/bbc-nin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-3939412",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:16:34Z"
+    },
+    {
+      "title": "Gebze-Darıca Metro Hattı için bahar planı",
+      "link": "https://www.haberturk.com/ekonomi/gebze-darica-metro-hatti-icin-bahar-plani-3939410",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:12:05Z"
+    },
+    {
+      "title": "Amedspor’a yılın ilk gününde acı haber",
+      "link": "https://www.sozcu.com.tr/amedspor-a-yilin-ilk-gununde-aci-haber-p395461",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T11:10:54Z"
+    },
+    {
+      "title": "Meyve ağaçlarına çivi çakmaya başladılar",
+      "link": "https://www.sozcu.com.tr/meyve-agaclarina-civi-cakmaya-basladilar-p395459",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T11:10:44Z"
+    },
+    {
+      "title": "Kasımpaşa'da Hayen dönemi",
+      "link": "https://www.haberturk.com/spor/kasimpasa-da-nicky-hayen-donemi-3939414",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:10:36Z"
+    },
+    {
+      "title": "Bugünden itibaren zorunlu oldu: Marketlerden restoranlara her şey sil baştan",
+      "link": "https://www.sozcu.com.tr/bugunden-itibaren-zorunlu-oldu-marketlerden-restoranlara-her-sey-sil-bastan-p395457",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T11:06:46Z"
+    },
+    {
+      "title": "1.010 kilometre menzilli araç zorlu yolları tekte geçti: Piyasada rakiplerine göz dağı verdi",
+      "link": "https://www.sozcu.com.tr/1-010-kilometre-menzilli-arac-zorlu-yollari-tekte-gecti-piyasada-rakiplerine-goz-dagi-verdi-p395456",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T11:06:08Z"
+    },
+    {
+      "title": "Avrupa'yı birbirine kattılar, milyon dolarlık zarar verdiler: Alman polis her yerde 'Olechochek'i' arıyor",
+      "link": "https://www.sozcu.com.tr/avrupa-yi-birbirine-kattilar-milyonluk-zarar-verdiler-alman-polis-her-yerde-olechochek-i-ariyor-p395452",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T11:03:19Z"
+    },
+    {
+      "title": "5 yıl sakladı, ağaçtan sanat çıkardı!",
+      "link": "https://www.haberturk.com/yasam/2-metrelik-agaca-30-a-yakin-hayvan-figuru-isledi-3939409",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T11:01:49Z"
+    },
+    {
+      "title": "Kasımpaşa yeni teknik direktörünü açıkladı: İmzaya geliyor",
+      "link": "https://www.sozcu.com.tr/kasimpasa-yeni-teknik-direktorunu-acikladi-imzaya-geliyor-p395455",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T11:01:37Z"
+    },
+    {
+      "title": "AB ülkesinde 15 yaş altına sosyal medya yasağı başladı",
+      "link": "https://www.haberturk.com/ekonomi/ilk-ab-ulkesi-oldu-yunanistan-da-15-yas-altina-sosyal-medya-yasagi-resmen-basladi-3939387",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:56:33Z"
+    },
+    {
+      "title": "İzmir'de koruma altındaki parmak maymun ele geçirildi",
+      "link": "https://www.sozcu.com.tr/izmir-de-koruma-altindaki-parmak-maymun-ele-gecirildi-p395449",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T10:50:34Z"
+    },
+    {
+      "title": "158 yerleşim yerinin yolu kapalı",
+      "link": "https://www.haberturk.com/gundem/van-da-kar-esareti-158-yerlesim-yerinin-yolu-ulasima-kapandi-3939408",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:50:26Z"
+    },
+    {
+      "title": "Cumhurbaşkanı Erdoğan memleketi Rize'de",
+      "link": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-memleketi-rizede-968778.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:49:00Z"
+    },
+    {
+      "title": "Türkiye'nin yeni meyvesi market raflarına çıktı",
+      "link": "https://www.sozcu.com.tr/turkiye-nin-yeni-meyvesi-market-raflarina-cikti-p395448",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T10:44:30Z"
+    },
+    {
+      "title": "Rusya: Ukrayna yılbaşı ateşkesini 4 bin 7 kez ihlal etti",
+      "link": "https://www.haberturk.com/dunya/rusya-dan-kiev-e-suclama-ukrayna-yilbasi-ateskesini-4-bin-7-kez-ihlal-etti-3939405",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:40:45Z"
+    },
+    {
+      "title": "Çorbacı saldırısında 5 tutuklama",
+      "link": "https://www.haberturk.com/gundem/emekli-imam-ve-uzman-cavus-hayatini-kaybetmisti-corbacidaki-silahli-saldirida-5-supheli-tutuklandi-3939399",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:34:51Z"
+    },
+    {
+      "title": "Köprüde 1 saatlik yol 8 dakikaya düşüyor: 2 yakayı bağlayan vapur dönüyor",
+      "link": "https://www.sozcu.com.tr/koprude-1-saatlik-yol-8-dakikaya-dusuyor-2-yakayi-baglayan-vapur-donuyor-p395445",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T10:33:27Z"
+    },
+    {
+      "title": "Fatih Terim ve Arda Turan buluştu! Herkes bu videoyu konuşuyor",
+      "link": "https://www.sozcu.com.tr/fatih-terim-ve-arda-turan-bulustu-herkes-bu-videoyu-konusuyor-p395444",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T10:32:48Z"
+    },
+    {
+      "title": "Gazze'deki Eğitim Bakanlığı: İsrail, Gazzeli çocukları yaşam ve eğitim haklarından mahrum bırakmayı sürdürüyor",
+      "link": "https://www.trthaber.com/haber/dunya/gazzedeki-egitim-bakanligi-israil-gazzeli-cocuklari-yasam-ve-egitim-haklarindan-mahrum-birakmayi-surduruyor-968777.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:28:00Z"
+    },
+    {
+      "title": "PSG'den Kenan'a dev teklif!",
+      "link": "https://www.haberturk.com/spor/foto/psg-den-kenan-yildiz-a-dev-teklif-3939402",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:26:41Z"
+    },
+    {
+      "title": "Güney Kore'de Seul Ulusal Üniversitesine yönelik siber saldırıda kişisel veriler sızdırıldı",
+      "link": "https://www.trthaber.com/haber/dunya/guney-korede-seul-ulusal-universitesine-yonelik-siber-saldirida-kisisel-veriler-sizdirildi-968776.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:25:00Z"
+    },
+    {
+      "title": "Adalet Bakanı Gürlek: Adaletin coğrafyası, insan onurunun milliyeti olmaz",
+      "link": "https://www.trthaber.com/haber/gundem/adalet-bakani-gurlek-adaletin-cografyasi-insan-onurunun-milliyeti-olmaz-968775.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:15:00Z"
+    },
+    {
+      "title": "Devrim Muhafızları Sözcüsü Muhibbi: ABD, İran'ı 5 küçük ülkeye bölerek ele geçirmek istiyor",
+      "link": "https://www.trthaber.com/haber/dunya/devrim-muhafizlari-sozcusu-muhibbi-abd-irani-5-kucuk-ulkeye-bolerek-ele-gecirmek-istiyor-968774.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:14:00Z"
+    },
+    {
+      "title": "En düşük emekli maaşı 30 bin TL mi olacak? 800 milyar liralık 'hibrit formül' masada",
+      "link": "https://www.sozcu.com.tr/en-dusuk-emekli-maasi-30-bin-tl-mi-olacak-800-milyar-liralik-hibrit-formul-masada-p395432",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T10:13:04Z"
+    },
+    {
+      "title": "Çanakkale'de 123 yıllık konak müze oldu",
+      "link": "https://www.haberturk.com/gundem/canakkale-de-123-yillik-konak-bilim-ve-kultur-muzesine-donusturuldu-3939398",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:12:09Z"
+    },
+    {
+      "title": "Hülya Avşar'ı sinirlendiren olay",
+      "link": "https://www.haberturk.com/magazin/foto/hulya-avsar-i-sinirlendiren-olay-3939396",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:10:52Z"
+    },
+    {
+      "title": "Ülke karıştı, çok sayıda yaralı var: Yılbaşında havai fişekleri askerlere attılar",
+      "link": "https://www.sozcu.com.tr/ulke-karisti-cok-sayida-yarali-var-yilbasinda-havai-fisekleri-askerlere-attilar-p395407",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T10:08:03Z"
+    },
+    {
+      "title": "Motorine indirim, benzine zam",
+      "link": "https://www.haberturk.com/ekonomi/yeni-yilin-ilk-gununde-motorine-indirim-geldi-benzine-zam-yapildi-3939362",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:07:35Z"
+    },
+    {
+      "title": "Kalp sağlığıyla ilgili 8 büyük yanılgı",
+      "link": "https://www.haberturk.com/saglik/kalp-sagligiyla-ilgili-8-buyuk-yanilgi-3939397",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:07:16Z"
+    },
+    {
+      "title": "Aldığı maaş açıklandı",
+      "link": "https://www.haberturk.com/magazin/foto/prens-william-in-yillik-maasi-aciklandi-3939377",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:05:51Z"
+    },
+    {
+      "title": "Miçotakis Türkiye'de: Uçaktan indiği gibi buraya geldi",
+      "link": "https://www.sozcu.com.tr/micotakis-turkiye-de-ucaktan-indigi-gibi-burayi-ziyarey-etti-p395435",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T10:05:21Z"
+    },
+    {
+      "title": "Dünyada çocuklara sosyal medya kısıtlamaları yaygınlaşıyor",
+      "link": "https://www.trthaber.com/haber/gundem/dunyada-cocuklara-sosyal-medya-kisitlamalari-yayginlasiyor-968772.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:05:00Z"
+    },
+    {
+      "title": "ÖTV'siz araçta yeni limit",
+      "link": "https://www.haberturk.com/ekonomi/otv-siz-aracta-limitler-degisti-3939393",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:04:57Z"
+    },
+    {
+      "title": "Kayseri'de bir lisede \"İyilik Manavı\" hareketi",
+      "link": "https://www.haberturk.com/gundem/kayseri-de-bir-lisede-veliler-ve-okul-yonetimi-isbirligiyle-iyilik-manavi-hareketi-3939394",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T10:04:12Z"
+    },
+    {
+      "title": "ABD'li eski basketbolcu Childress'tan Hidayet Türkoğlu'na övgü",
+      "link": "https://www.trthaber.com/haber/gundem/abdli-eski-basketbolcu-childresstan-hidayet-turkogluna-ovgu-968771.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:02:00Z"
+    },
+    {
+      "title": "Brüksel'de yılbaşı gecesi çıkan olaylarda yaklaşık 45 kişi gözaltına alındı",
+      "link": "https://www.trthaber.com/haber/dunya/brukselde-yilbasi-gecesi-cikan-olaylarda-yaklasik-45-kisi-gozaltina-alindi-968773.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T10:01:00Z"
+    },
+    {
+      "title": "Enerjide siber güvenlik ihtiyacı artıyor",
+      "link": "https://www.trthaber.com/haber/ekonomi/enerjide-siber-guvenlik-ihtiyaci-artiyor-968770.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:59:00Z"
+    },
+    {
+      "title": "4 il için sarı kodlu uyarı",
+      "link": "https://www.haberturk.com/gundem/son-dakika-haberi-mgm-den-4-il-icin-sari-kodlu-uyari-3939391",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:58:05Z"
+    },
+    {
+      "title": "Türkiye'nin dört bir yanından vatandaşlar Filistin'e destek için Galata Köprüsü'ne geldi",
+      "link": "https://www.trthaber.com/haber/gundem/turkiyenin-dort-bir-yanindan-vatandaslar-filistine-destek-icin-galata-koprusune-geldi-968769.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:58:00Z"
+    },
+    {
+      "title": "Ardahan'da sağlık ekiplerinden zorlu kış mesaisi",
+      "link": "https://www.trthaber.com/haber/turkiye/ardahanda-saglik-ekiplerinden-zorlu-kis-mesaisi-968768.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:54:00Z"
+    },
+    {
+      "title": "Tur teknelerinde yeni sezon hazırlığı",
+      "link": "https://www.haberturk.com/gundem/akdeniz-de-yazin-turistleri-agirlayan-tur-teknelerinde-yeni-sezon-hazirligi-3939389",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:52:52Z"
+    },
+    {
+      "title": "Gazze yürüyüşüne yüz binlerce kişi akın etti",
+      "link": "https://www.haberturk.com/gundem/filistin-icin-galata-koprusu-nde-yuruyus-yapilacak-3939310",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:52:22Z"
+    },
+    {
+      "title": "Ocak ayında en az 7 maç!",
+      "link": "https://www.haberturk.com/spor/fenerbahce-nin-ocak-fiksturu-en-az-7-mac-3939390",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:52:09Z"
+    },
+    {
+      "title": "Diş ağrısı sandı, kanser olduğunu öğrendi! Megadeth solisti yaşadıklarını anlattı",
+      "link": "https://www.sozcu.com.tr/dis-agrisi-sandi-kanser-oldugunu-ogrendi-megadeth-solisti-yasadiklarini-anlatti-p395433",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T09:51:51Z"
+    },
+    {
+      "title": "\"Çok ayıp ediyorlar!\"",
+      "link": "https://www.haberturk.com/magazin/yildiz-tilbe-cok-ayip-ediyorlar-3939392",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:51:45Z"
+    },
+    {
+      "title": "Apronun görünmez kahramanları: Marshaller'lar",
+      "link": "https://www.trthaber.com/haber/turkiye/apronun-gorunmez-kahramanlari-marshallerlar-968767.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:51:00Z"
+    },
+    {
+      "title": "Osman Nuri Kabaktepe: Zaman İsrail'in aleyhine işlemektedir",
+      "link": "https://www.trthaber.com/haber/gundem/osman-nuri-kabaktepe-zaman-israilin-aleyhine-islemektedir-968766.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:47:00Z"
+    },
+    {
+      "title": "Galata Köprüsü'ndeki eylemde katılımcılardan Filistin'e destek mesajı",
+      "link": "https://www.trthaber.com/haber/gundem/galata-koprusundeki-eylemde-katilimcilardan-filistine-destek-mesaji-968765.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:47:00Z"
+    },
+    {
+      "title": "İstanbul'un aralık enflasyonu belli oldu",
+      "link": "https://www.haberturk.com/ekonomi/istanbul-enflasyonu-aralikta-yuzde-1-73-artti-3939388",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:45:44Z"
+    },
+    {
+      "title": "Bakan Bayraktar'dan Türkiye'nin petrol ve doğal gaz aramalarında kararlılık mesajı",
+      "link": "https://www.trthaber.com/haber/gundem/bakan-bayraktardan-turkiyenin-petrol-ve-dogal-gaz-aramalarinda-kararlilik-mesaji-968764.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:45:00Z"
+    },
+    {
+      "title": "TÜGVA Genel Başkanı Beşinci: Gazze'ye de ahdimiz olsun sizi unutmayacağız",
+      "link": "https://www.trthaber.com/haber/gundem/tugva-genel-baskani-besinci-gazzeye-de-ahdimiz-olsun-sizi-unutmayacagiz-968763.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:42:00Z"
+    },
+    {
+      "title": "Bursaspor Süper Lig’den ayrılan futbolcuyu kaptı",
+      "link": "https://www.sozcu.com.tr/bursaspor-super-lig-den-ayrilan-futbolcuyu-kapti-p395431",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T09:41:49Z"
+    },
+    {
+      "title": "Bahçesaray'da nöbetteki askerin sevimli misafiri",
+      "link": "https://www.trthaber.com/haber/yasam/bahcesarayda-nobetteki-askerin-sevimli-misafiri-968762.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:37:00Z"
+    },
+    {
+      "title": "Kubbetüs Sahra, okul duvarına taşındı",
+      "link": "https://www.trthaber.com/haber/yasam/kubbetus-sahra-okul-duvarina-tasindi-968761.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:36:00Z"
+    },
+    {
+      "title": "Trabzonspor'da Richarlison'un geliş saati belli oldu!",
+      "link": "https://www.haberturk.com/spor/son-dakika-trabzonspor-da-richarlison-un-gelis-saati-belli-oldu-3939232",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:33:32Z"
+    },
+    {
+      "title": "Karaman'da son operasyon: 13 tutuklama",
+      "link": "https://www.haberturk.com/gundem/karaman-da-jandarmadan-yil-sonu-operasyonu-72-kisi-yakalandi-3939386",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:33:14Z"
+    },
+    {
+      "title": "Oğlunu kurtarmak için canını verdi",
+      "link": "https://www.haberturk.com/gundem/oglunu-kurtarmak-icin-canini-verdi-3939311",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:33:04Z"
+    },
+    {
+      "title": "Enerji diplomasisinde dört kıtada Türkiye imzası",
+      "link": "https://www.trthaber.com/haber/ekonomi/enerji-diplomasisinde-dort-kitada-turkiye-imzasi-968760.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:32:00Z"
+    },
+    {
+      "title": "\"Çakal\" sözü hakaret mi değil mi? Yargıtay noktayı koydu",
+      "link": "https://www.haberturk.com/gundem/cakal-sozu-hakaret-mi-degil-mi-yargitay-noktayi-koydu-3939333",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:31:37Z"
+    },
+    {
+      "title": "Ayrılık iddiasına Rize'den yanıt",
+      "link": "https://www.haberturk.com/magazin/foto/pinar-deniz-ve-kaan-yildirim-rize-tatilinde-3939260",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:30:08Z"
+    },
+    {
+      "title": "Şüphelinin annesi, mühürlü kapıyı kırıp içeri girdi!",
+      "link": "https://www.haberturk.com/gundem/ozge-pencereden-dusmustu-suphelinin-annesi-muhurlu-kapiyi-kirip-iceri-girdi-3939383",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:28:09Z"
+    },
+    {
+      "title": "G.Saray zorlu virajda!",
+      "link": "https://www.haberturk.com/spor/galatasaray-ocak-ayinda-zorlu-virajda-3939384",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:27:46Z"
+    },
+    {
+      "title": "Bakan Fidan: Filistin özgürlüğüne kavuşuncaya kadar bu irade sarsılmayacak",
+      "link": "https://www.trthaber.com/haber/gundem/bakan-fidan-filistin-ozgurlugune-kavusuncaya-kadar-bu-irade-sarsilmayacak-968759.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:27:00Z"
+    },
+    {
+      "title": "Türkiye'de herkes aynı şikayetlerle hastaneye koşuyor: En kritik döneme girildi",
+      "link": "https://www.sozcu.com.tr/turkiye-de-herkes-ayni-sikayetlerle-hastaneye-kosuyor-en-kritik-doneme-girildi-p395420",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T09:26:01Z"
+    },
+    {
+      "title": "Beşiktaş dev transferi bitiriyor! Anlaşma sağlandı, bonservisi belli oldu",
+      "link": "https://www.sozcu.com.tr/besiktas-dev-transferi-bitiriyor-anlasma-saglandi-bonservisi-belli-oldu-p395425",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T09:24:51Z"
+    },
+    {
+      "title": "Demir yolları 294 milyon yolcuya hizmet verdi",
+      "link": "https://www.trthaber.com/haber/gundem/demir-yollari-294-milyon-yolcuya-hizmet-verdi-968758.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:22:00Z"
+    },
+    {
+      "title": "Trump'tan İran mesajı, Tahran'dan sert yanıt",
+      "link": "https://www.haberturk.com/dunya/trump-tan-iran-mesaji-tahran-dan-sert-yanit-3939380",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:21:21Z"
+    },
+    {
+      "title": "Kuşadası'nda depoda 170 litre etil alkol ele geçirildi",
+      "link": "https://www.trthaber.com/haber/turkiye/kusadasinda-depoda-170-litre-etil-alkol-ele-gecirildi-968757.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:21:00Z"
+    },
+    {
+      "title": "Son 45 yılın en sert düşüşü",
+      "link": "https://www.haberturk.com/ekonomi/gumus-2026-yi-son-45-yilin-en-sert-dususuyle-kapatti-3939381",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:19:11Z"
+    },
+    {
+      "title": "İzmir Metro, otizmli gencin hayalini gerçekleştirdi",
+      "link": "https://www.trthaber.com/haber/yasam/izmir-metro-otizmli-gencin-hayalini-gerceklestirdi-968756.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:19:00Z"
+    },
+    {
+      "title": "Ticaret Bakanlığından ArGe ve teknoloji amaçlı ithalatta gümrük kolaylığı",
+      "link": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-ar-ge-ve-teknoloji-amacli-ithalatta-gumruk-kolayligi-968752.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:16:00Z"
+    },
+    {
+      "title": "Dağların arasında 'saklı cennet'",
+      "link": "https://www.haberturk.com/yasam/ayvacik-yesili-ve-mavisiyle-mest-ediyor-3939378",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:14:33Z"
+    },
+    {
+      "title": "Gözler 4 Ocak'ta",
+      "link": "https://www.haberturk.com/ekonomi/memurun-gozu-aralik-ayi-enflasyonunda-3939376",
+      "source": "Habertürk",
+      "published_at": "2027-01-01T09:13:56Z"
+    },
+    {
+      "title": "Dünya gündeminin ana eksenini 2027'de seçimler ve uluslararası zirveler oluşturacak",
+      "link": "https://www.trthaber.com/haber/dunya/dunya-gundeminin-ana-eksenini-2027de-secimler-ve-uluslararasi-zirveler-olusturacak-968753.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-01T09:13:00Z"
+    },
+    {
+      "title": "Miras katliamının kan donduran detayları ortaya çıktı! Tek tek eve çağırıp öldürmüş",
+      "link": "https://www.sozcu.com.tr/miras-katliaminin-kan-donduran-detaylari-ortaya-cikti-tek-tek-eve-cagirip-oldurmus-p395419",
+      "source": "Sözcü",
+      "published_at": "2027-01-01T09:12:46Z"
     }
   ]
 }
