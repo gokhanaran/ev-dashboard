@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:37:52.367438Z",
+  "generated_at": "2027-01-02T02:42:56.418874Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -13,7 +13,7 @@
       "source": "Sözcü",
       "url": "https://www.sozcu.com.tr/feeds-son-dakika",
       "ok": true,
-      "items": 3
+      "items": 4
     },
     {
       "source": "Sözcü",
@@ -35,6 +35,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Son Dakika:... Trump: Mücteba Hamaney % 70 öldü",
+      "link": "https://www.sozcu.com.tr/son-dakika-trump-mucteba-hamaney-70-oldu-p395565",
+      "source": "Sözcü",
+      "published_at": "2027-01-02T02:39:39Z"
+    },
+    {
+      "title": "İran: ABD ve İsrail'in düzenlediği saldırılarda Bender Abbas kentinde 4 kişi hayatını kaybetti",
+      "link": "https://www.trthaber.com/haber/dunya/iran-abd-ve-israilin-duzenledigi-saldirilarda-bender-abbas-kentinde-4-kisi-hayatini-kaybetti-968848.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-02T02:37:00Z"
+    },
     {
       "title": "Körfezde sular ısındı: İsrail ordusu, ABD ile İran'a yönelik ortak saldırılar başlatıldığını duyurdu",
       "link": "https://www.sozcu.com.tr/korfezde-sular-isindi-israil-ordusu-abd-ile-iran-a-yonelik-ortak-saldirilar-baslatildigini-duyurdu-p395563",
@@ -742,18 +754,6 @@
       "link": "https://www.sozcu.com.tr/besiktas-ta-beklenmedik-gelisme-milli-futbolcu-ayrilik-talebini-yonetime-bildirdi-p395527",
       "source": "Sözcü",
       "published_at": "2027-01-01T17:00:40Z"
-    },
-    {
-      "title": "Birleşik Krallık'ta 2009 ve sonrası doğanlara tütün satışı yasaklandı",
-      "link": "https://www.haberturk.com/dunya/birlesik-krallik-ta-2009-ve-sonrasi-doganlara-tutun-satisi-yasagi-yururlukte-3939485",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T16:58:35Z"
-    },
-    {
-      "title": "Konya'da bir tutuklama daha",
-      "link": "https://www.haberturk.com/gundem/konya-da-talha-sitesi-nin-cokmesine-iliskin-sorusturmada-yapi-denetim-sorumlusu-tutuklandi-3939483",
-      "source": "Habertürk",
-      "published_at": "2027-01-01T16:46:23Z"
     }
   ]
 }
