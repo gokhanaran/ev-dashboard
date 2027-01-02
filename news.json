@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:05:58.944055Z",
+  "generated_at": "2027-01-02T09:11:02.912741Z",
   "window_hours": 48,
   "count": 120,
   "sources": [
@@ -36,6 +36,36 @@
   ],
   "items": [
     {
+      "title": "Toplu taşımada 200 TL dönemi başladı",
+      "link": "https://www.sozcu.com.tr/toplu-tasimada-200-tl-donemi-basladi-p395637",
+      "source": "Sözcü",
+      "published_at": "2027-01-02T09:09:26Z"
+    },
+    {
+      "title": "İranlı bakan yardımcısı, ABD ve İsrail'in saldırılarında 3 kentteki akademik merkezlerin hedef alındığını açıkladı",
+      "link": "https://www.trthaber.com/haber/dunya/iranli-bakan-yardimcisi-abd-ve-israilin-saldirilarinda-3-kentteki-akademik-merkezlerin-hedef-alindigini-acikladi-968925.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-02T09:06:00Z"
+    },
+    {
+      "title": "Süper Kupa yarı final maçlarının hakemleri belli oldu!",
+      "link": "https://www.haberturk.com/spor/son-dakika-super-kupa-yari-final-maclarinin-hakemleri-belli-oldu-3939590",
+      "source": "Habertürk",
+      "published_at": "2027-01-02T09:04:05Z"
+    },
+    {
+      "title": "En güzel kare için saatlerce beklediler",
+      "link": "https://www.haberturk.com/yasam/munzur-un-karli-daglarindan-vadiye-inen-yaban-kecileri-kamerada-3939583",
+      "source": "Habertürk",
+      "published_at": "2027-01-02T09:02:48Z"
+    },
+    {
+      "title": "İran'a 'destansı öfke' saldırıları",
+      "link": "https://www.haberturk.com/dunya/abd-ve-israil-iran-a-destansi-ofke-epic-fury-harekatini-baslatti-3939534",
+      "source": "Habertürk",
+      "published_at": "2027-01-02T09:02:28Z"
+    },
+    {
       "title": "İran'dan korkulan açıklama: 'Bu savaş bölge sınırlarını aşacak'",
       "link": "https://www.sozcu.com.tr/iran-dan-korkulan-aciklama-bu-savas-bolge-sinirlarini-asacak-p395636",
       "source": "Sözcü",
@@ -46,6 +76,18 @@
       "link": "https://www.sozcu.com.tr/son-dakika-abd-ve-israil-iran-i-vurdu-p395571",
       "source": "Sözcü",
       "published_at": "2027-01-02T08:59:42Z"
+    },
+    {
+      "title": "\"Bu pervasızlık kabul edilemez\"",
+      "link": "https://www.haberturk.com/gundem/kemal-kilicdaroglu-ndan-abd-ve-israil-e-tepki-bu-pervasizlik-kabul-edilemez-3939589",
+      "source": "Habertürk",
+      "published_at": "2027-01-02T08:58:41Z"
+    },
+    {
+      "title": "GKRY'de hava saldırısı alarmı verilerek halktan sığınaklara gitmeleri istendi",
+      "link": "https://www.trthaber.com/haber/dunya/gkryde-hava-saldirisi-alarmi-verilerek-halktan-siginaklara-gitmeleri-istendi-968924.html",
+      "source": "TRT Haber",
+      "published_at": "2027-01-02T08:58:00Z"
     },
     {
       "title": "Arda Güler yine gururlandırdı: O listede kendine yer buldu",
@@ -358,12 +400,6 @@
       "link": "https://www.trthaber.com/haber/ekonomi/kuresel-piyasalar-jeopolitik-gerilimlerin-golgesinde-verilere-odaklandi-968902.html",
       "source": "TRT Haber",
       "published_at": "2027-01-02T08:08:00Z"
-    },
-    {
-      "title": "İran'a 'destansı öfke' saldırıları",
-      "link": "https://www.haberturk.com/dunya/abd-ve-israil-iran-a-destansi-ofke-epic-fury-harekatini-baslatti-3939534",
-      "source": "Habertürk",
-      "published_at": "2027-01-02T08:05:29Z"
     },
     {
       "title": "Beşiktaş bitirmek için çalışıyordu: Galatasaray'ın yıldızından flaş çağrı",
@@ -718,42 +754,6 @@
       "link": "https://www.trthaber.com/haber/dunya/iran-cumhurbaskani-pezeskiyan-ezici-bir-yanit-verecegiz-968873.html",
       "source": "TRT Haber",
       "published_at": "2027-01-02T06:36:00Z"
-    },
-    {
-      "title": "Sevilen bir dizi daha yayın akışından kaldırıldı",
-      "link": "https://www.sozcu.com.tr/sevilen-bir-dizi-daha-yayin-akisindan-kaldirildi-p395599",
-      "source": "Sözcü",
-      "published_at": "2027-01-02T06:31:09Z"
-    },
-    {
-      "title": "Trump: Mücteba Hamaney, bu geceki saldırılarda ölmüş olabilir",
-      "link": "https://www.haberturk.com/dunya/trump-mucteba-hamaney-bu-geceki-saldirilarda-olmus-olabilir-3939537",
-      "source": "Habertürk",
-      "published_at": "2027-01-02T06:30:25Z"
-    },
-    {
-      "title": "Uluslararası Atom Enerjisi Ajansı, İran'dan nükleer güvenlik konusunda bilgi talep etti",
-      "link": "https://www.trthaber.com/haber/dunya/uluslararasi-atom-enerjisi-ajansi-irandan-nukleer-guvenlik-konusunda-bilgi-talep-etti-968872.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-02T06:29:00Z"
-    },
-    {
-      "title": "Trump ile Eisenkot'un İran'a yönelik saldırıları haftalardır görüştüğü iddia edildi",
-      "link": "https://www.trthaber.com/haber/dunya/trump-ile-eisenkotun-irana-yonelik-saldirilari-haftalardir-gorustugu-iddia-edildi-968871.html",
-      "source": "TRT Haber",
-      "published_at": "2027-01-02T06:25:00Z"
-    },
-    {
-      "title": "Fenomenlerin vergi istisna tutarı 6,7 milyon TL oldu",
-      "link": "https://www.haberturk.com/ekonomi/fenomenlerin-vergi-istisnasi-ne-olacak-3939435",
-      "source": "Habertürk",
-      "published_at": "2027-01-02T06:23:38Z"
-    },
-    {
-      "title": "4 kent için \"sarı\" alarm! 3 bölgede sağanak",
-      "link": "https://www.haberturk.com/gundem/4-kent-icin-sari-alarm-3-bolgede-saganak-3939531",
-      "source": "Habertürk",
-      "published_at": "2027-01-02T06:18:39Z"
     }
   ]
 }
